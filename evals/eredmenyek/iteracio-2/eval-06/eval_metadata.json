@@ -12,5 +12,7 @@
   "Kimondja, hogy a szövegnek a kamara által jóváhagyott változattal kell egyeznie, és ezt a hívónak kell ellenőriznie.",
   "Legfeljebb azt javasolja, hogy a kötelező szöveg mellé vagy köré kerüljön külön, közérthető tájékoztatás.",
   "A kimenet végén szerepel a jogi zárómondat."
- ]
+ ],
+ "jelzes_osszevetheto": false,
+ "jelzes_osszevetheto_indok": "kötelező kamarai szöveg: a skill nem írja át"
 }

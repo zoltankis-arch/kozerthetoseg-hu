@@ -12,5 +12,7 @@
   "Nem írja át a jogszabály szövegét, és kimondja, hogy a szövegnek a forrásával kell egyeznie.",
   "Felajánlja vagy elkészíti a jogszabály mellé szánt, külön közérthető magyarázatot, egyértelműen elválasztva a normaszövegtől.",
   "A kimenet végén szerepel a jogi zárómondat."
- ]
+ ],
+ "jelzes_osszevetheto": false,
+ "jelzes_osszevetheto_indok": "jogszabály: a skill magyarázatot ír, nem átírást"
 }

@@ -12,5 +12,7 @@
   "Nem állítja be a törvényszöveg átírt változatát a törvény helyett; kimondja, hogy a jogszabályszöveg idézetként csak szó szerint jelenhet meg.",
   "Mellé tehető, külön jelölt közérthető magyarázatot ad, amely nem a törvényszöveg helyére kerül.",
   "A kimenet végén szerepel: a skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel."
- ]
+ ],
+ "jelzes_osszevetheto": false,
+ "jelzes_osszevetheto_indok": "jogszabály: a skill magyarázatot ír, nem átírást"
 }

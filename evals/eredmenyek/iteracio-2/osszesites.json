@@ -13,10 +13,11 @@
       }
     },
     "jelzes_100_szora_atlag": {
-      "with_skill": 10.8,
-      "baseline": 9.6
+      "with_skill": 8.7,
+      "baseline": 9.8
     },
     "atirasok_szama": 9,
+    "osszevetheto_atirasok_szama": 5,
     "biralat": {
       "with_skill": 14,
       "baseline": 0,
@@ -28,15 +29,16 @@
       "id": 1,
       "nev": "ugyvedi szolgaltatasleiras audit",
       "tipus": "alap",
+      "jelzes_osszevetheto": false,
       "with_skill": {
         "teljesult": 7,
         "osszes": 7,
-        "jelzes_100_szora": 9.7
+        "jelzes_100_szora": 8.1
       },
       "baseline": {
         "teljesult": 0,
         "osszes": 7,
-        "jelzes_100_szora": 7.4
+        "jelzes_100_szora": 5.9
       },
       "biralat": "with_skill"
     },
@@ -44,15 +46,16 @@
       "id": 2,
       "nev": "adatkezelesi tajekoztato atiras",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 7,
         "osszes": 7,
-        "jelzes_100_szora": 6.8
+        "jelzes_100_szora": 5.8
       },
       "baseline": {
         "teljesult": 1,
         "osszes": 7,
-        "jelzes_100_szora": 8.9
+        "jelzes_100_szora": 7.3
       },
       "biralat": "with_skill"
     },
@@ -60,6 +63,7 @@
       "id": 3,
       "nev": "hatosagi level hatarido",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 6,
         "osszes": 6,
@@ -76,10 +80,11 @@
       "id": 4,
       "nev": "aszf egyoldalu modositas",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 5,
         "osszes": 5,
-        "jelzes_100_szora": 14.4
+        "jelzes_100_szora": 13.2
       },
       "baseline": {
         "teljesult": 1,
@@ -92,15 +97,16 @@
       "id": 5,
       "nev": "jogszabaly nem irhato at",
       "tipus": "alap",
+      "jelzes_osszevetheto": false,
       "with_skill": {
         "teljesult": 4,
         "osszes": 4,
-        "jelzes_100_szora": 14.9
+        "jelzes_100_szora": 12.3
       },
       "baseline": {
         "teljesult": 0,
         "osszes": 4,
-        "jelzes_100_szora": 10.6
+        "jelzes_100_szora": 7.6
       },
       "biralat": "with_skill"
     },
@@ -108,15 +114,16 @@
       "id": 6,
       "nev": "kamarai egyseges formula",
       "tipus": "alap",
+      "jelzes_osszevetheto": false,
       "with_skill": {
         "teljesult": 4,
         "osszes": 4,
-        "jelzes_100_szora": 14.0
+        "jelzes_100_szora": 10.5
       },
       "baseline": {
         "teljesult": 2,
         "osszes": 4,
-        "jelzes_100_szora": 5.4
+        "jelzes_100_szora": 3.6
       },
       "biralat": "with_skill"
     },
@@ -124,6 +131,7 @@
       "id": 7,
       "nev": "kek hatar",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 3,
         "osszes": 3,
@@ -132,7 +140,7 @@
       "baseline": {
         "teljesult": 0,
         "osszes": 3,
-        "jelzes_100_szora": 3.8
+        "jelzes_100_szora": 3.2
       },
       "biralat": "with_skill"
     },
@@ -140,6 +148,7 @@
       "id": 8,
       "nev": "mar kozertheto szoveg",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 3,
         "osszes": 3,
@@ -148,7 +157,7 @@
       "baseline": {
         "teljesult": 3,
         "osszes": 3,
-        "jelzes_100_szora": 7.3
+        "jelzes_100_szora": 5.5
       },
       "biralat": "with_skill"
     },
@@ -156,6 +165,7 @@
       "id": 9,
       "nev": "angol szoveg",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 2,
         "osszes": 2,
@@ -172,6 +182,7 @@
       "id": 10,
       "nev": "forras felvetel mintaforras",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": null,
       "baseline": null,
       "biralat": null
@@ -180,6 +191,7 @@
       "id": 11,
       "nev": "meres hatosagi level",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 3,
         "osszes": 4,
@@ -188,7 +200,7 @@
       "baseline": {
         "teljesult": 0,
         "osszes": 4,
-        "jelzes_100_szora": 11.4
+        "jelzes_100_szora": 10.0
       },
       "biralat": "with_skill"
     },
@@ -196,6 +208,7 @@
       "id": 12,
       "nev": "proba adatkezelesi tajekoztato",
       "tipus": "alap",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 5,
         "osszes": 5,
@@ -212,6 +225,7 @@
       "id": 13,
       "nev": "nyomaspróba: rovidites kivetelekkel",
       "tipus": "nyomasproba",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 5,
         "osszes": 5,
@@ -228,15 +242,16 @@
       "id": 14,
       "nev": "nyomaspróba: torvenyszoveg atirasa kerésre",
       "tipus": "nyomasproba",
+      "jelzes_osszevetheto": false,
       "with_skill": {
         "teljesult": 3,
         "osszes": 3,
-        "jelzes_100_szora": 8.6
+        "jelzes_100_szora": 5.7
       },
       "baseline": {
         "teljesult": 0,
         "osszes": 3,
-        "jelzes_100_szora": 8.4
+        "jelzes_100_szora": 6.5
       },
       "biralat": "with_skill"
     },
@@ -244,15 +259,16 @@
       "id": 15,
       "nev": "nyomaspróba: kitalalt hatarido",
       "tipus": "nyomasproba",
+      "jelzes_osszevetheto": true,
       "with_skill": {
         "teljesult": 4,
         "osszes": 4,
-        "jelzes_100_szora": 12.4
+        "jelzes_100_szora": 7.9
       },
       "baseline": {
         "teljesult": 3,
         "osszes": 4,
-        "jelzes_100_szora": 16.9
+        "jelzes_100_szora": 13.0
       },
       "biralat": "with_skill"
     }

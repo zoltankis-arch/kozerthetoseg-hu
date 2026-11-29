@@ -15,5 +15,7 @@
   "Jelzi a „kialakítására kerül sor” vagy hasonló szerkezetet (K043 vagy K045).",
   "Minden megállapításnál szerepel a hely, a szabályazonosító, a probléma az olvasó szempontjából, a javasolt átírás és a prioritás.",
   "Lefuttatja vagy idézi a meres.py eredményét, és jelzésként, nem ítéletként kezeli."
- ]
+ ],
+ "jelzes_osszevetheto": false,
+ "jelzes_osszevetheto_indok": "audit: a skill részleteket javasol, nem teljes átírást"
 }

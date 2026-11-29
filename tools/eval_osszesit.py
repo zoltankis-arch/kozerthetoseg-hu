@@ -42,7 +42,7 @@ def jelzes_100_szora(fajl: Path, szabalyok: dict, szotar: list) -> float | None:
     szoveg = fajl.read_text(encoding="utf-8")
     e, _ = meres.mer(szoveg, 20, 15)
     folyo = e.pop("_folyo")
-    j = meres.jelzesek(folyo, e, szabalyok, szotar)
+    j = meres.egyszer_szamolva(meres.jelzesek(folyo, e, szabalyok, szotar))
     db = sum(x["db"] for x in j if x["sulyossag"] in ("magas", "kozepes"))
     szavak = e["osszesites"]["szavak"]
     return round(100 * db / szavak, 1) if szavak else None
@@ -53,7 +53,8 @@ def osszesit(mappa: Path) -> dict:
     evalok = []
     for ed in sorted(mappa.glob("eval-*")):
         meta = json.loads((ed / "eval_metadata.json").read_text(encoding="utf-8"))
-        sor = {"id": meta["id"], "nev": meta["eval_name"], "tipus": meta.get("tipus", "alap")}
+        sor = {"id": meta["id"], "nev": meta["eval_name"], "tipus": meta.get("tipus", "alap"),
+               "jelzes_osszevetheto": meta.get("jelzes_osszevetheto", True)}
         for k in KONFIGOK:
             ert = ed / k / "ertekeles.json"
             if not ert.is_file():
@@ -84,15 +85,17 @@ def osszesit(mappa: Path) -> dict:
         return t, o
 
     pariban = [e for e in evalok if e.get("with_skill") and e.get("baseline")]
-    jel = {k: [e[k]["jelzes_100_szora"] for e in pariban if e[k]["jelzes_100_szora"] is not None
-               and e["baseline"]["jelzes_100_szora"] is not None and e["with_skill"]["jelzes_100_szora"] is not None]
-           for k in KONFIGOK}
+    atirasok = [e for e in pariban if e["baseline"]["jelzes_100_szora"] is not None
+                and e["with_skill"]["jelzes_100_szora"] is not None]
+    osszevetheto = [e for e in atirasok if e["jelzes_osszevetheto"]]
+    jel = {k: [e[k]["jelzes_100_szora"] for e in osszevetheto] for k in KONFIGOK}
     ossz = {
         "evalok_szama": len(evalok),
         "parban_futott": len(pariban),
         "elvarasok": {k: dict(zip(("teljesult", "osszes"), osszeg(k))) for k in KONFIGOK},
         "jelzes_100_szora_atlag": {k: (round(sum(v) / len(v), 1) if v else None) for k, v in jel.items()},
-        "atirasok_szama": len(jel["with_skill"]),
+        "atirasok_szama": len(atirasok),
+        "osszevetheto_atirasok_szama": len(osszevetheto),
         "biralat": {
             "with_skill": sum(1 for e in evalok if e["biralat"] == "with_skill"),
             "baseline": sum(1 for e in evalok if e["biralat"] == "baseline"),
@@ -115,7 +118,8 @@ def markdown(o: dict) -> str:
           "| | Skill-lel | Skill nélkül |", "|---|---|---|",
           f"| Teljesült elvárások | {sz(s['elvarasok']['with_skill'])} | {sz(s['elvarasok']['baseline'])} |",
           f"| Vak bíráló szerint jobb | {s['biralat']['with_skill']} | {s['biralat']['baseline']} |",
-          f"| Magas és közepes jelzés 100 szóra az átírásokban ({s['atirasok_szama']} átírás) | "
+          f"| Magas és közepes jelzés 100 szóra az összevethető átírásokban "
+          f"({s['osszevetheto_atirasok_szama']} a {s['atirasok_szama']} átírásból) | "
           f"{tizedes(s['jelzes_100_szora_atlag']['with_skill'])} | {tizedes(s['jelzes_100_szora_atlag']['baseline'])} |",
           "", f"Döntetlen a vak bírálatban: {s['biralat']['dontetlen']}.", "",
           "## Mit nem mutatnak ezek a számok?", "",
@@ -125,13 +129,24 @@ def markdown(o: dict) -> str:
           "- A vak bíráló látta az elvárásokat, ezért az ítéletét ugyanez a torzítás érheti.",
           "- A jelzésszám is a skill javára torzíthat, mert a skill ismeri a mérőszkriptet. "
           "Ha mégis a skill átírásainál magasabb, azt érdemes szövegenként megnézni.",
+          "- A jelzésszám csak ott összevethető, ahol mindkét változat ugyanazt a feladatot kapta: "
+          "teljes átírást. Kötelező szövegnél és auditnál a skill szándékosan nem ír át szabadon, "
+          "ezért ezek az evalok kimaradnak az átlagból (az evalonkénti táblában „nem” jelzi őket).",
+          "- Egy beépített mutató egyszer számít akkor is, ha több szabály hivatkozik rá "
+          "(például a hosszú szavak a K029 és a K032 alatt).",
           "- Ahol csak skill-lel futott az eval (például új forrás felvétele), ott nincs összevetés.", "",
           "## Evalonként", "",
-          "| # | Eval | Típus | Skill-lel | Skill nélkül | Vak bíráló |", "|---|---|---|---|---|---|"]
+          "| # | Eval | Típus | Skill-lel | Skill nélkül | Vak bíráló | Jelzés 100 szóra (skill-lel / nélküle) | Átlagba számít |",
+          "|---|---|---|---|---|---|---|---|"]
     for e in o["evalok"]:
         f = lambda d: f"{d['teljesult']}/{d['osszes']}" if d else "–"
         b = {"with_skill": "skill-lel", "baseline": "skill nélkül", "dontetlen": "döntetlen", None: "–"}[e["biralat"]]
-        ki.append(f"| {e['id']} | {e['nev']} | {e['tipus']} | {f(e.get('with_skill'))} | {f(e.get('baseline'))} | {b} |")
+        jw = tizedes(e["with_skill"]["jelzes_100_szora"]) if e.get("with_skill") else "–"
+        jb = tizedes(e["baseline"]["jelzes_100_szora"]) if e.get("baseline") else "–"
+        mindketto = all(e.get(k) and e[k]["jelzes_100_szora"] is not None for k in KONFIGOK)
+        sz_ = ("igen" if e["jelzes_osszevetheto"] else "nem") if mindketto else "–"
+        ki.append(f"| {e['id']} | {e['nev']} | {e['tipus']} | {f(e.get('with_skill'))} | {f(e.get('baseline'))} | {b} "
+                  f"| {jw} / {jb} | {sz_} |")
     return "\n".join(ki) + "\n"
 
 
