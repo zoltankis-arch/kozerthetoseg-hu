@@ -114,7 +114,7 @@ HIVATALI_RE = [(nev, re.compile(m, re.IGNORECASE)) for nev, m in HIVATALI]
 
 TAGADAS = re.compile(
     r"\bnem\s+(?:[^\W\d_]+\s+){0,2}?"
-    r"(mellőz[^\W\d_]*|nélkül[^\W\d_]*|nélküli|hiány[^\W\d_]*|tilos|tilt[^\W\d_]*|kizár[^\W\d_]*|elmarad[^\W\d_]*|kivéve)",
+    r"(mellőz[^\W\d_]*|nélkül[^\W\d_]*|nélküli|hiány[^\W\d_]*|tilos|tilt[^\W\d_]*|kizár(?!ólag)[^\W\d_]*|elmarad[^\W\d_]*|kivéve)",
     re.IGNORECASE,
 )
 

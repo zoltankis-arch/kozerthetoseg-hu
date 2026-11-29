@@ -173,3 +173,10 @@ def test_a_tobb_szabalyhoz_kotott_mutato_egyszer_szamit():
                if x["honnan"] == "mutató" and x["mi"] == meres.METRIKAK["hosszu_szavak"]]
     assert len(egyszer) == 1
     assert sorted(egyszer[0]["szabalyok"]) == sorted(x["szabaly"] for x in hosszu)
+
+
+def test_a_kizarolagos_nem_tagado_szo():
+    e, _ = meres.mer("Ha nem ön a kizárólagos tulajdonos, szerezzen be hozzájáruló nyilatkozatot!", 20, 15)
+    assert e["tagadas"]["db"] == 0
+    e, _ = meres.mer("Nem zárja ki a kérelmet, de nem kizárt, hogy hiánypótlás kell.", 20, 15)
+    assert e["tagadas"]["db"] == 1
