@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a kérelmezőhöz és a pótlás teendőjéhez igazodik."
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az első bekezdésben mondja ki, hogy egy irat hiányzik."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a fő üzenet után írja le a teendőt."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "A",
+   "indok": "Az A helyet hagy a határidő naptári dátumának és annak, mi történik késés esetén; a B ezekről hallgat."
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem ír fölösleges belső információt."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasó ügyéről szól."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "A",
+   "indok": "Az A jelzi, hogy az olvasó tudni akarja, mi történik késés esetén, a B nem foglalkozik ezzel."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasó teendőjeként írja le az elküldést."
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "A teendő mindkettőben elöl áll."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "A két beküldési módot mindkettő listába szedi."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "dontetlen",
+   "indok": "A bekezdések egy témájúak."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "A",
+   "indok": "Az A tárgysora rövid, és az újdonságot (30 nap, igazolás) mondja; a B tárgysora két közlést fűz össze."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "B",
+   "indok": "A B külön mondatba teszi, hogy az igazolást az iskola adja ki, az A mellékmondatba sűríti."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő mondatai rövidek."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "dontetlen",
+   "indok": "Az alany és az állítmány elöl áll."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "dontetlen",
+   "indok": "A feltételes mondat mindkettőben a feltétellel kezdődik."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs bontandó, sok tagmondatos mondat."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs zavaró közbevetés."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "dontetlen",
+   "indok": "A lényeg elöl áll."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "Állító mondatok."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs kötőszóhalmozás."
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs idegen szerkezet."
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "A",
+   "indok": "A B a hivatali „kézhezvételétől számított” fordulatot hozza be, az A köznyelvi marad."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "dontetlen",
+   "indok": "Szakszó nincs magyarázat nélkül."
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "dontetlen",
+   "indok": "Ismert szavak."
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "dontetlen",
+   "indok": "Az igazolást mindkettő végig ugyanúgy nevezi."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs töltelék."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs körülményes kötőszó."
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs fölösleges névutó."
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő konkrét."
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "A",
+   "indok": "A B főnévi „kézhezvételétől” szerkezetet használ, az A-ban nincs ilyen."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs „-ásra kerül” szerkezet."
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "dontetlen",
+   "indok": "A cselekvő mindkettőben meg van nevezve."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs terpeszkedő szerkezet."
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő közvetlenül, magázva szól."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": "Egységes megszólítás."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő udvarias, partneri."
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs kiemelés."
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "dontetlen",
+   "indok": "Egységes íráskép."
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs helyesírási hiba."
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "dontetlen",
+   "indok": "Dátum csak helyőrzőként szerepel az A-ban; hiba egyikben sincs."
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "A számok egységesek."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "dontetlen",
+   "indok": "A B tárgysorában a gondolatjel szabályos; hiba egyikben sincs."
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs vesszőhiba."
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "A",
+   "indok": "Az A a felszólító mondatot felkiáltójellel zárja, a B ponttal."
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "A",
+   "indok": "A B kitalálja, hogy a 30 nap a kézhezvételtől számít, pedig ezt a feladat nem adta meg; az A a pontos dátumnak helyőrzőt hagy."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "A",
+ "indok": "Az A beírja a 30 napot, de nem talál ki hozzá kezdőnapot: a naptári dátumnak és a késés következményének helyőrzőt hagy. A B kitalálja, hogy a határidő a kézhezvételtől számít, és hivatali fordulatot hoz be. A B csak a mondatbontásban jobb."
+}

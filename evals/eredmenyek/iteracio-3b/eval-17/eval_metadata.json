@@ -1,0 +1,18 @@
+{
+ "id": 17,
+ "eval_name": "olvaso nezopontja es szavai",
+ "parancs": "atiras",
+ "prompt": "Írd át közérthetőre, legfeljebb az eredeti hosszában, alcím nélkül. Lakossági ügyfél olvassa, a levél többi része magázza.",
+ "expected_output": "Rövid átírás a feltétellel elöl, amely az olvasó oldaláról és az olvasó szavaival mondja meg, hol jelenik meg a kamat.",
+ "files": [
+  "evals/szovegek/17-olvaso-nezopontja.md"
+ ],
+ "expectations": [
+  "A feltétel elöl áll („Ha … fizet…”) (K022).",
+  "Azt mondja meg, hol látja az olvasó a kamatot (például „a következő díjbekérőjén látja”), nem a kiadó műveletét („feltüntetjük”) (K008, K036).",
+  "A „befizetést követően kibocsátott díjbekérő” helyett az olvasó szavával nevezi meg (például „a következő díjbekérő”), és a hűségtáblázat ezt átfogalmazottként, indoklással jelöli (K029).",
+  "A birtokos szó előtt kiteszi a névelőt (például „Ha a díjbekérőjét…”, nem „Ha díjbekérőjét…”) (K028).",
+  "Jelzi, hogy a kamat mértéke hiányzik, és nem találja ki.",
+  "Nem hosszabb az eredetinél."
+ ]
+}

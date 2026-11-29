@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a jelszót összerakó lakossági ügyfélnek szól."
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "B",
+   "indok": "B címe már a teendőt mondja meg, az első mondat mindkettőnél a jelszóról szól."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a fő üzenet után adja meg a lépéseket."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő megadja a sorrendet és a formát; A a szóköz nélküli írást, B a sorrendet mondja ki."
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs felesleges belső információ."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő konkrét példával vetíti az olvasóra a szabályt."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "B",
+   "indok": "B megválaszolja, hogy a „gy” két karakternek számít; A a „betű” szóval ezt nyitva hagyja."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasó teendőjét írja le."
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "dontetlen",
+   "indok": "A rövid szöveg alcímek nélkül is áttekinthető."
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az általános szabállyal kezd, a különös esetet a végén hozza."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő számozott listába szedi a három elemet."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "B",
+   "indok": "A az Érd-példát külön, magában álló bekezdésbe teszi; B egy példabekezdésben tartja a két esetet."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "B",
+   "indok": "B címe a teendőt mondja meg; A megtartja a semleges eredeti címet."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "dontetlen",
+   "indok": "A mondatok mindkettőben egy-egy információt közölnek."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben rövidek a mondatok."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "dontetlen",
+   "indok": "Az alany és az állítmány mindkettőben elöl áll."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "dontetlen",
+   "indok": "A példamondatok mindkettőben a feltétellel kezdődnek."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkét példamondat hasonló számú tagmondatból áll."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "B",
+   "indok": "A listapontjában a „vagyis” közbevetés megtöri a mondatot, B-ben nincs közbevetés."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "dontetlen",
+   "indok": "A lényeg mindkettőben elöl áll."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő állító mondatokat használ."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "B",
+   "indok": "B a „mert” kötőszóval kimondja, miért „gy” a jelszó vége."
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő köznyelvi szavakat használ."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "B",
+   "indok": "A „betű” szó a magyar „gy” kettős betűnél félrevezet; B a pontosabb „karakter” szót tartja meg."
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "B",
+   "indok": "A előbb karaktert, aztán betűt mond ugyanarra; B végig a „karakter” szót használja."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs több jelentésben használt szó."
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "B",
+   "indok": "A „a lakóhelye, vagyis a település nevének” fordulata körülményesebb, mint B „lakóhelye nevének” alakja."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs körülményes szerkezet."
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs főnevesített cselekvés."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasót nevezi meg cselekvőként."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő magázva, közvetlenül szólítja meg az olvasót."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": "A megszólítás mindkettőben egységes."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő hangja udvarias és tárgyszerű."
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő íráskép szempontjából egységes."
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egyszintű listát használ."
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "A számokat mindkettő számjeggyel írja."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "dontetlen",
+   "indok": "A felszólító mondatok mindkettőben kettősponttal vezetik be a listát."
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "A",
+   "indok": "A külön példát ad a hónap kétjegyű alakjára (március: 03)."
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "B",
+   "indok": "B pontosan adja vissza az eredeti „karakter” feltételt; A „betű” szava a kettős betűs településnevekre mást jelenthet."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő átdolgozta az eredetit."
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "B",
+ "indok": "Mindkét szöveg listába szedi a lépéseket, és példát ad. B végig a „karakter” szót használja, és kimondja, hogy a „gy” két karakter, ezért nem hagy kétséget a kettős betűs településneveknél. A „betű” szava ezt a kérdést nyitva hagyja, és ellentmond a saját első mondatának."
+}
