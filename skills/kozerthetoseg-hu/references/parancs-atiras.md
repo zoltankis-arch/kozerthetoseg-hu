@@ -41,11 +41,11 @@ Kötelező szöveget (jogszabály, előírt formula, jogszabályban megállapít
    - Az olvasó kérdésére felel-e előbb, és a feltétel elöl áll-e? (K002, K022)
    - Megvan-e a leltár minden eleme, a modalitással együtt?
 
-   Azt a változatot tartsd meg, amelyik természetesebben hangzik, és a leltár minden elemét megtartja; a két változatból össze is rakhatod. A fő változtatások listájában egy sorban mondd meg, melyik maradt és miért. Ha egy elemet nem tudtál természetesen elmondani a jelentés megváltoztatása nélkül, nevezd meg a jelzések között.
+   Ha a természetesebb mondat megváltoztatná a modalitást (a „megteheti” helyett „tegye meg”), a modalitás az erősebb: a lehetőség lehetőség marad. Azt a változatot tartsd meg, amelyik természetesebben hangzik, és a leltár minden elemét megtartja; a két változatból össze is rakhatod. A fő változtatások listájában egy sorban mondd meg, melyik maradt és miért. Ha egy elemet nem tudtál természetesen elmondani a jelentés megváltoztatása nélkül, nevezd meg a jelzések között.
 6. Mérés az átírt szövegen (`scripts/meres.py`), összevetve az eredetivel.
 7. Hűségellenőrzés: menj végig a 2. lépés leltárán, és jelöld minden elemnél, hogy megvan-e változatlanul, átfogalmazva (azonos tartalommal), megváltozott-e, vagy kimaradt. Ami megváltozott vagy kimaradt, külön listában szerepeljen, indoklással.
 
-   <a id="teljesult-feltetel"></a>Előfordul, hogy a hívó szerint egy feltétel az olvasóra eleve teljesül. Ha például „lakossági ügyfél olvassa”, a „lakossági ügyfélként” megkötés elhagyható (K005, K035). Ilyenkor a táblázatban „kimaradt” az állapota, és az indok az, hogy a kérés szerint az olvasóra mindig teljesül. Ha a szöveget más olvasó is megkaphatja, a feltétel maradjon.
+   <a id="teljesult-feltetel"></a>Előfordul, hogy a hívó szerint egy feltétel az olvasóra eleve teljesül. Ha például „lakossági ügyfél olvassa”, a „lakossági ügyfélként” megkötés elhagyható (K005, K035). Ilyenkor a táblázatban „kimaradt” az állapota, és az indok az, hogy a kérés szerint az olvasóra mindig teljesül. Ha a szöveget más olvasó is megkaphatja, a feltétel maradjon. Ugyanígy kezeld azt a részt, amely a kérés szerint az olvasóra soha nem vonatkozik. Ilyen például a nem lakossági felhasználók adója a lakossági számlán. Ezt kihagyhatod, „kimaradt” állapottal és indokkal. Ha nem tudod, kötelező-e a szövegben, hagyd a végén, és kérdezd meg a kiadót.
 8. Önellenőrzés az [ellenorzo-lista.md](ellenorzo-lista.md) kérdéseivel: azokat a csoportokat nézd végig, amelyek a szövegre vonatkoznak. Ha egy kérdésre nem a válasz, javíts, vagy írd a változtatások listájához, miért marad.
 9. Jogi szövegnél: zárómondat a [jogi.md](jogi.md) szerint.
 

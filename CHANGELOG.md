@@ -22,6 +22,8 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 - Az `atiras` olvasói átolvasása három új kérdéssel bővült. Egy mondatban legfeljebb egy teendő, feltétel vagy új adat álljon (K019, K023). A kettőnél több témájú szöveg rövid is kapjon alcímet (K010). A tárgy vagy a cím mondja meg, mit kell tenni és meddig (K016). Ezek a 3. futás vak bírálatából jöttek: itt vesztett a skill-lel írt szöveg több evalban. Újrafuttatás után a hét érintett evalból a skill-lel írt szöveg 7-et nyert (előtte 3-at), szabályonként 63–11 arányban (előtte 31–28). Egy futás és egy bíráló volt, ezért ez jelzés, nem bizonyíték.
 - A kötelező szöveg mellé írt magyarázat a fő üzenettel kezdődik, és megszólítja az olvasót (K002, K048).
 - Ha a kérés szerint egy feltétel az olvasóra mindig teljesül, az átírás elhagyhatja („lakossági ügyfélként”). A hűségtáblázat ezt „kimaradt” állapottal és indokkal jelöli.
+- Az átírás kihagyhatja azt a részt is, amely a kérés szerint az olvasóra soha nem vonatkozik. Ha nem biztos, hogy a rész kötelező, a végén marad, és a skill rákérdez.
+- Ha a természetesebb mondat megváltoztatná, hogy valami lehetőség vagy kötelesség, a modalitás az erősebb. Mindkét pont valódi szövegeken (villanyszámla, adatkezelési tájékoztató) futtatott átírásból jött.
 
 ### Javítva
 
