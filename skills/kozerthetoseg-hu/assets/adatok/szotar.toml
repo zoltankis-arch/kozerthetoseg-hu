@@ -343,11 +343,11 @@ forrasok = ["vilagos-beszed-kezikonyv-2025#119"]
 
 [[par]]
 kifejezes = "esetén"
-regex = "\\besetén\\b"
+regex = "(?<!szükség )\\besetén\\b"
 javaslat = "ha …"
 szabaly = "K022"
 forrasok = ["vilagos-beszed-kezikonyv-2025#060"]
-mikor_nem = "Rövid, egyértelmű kapcsolatban („baleset esetén hívja…”) maradhat."
+mikor_nem = "Rövid, egyértelmű kapcsolatban („baleset esetén hívja…”) maradhat. A „szükség esetén” állandósult kifejezés, a mérés nem jelzi: az uniós útmutató átírt mondata is megtartja."
 
 [[par]]
 kifejezes = "történő"

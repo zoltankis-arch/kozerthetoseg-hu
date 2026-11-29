@@ -238,3 +238,13 @@ def test_a_hato_ige_magazo_szovegben_csak_a_kiado_alakjat_jelzi():
     assert k080("Ha segítségre van szüksége, Ön a kormányhivatalnál kérelmezheti.") == 0
     assert k080("Az Ön adatait harmadik félnek is átadhatjuk.") == 1
     assert k080("A szolgáltató az adatokat harmadik félnek is átadhatja.") == 1
+
+
+def test_a_szukseg_eseten_nem_jelzes():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    def eseten(szoveg):
+        e, _ = meres.mer(szoveg, 20, 15)
+        folyo = e.pop("_folyo")
+        return [x for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["mi"] == "„esetén”"]
+    assert not eseten("Szükség esetén igényelhet határidő-módosítást.")
+    assert eseten("Késedelmes fizetés esetén kamatot számítunk fel.")

@@ -6,7 +6,7 @@ Körülményes kifejezés és egyszerűbb megfelelője. A meres.py javaslatként
 
 | Kifejezés | Javaslat | Szabály | Mikor ne cseréld | Forrás |
 |---|---|---|---|---|
-| esetén | ha … | [K022](szabalyok-mondat.md#k022) | Rövid, egyértelmű kapcsolatban („baleset esetén hívja…”) maradhat. | [Világos Beszéd kézikönyv 2025, 24. o.](forrasok.md#vilagos-beszed-kezikonyv-2025-060) |
+| esetén | ha … | [K022](szabalyok-mondat.md#k022) | Rövid, egyértelmű kapcsolatban („baleset esetén hívja…”) maradhat. A „szükség esetén” állandósult kifejezés, a mérés nem jelzi: az uniós útmutató átírt mondata is megtartja. | [Világos Beszéd kézikönyv 2025, 24. o.](forrasok.md#vilagos-beszed-kezikonyv-2025-060) |
 | hiányában | ha nincs …, vagy „nélkül” | [K026](szabalyok-mondat.md#k026) |  | [Világos Beszéd kézikönyv 2025, 37–38. o.](forrasok.md#vilagos-beszed-kezikonyv-2025-119); [Világos Beszéd kézikönyv 2025, 24. o.](forrasok.md#vilagos-beszed-kezikonyv-2025-060) |
 | nem haladja meg | legfeljebb | [K026](szabalyok-mondat.md#k026) |  | [Világos Beszéd kézikönyv 2025, 37–38. o.](forrasok.md#vilagos-beszed-kezikonyv-2025-119) |
 | gépjárművezetői engedély | jogosítvány | [K029](szabalyok-szo.md#k029) | Jogszabályi idézetben maradhat. | [Világos Beszéd kézikönyv 2025, 37–38. o.](forrasok.md#vilagos-beszed-kezikonyv-2025-113) |
