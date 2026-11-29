@@ -32,7 +32,30 @@ A repó az [Agent Plugins 1.0.0](https://github.com/agentplugins/agent-plugins-s
 
 Az evalok és a nyers eredmények a gyökérbeli `evals/` mappába kerültek, így a telepített skillben csak a futáshoz szükséges fájlok maradtak. A licencek a `LICENSES/`, a közösségi fájlok a `.github/` mappába kerültek. Új: `AGENTS.md`, valamint a README-ben a bizonyíték, öt tipikus hiba és a munkafolyamat.
 
-## 1.7.0: új funkciók
+## 1.7.0 és 1.7.1: új források és olvasói átolvasás (kész)
+
+Három új forrás (Gergely Vera, Pátkai 2017, Gönczi 2025), az `atiras` olvasói átolvasása és az „Így mondanád el” lépés, négy új eval. A részletek a CHANGELOG.md-ben.
+
+## 1.8.0: valós szövegek és tisztább mérés
+
+Az eddigi evalok kitalált szövegekre épülnek, evalonként egy futással, és az elvárások egy része a skill saját fogalmait kéri számon. A bemutató a skill nyers kimenetén múlik, ezért a minőség mérése megelőzi az új funkciókat.
+
+12. **A jelzésszám kivizsgálása.** A skill átírásaiban több jelzés jutott 100 szóra, mint nélküle (10,8 és 9,6). Két ok volt: a több szabályhoz kötött mutató többször számított, és az átlagba olyan evalok is bekerültek, ahol a skill szándékosan nem ír át (kötelező szöveg, audit). Javítás után 8,7 és 9,8.
+   Kész (2026-11-29). Nyitva maradt, ezért a 13. pontba kerül: a K042 a bevett szakszavakat is főnevesítésnek veszi, a K080 az olvasó jogáról szóló ható igét is jelzi, a K024 a helyőrzőbe ágyazott zárójelet is közbevetésnek számolja.
+13. **A mérés kalibrálása előtte–utána párokon.** A katalógus forrásaiban (Világos Beszéd kézikönyv, NAV 2024b) és Üveges korpuszában szakértők által átírt párok vannak. A párokon kiderül, melyik jelzés változik az átírással, és melyik nem; ennek alapján igazodik a küszöb (köztük a 20 szavas mondathossz) és a K042 kivétellistája. A repóba csak a párokból számolt statisztika kerül, forrásszöveg nem.
+   Kész, ha: minden gépi szabálynál le van írva, a párokon milyen arányban változik a jelzése, és a küszöbök döntése erre hivatkozik.
+14. **Valós tesztkorpusz.** 12–15 nyilvános magyar szöveg: hatósági levél, önkormányzati határozat, banki ÁSZF-részlet, webshop adatkezelési tájékoztatója, betegtájékoztató, és a Helsinki Bizottság terhelti tájékoztatója az átírt változatával. Személyes adat nem lehet benne.
+   Kész, ha: minden szövegnél megvan a forrás, a felhasználási feltétel, a szövegtípus, az olvasó és az elvárások.
+15. **Kevesebb torzítás az evalokban.** A skilltől független elvárások (minden tény megmarad, a fő üzenet elöl áll) külön számolódnak. A bíráló nem látja az elvárásokat. Evalonként három futás. Az `atirt.md` csak az olvasónak szóló szöveget tartalmazza; a skill megjegyzései a `valasz.md`-be kerülnek.
+   Kész, ha: az összesítés a kétféle elvárást és a futások szórását külön mutatja.
+16. **Hibanapló.** Minden gyenge kimenet kap egy okot: hiányzó szabály (17. pont), rosszul alkalmazott szabály (18. pont) vagy más.
+   Kész, ha: a korpusz minden gyenge kimenetéhez van ok, és az okok összesítése megmondja, melyik pont jön előbb.
+17. **Célzott forrásbővítés.** Előbb a részben feldolgozott források: a Kúria Kfv.I.35.067/2025/9. döntése, a WP260 többszintű tájékoztatóról szóló fejezetei, a Ptk. 6:102–103. §-hoz tartozó bírói gyakorlat. Utána, ebben a sorrendben: MNB 9/2020. ajánlás (a jogi modul pénzügyi része), EU Intézményközi kiadványszerkesztési útmutató magyar része (számok és jelek, B prioritás), Látics–Gombos 2025 (a mérés korlátai). Új forrás csak akkor kerül be, ha új szabályt hoz vagy egy meglévőt módosít, és ez valódi szövegen is látszik.
+   Kész, ha: minden új forrás hatását a lefedettségi fájl és legalább egy eval mutatja.
+18. **Angol skillek, második kör.** Az első kör a szabályokat vetette össze; ez a mechanizmusokat: többszöri futás és szórás, szimulált olvasó kérdései, második önellenőrző menet, előtte–utána nézet a kimenetben, trigger-evalok.
+   Kész, ha: elkészül egy összevető táblázat (mechanizmus, hol láttuk, átvesszük-e, miért), és az átvett pontok kiadáshoz kötve bekerülnek ide.
+
+## 1.9.0: új funkciók
 
 9. **`iras` parancs.** Új szöveg a tényekből, sablonnal: hivatali levél, hiánypótlási felhívás, adatkezelési tájékoztató, ügyfélnek szóló ÁSZF-összefoglaló. Hiányzó adatnál kérdez vagy helyőrzőt tesz.
 10. **Rendszerprompt-változat.** `prompts/rendszerprompt.md`, a katalógusból generálva, skill-támogatás nélküli eszközökhöz.
@@ -42,6 +65,8 @@ Az evalok és a nyers eredmények a gyökérbeli `evals/` mappába kerültek, í
 11. **Vale-csomag.** A gépi szabályokból generált Vale-stílus, hogy a magyar közérthetőségi ellenőrzés szerkesztőben és dokumentációs CI-ban is fusson. Feltétele a 4. és az 5. pont.
 
 ## Amit nem veszünk át
+
+- Az ELTE BGGYK „Könnyen érthető hírek és azok készítése” (Szarapka 2021) KÉK-átírási gyakorlata: a skill KÉK-szöveget nem készít, csak felismeri az igényt.
 
 - A GOV.UK tiltja a félkövér kiemelést; a Világos Beszéd javasolja. A magyar forrás az irányadó.
 - Az ASD-STE100 kötött szókincse: magyarul nincs megfelelője, és a szöveget a könnyen érthető kommunikáció felé tolná.
