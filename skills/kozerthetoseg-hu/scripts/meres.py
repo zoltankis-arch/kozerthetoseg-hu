@@ -67,6 +67,12 @@ METRIKAK = {
     "huspacy": "Függőségi mélység és beágyazott tagmondatok (csak HuSpaCy-val).",
 }
 
+# Mutatónkénti súlyosság, ha eltér a szabályétól. A szakértői előtte–utána párokon kalibrálva
+# (docs/roadmap.md, 13. pont): ami a szakértői átírásban is gyakran megmarad, legfeljebb alacsony.
+METRIKA_SULYOSSAG = {
+    "fonevesites": "alacsony",
+}
+
 SZO = re.compile(r"§|[^\W_]+(?:[-'’][^\W_]+)*")
 BETU = re.compile(r"[^\W\d_]")
 
@@ -84,8 +90,14 @@ FONEV_VEG = re.compile(
     r"|on|en|ön|ért|ig|ként|kor|nál|nél)?$"
 )
 FONEV_KIVETEL = {"kevés", "hálás", "kevésbé", "mesés", "kedvezményes"}
-# Lexikalizálódott főnevek: a szó -ás/-és-re végződik, de nem igéből képzett jelölt.
-FONEV_LEXIKALIZALT = ("kérdés", "bekezdés", "szerződés")
+# Lexikalizálódott főnevek és bevett szakszavak: a szó -ás/-és-re végződik, de nem kell igére cserélni.
+# A „kérdés”, „bekezdés”, „szerződés” után a többit a szakértői átírások tartották meg
+# (NAV 2024b, Világos Beszéd 2025; docs/roadmap.md, 13. pont).
+FONEV_LEXIKALIZALT = (
+    "kérdés", "bekezdés", "szerződés",
+    "bevallás", "eljárás", "ellenőrzés", "kapcsolattartás", "lefoglalás", "nyugellátás",
+    "szolgáltatás", "vámkezelés", "változás",
+)
 
 KERUL = re.compile(
     r"\b([^\W\d_]+(?:ásra|ésre|ására|ésére))\s+(?:[^\W\d_]+\s+)?(kerül[^\W\d_]*|került[^\W\d_]*)\b"
@@ -384,12 +396,12 @@ def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
     """Minden jelzés egy szabályhoz kötve: beépített mutató, katalógusminta vagy szótárpár."""
     ki = []
 
-    def uj(sid, honnan, mi, db, pelda="", javaslat="", mikor_nem=""):
+    def uj(sid, honnan, mi, db, pelda="", javaslat="", mikor_nem="", sulyossag=None):
         d = szabalyok.get(sid, {})
         ki.append({
             "szabaly": sid,
             "cim": d.get("cim", ""),
-            "sulyossag": d.get("sulyossag", "kozepes"),
+            "sulyossag": sulyossag or d.get("sulyossag", "kozepes"),
             "ellenorzes": d.get("ellenorzes", "vegyes"),
             "kor": d.get("alkalmazasi_kor", "altalanos"),
             "honnan": honnan,
@@ -404,7 +416,7 @@ def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
         for kulcs in d.get("meres", []):
             db = metrika_db(e, kulcs)
             if db:
-                uj(sid, "mutató", METRIKAK.get(kulcs, kulcs), db)
+                uj(sid, "mutató", METRIKAK.get(kulcs, kulcs), db, sulyossag=METRIKA_SULYOSSAG.get(kulcs))
         for mt in d.get("minta", []):
             talalat = list(re.finditer(mt["regex"], folyo, re.IGNORECASE))
             if talalat:

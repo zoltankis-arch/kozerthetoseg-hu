@@ -9,6 +9,11 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 
 ## [Kiadatlan]
 
+### Változott
+
+- A mérés mutatónként is kaphat saját súlyosságot (`meres.METRIKA_SULYOSSAG`). A szakértői előtte–utána párokon kalibrálva (65 pár, NAV 2024b, Világos Beszéd 2025, EU 2013): a főnevesítési jelölt (K042) alacsony, mert az átírt mondatok majdnem felében is megmaradt. Az „által / történő / való” mutató közepes marad: minden átírásból eltűnt.
+- A főnevesítési jelölt kihagyja a szakértői átírásokban megmaradó bevett szakszavakat: bevallás, eljárás, ellenőrzés, kapcsolattartás, lefoglalás, nyugellátás, szolgáltatás, vámkezelés, változás.
+
 ### Javítva
 
 - A több szabályhoz kötött beépített mutató (például a hosszú szavak a K029 és a K032 alatt, a mondathossz a K020 és a K023 alatt) az összesítésben egyszer számít. Új függvény: `meres.egyszer_szamolva()`; ezt használja a `--max-jelzes` és a `tools/eval_osszesit.py`. A jelentés szabályonkénti táblázata nem változott.

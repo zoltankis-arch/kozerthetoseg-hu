@@ -191,3 +191,18 @@ def test_a_mutatoval_fedett_szotarpar_egyszer_szamit():
     egyszer = meres.egyszer_szamolva(j)
     assert not any(x["honnan"] == "szótár" and x["mi"] == "„történő”" for x in egyszer)
     assert any(x["honnan"] == "mutató" and x["mi"] == meres.METRIKAK["altal_torteno_valo"] for x in egyszer)
+
+
+def test_a_fonevesitesi_jelolt_alacsony_a_torteno_kozepes():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    e, _ = meres.mer("A bevallás elektronikus úton történő benyújtására a megállapítás után kerül sor.", 20, 15)
+    folyo = e.pop("_folyo")
+    j = {x["mi"]: x for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["honnan"] == "mutató"}
+    assert j[meres.METRIKAK["fonevesites"]]["sulyossag"] == "alacsony"
+    assert j[meres.METRIKAK["altal_torteno_valo"]]["sulyossag"] == "kozepes"
+
+
+def test_a_bevett_szakszo_nem_fonevesitesi_jelolt():
+    e, _ = meres.mer("Az eljárás során a bevallást és az ellenőrzések eredményét a szolgáltatás változásaival együtt nézzük.", 20, 15)
+    szavak = {d["szo"] for d in e["fonevesites"]["leggyakoribbak"]}
+    assert not szavak & {"eljárás", "bevallást", "ellenőrzések", "szolgáltatás", "változásaival"}

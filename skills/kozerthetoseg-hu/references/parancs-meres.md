@@ -62,7 +62,7 @@ A szkript nem tudja megmérni:
 
 Ezeket olvasva kell megnézni. A szkript kimenete is kimondja ezt.
 
-A főnevesítési jelölt felszíni minta: néhány lexikalizálódott főnevet (kérdés, bekezdés, szerződés) kihagy, de más, nem igéből képzett szót is jelölhet.
+A főnevesítési jelölt felszíni minta: a lexikalizálódott főneveket és a szakértői átírásokban is megmaradó bevett szakszavakat (például kérdés, szerződés, eljárás, bevallás, ellenőrzés, változás) kihagyja, de más, nem igéből képzett szót is jelölhet. Ezért alacsony súlyosságú: a szakértői előtte–utána párok majdnem felében az átírt mondatban is maradt jelölt.
 
 ## Kimenet formája
 
