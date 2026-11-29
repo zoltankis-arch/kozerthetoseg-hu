@@ -49,6 +49,16 @@ Az [assets/sablonok/jelentes.md](../assets/sablonok/jelentes.md) szerinti jelent
 
 Ha a szöveg már közérthető, ezt mondd ki, és ne gyárts megállapítást. Kis javaslat (alacsony prioritás) lehet, de jelöld, hogy nem kötelező.
 
+### Mikor kész
+
+<a id="kesz"></a>
+
+A jelentés akkor kész, ha:
+
+1. Minden megállapításnál megvan a hely (rövid idézet), a szabály azonosítója, hogy miért baj az olvasónak, a javasolt átírás és a prioritás.
+2. A mérés minden magas és közepes jelzése vagy megállapítás lett, vagy a jelentés egy mondatban megmondja, miért nem az (például a szakértői gyakorlat szerint elfogadott).
+3. A „Mit nem vizsgált a jelentés” rész ki van töltve.
+
 ## Mit nem csinál
 
 - Nem írja át a szöveget (arra az `atiras` való); a javasolt átírás csak az adott szövegrészre vonatkozik.

@@ -44,6 +44,19 @@ Kötelező szöveget (jogszabály, előírt formula, jogszabályban megállapít
 8. Önellenőrzés az [ellenorzo-lista.md](ellenorzo-lista.md) kérdéseivel: azokat a csoportokat nézd végig, amelyek a szövegre vonatkoznak. Ha egy kérdésre nem a válasz, javíts, vagy írd a változtatások listájához, miért marad.
 9. Jogi szövegnél: zárómondat a [jogi.md](jogi.md) szerint.
 
+### Mikor kész
+
+<a id="kesz"></a>
+
+Az átírás akkor kész, ha mind a négy feltétel teljesül:
+
+1. A mérésben nincs magas súlyú jelzés. Ha mégis van, és nem javítható (például kötelező elem), a fő változtatások listája egy mondatban megmondja, miért marad.
+2. Minden közepes jelzésnél vagy javítottál, vagy a fő változtatások listájában egy mondatban indokolod, miért marad.
+3. A hűségtáblázatban nincs „megváltozott” vagy „kimaradt” elem indoklás nélkül.
+4. Az önellenőrzés minden vonatkozó kérdésére igen a válasz, vagy a változtatások listája megmondja, miért nem.
+
+Ha valamelyik nem teljesül, és nem tudod javítani, ne add késznek: a jelzések között mondd meg, mi hiányzik.
+
 ## Kimenet formája
 
 <a id="kimenet"></a>
