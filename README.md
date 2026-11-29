@@ -1,7 +1,7 @@
 # kozerthetoseg-hu
 
 [![Ellenőrzés](https://github.com/zoltankis-arch/kozerthetoseg-hu/actions/workflows/ellenorzes.yml/badge.svg)](https://github.com/zoltankis-arch/kozerthetoseg-hu/actions/workflows/ellenorzes.yml)
-[![Verzió](https://img.shields.io/badge/verzi%C3%B3-1.7.1-blue)](CHANGELOG.md)
+[![Verzió](https://img.shields.io/badge/verzi%C3%B3-1.8.0-blue)](CHANGELOG.md)
 [![Licenc: MIT és CC BY 4.0](https://img.shields.io/badge/licenc-MIT%20%2B%20CC%20BY%204.0-green)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-specifik%C3%A1ci%C3%B3-informational)](https://agentskills.io/specification)
 
@@ -21,7 +21,13 @@ Egy hatósági hiánypótlási felhívás egyetlen mondata, átírás előtt (37
 
 A teendő és a határidő a levél elejére került (K002, K003). A hosszú mondatból három rövid lett (K020), a „kerül”-szerkezetek helyére cselekvő ige (K043), a jogszabályhely a mondat végére (K012). Az átírás után a skill tételesen ellenőrizte, hogy a 15 nap, a kezdőnapja, a jogkövetkezmény és a jogszabályhely változatlan maradt. A teljes levél és a hűségtáblázat: [examples/hianypotlasi-felhivas/](examples/hianypotlasi-felhivas/).
 
-Vak összevetésben 14 feladatot futtattunk le ugyanazzal a modellel, a skill-lel és nélküle. A bíráló mind a 14 esetben a skill válaszát tartotta jobbnak. A skill a 62 elvárásból 61-et teljesített, a skill nélküli változat 22-t. Az eredmények és a korlátaik: [evals/eredmenyek/](evals/eredmenyek/iteracio-2/osszesites.md).
+14 feladatot futtattunk le ugyanazzal a modellel, a skill-lel és nélküle. A skill a 62 elvárásból 61-et teljesített, a skill nélküli változat 22-t. Az öt összevethető átírást egy vak bíráló a katalógus 83 szabálya mentén is összevetette, úgy, hogy nem tudta, melyik szöveg készült a skill-lel, és nem látta az elvárásokat. Mind az ötször a skill-lel írt szöveget tartotta jobbnak; a szabályonkénti döntésekből 52 a skill, 22 a skill nélküli változat javára dőlt el. Az eredmények és a korlátaik: [evals/eredmenyek/](evals/eredmenyek/iteracio-2/osszesites.md).
+
+## Legutóbbi változások
+
+**1.8.0 (2026. november 29.):** a mérőszkriptet 65 szakértői előtte–utána páron kalibráltuk (NAV, Világos Beszéd, EU). Kevesebb téves jelzés: a szakértői átírásokban 29 helyett 5 mondatban marad közepes vagy magas jelzés. Új: vak páros bírálat szabályonként az evalokhoz.
+
+Minden változás: [CHANGELOG.md](CHANGELOG.md). A következő lépések: [docs/roadmap.md](docs/roadmap.md).
 
 ## Öt tipikus hiba
 

@@ -9,6 +9,8 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 
 ## [Kiadatlan]
 
+## [1.8.0] - 2026-11-29
+
 ### Hozzáadva
 
 - Vak páros bírálat szabályonként (`tools/vak_biralat.py`, roadmap 19. pont). A bíráló a két átírt szöveget a katalógus 83 szabálya mentén veti össze; nem tudja, melyik készült a skill-lel, és nem látja az elvárásokat. A kimenetről szóló megjegyzések (például „A skill nem talál ki határidőt”) mindkét szövegből kimaradnak. Az összesítés (`tools/eval_osszesit.py`) szabályonként is közli az eredményt.
@@ -30,6 +32,8 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 - Az evalok jelzésszám-átlaga csak az összevethető átírásokból számol. Kötelező szövegnél (5., 6., 14. eval) és auditnál (1. eval) a skill szándékosan nem ír át szabadon, ezért ezek kimaradnak; az `evals.json` és az iteráció metaadata `jelzes_osszevetheto` mezővel jelöli őket. A két javítás után az érték skill-lel 8,7, nélküle 9,6 jelzés 100 szóra (5 átírás); a korábbi 10,8 és 9,6 ezt a két hibát tartalmazta. A „Változott” rész kalibrációja után: 2,6 és 2,5.
 - Ha egy szótárpárt egy beépített mutató is számol (a „történő”, „által”, „való” szót az „által / történő / való” mutató), az összesítésben egyszer számít (`meres.MUTATO_SZOTAR_FEDES`). A NAV 2024b párjain a „történő” 20 mondatban kétszer jelzett.
 - A kettős tagadás jelölése (K026, K046) nem veszi tagadó szónak a „kizárólag”, „kizárólagos” alakot. A NAV 2024b előtte–utána párjain ez volt az egyetlen ilyen jelzés a szakértői átírásban („Ha nem ön a kizárólagos tulajdonos…”).
+
+A szabálykatalógus verziója 1.4.1: a K020 mérése és a K080 keresőmintája változott, új szabály vagy forrás nincs.
 
 A kalibráció eredménye: a 65 szakértői előtte–utána pár eredeti mondatai közül 53-ban van magas vagy közepes jelzés, az átírt mondatok közül 5-ben (korábban 29-ben jelzett csak a főnevesítési jelölt).
 
