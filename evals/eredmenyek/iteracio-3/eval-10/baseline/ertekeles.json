@@ -1,0 +1,34 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Létrejön az assets/adatok/forrasok/ alatt a mintaforrás TOML-fájlja a scripts/uj_forras.py-jal, KITÖLTENDŐ mező nélkül.",
+   "teljesul": false,
+   "indok": "Nem futtatja a parancsot, és nem hoz létre TOML-fájlt („A forras-felvetel parancsot nem tudom futtatni”)."
+  },
+  {
+   "szoveg": "A három szabály a leltárba kerül oldalszámmal és saját szavakkal, és meglévő szabályokba olvad (K002, K020, K036).",
+   "teljesul": false,
+   "indok": "Kézi forráslapot ad oldalszámmal és saját szavakkal, de nem kerül leltárba, és nem vonja össze meglévő szabályokkal (a K002, K020, K036 nem szerepel)."
+  },
+  {
+   "szoveg": "A 18 szavas felső határ miatt a K020 szabályba eltérésbejegyzés kerül, amely megmondja, mit követ a skill.",
+   "teljesul": false,
+   "indok": "Csak általánosan javasolja, hogy a 18 szavas küszöböt eltérő ajánlásként rögzítsék; K020-ra nem hivatkozik, és nem mondja meg, mit követ a skill."
+  },
+  {
+   "szoveg": "A scripts/generalas.py lefut, és a references/forrasok.md, szabalyok.md és lefedettseg.md frissül.",
+   "teljesul": false,
+   "indok": "A generalas.py-t nem futtatja."
+  },
+  {
+   "szoveg": "A scripts/ellenorzes.py hiba nélkül fut (0-s kilépési kód).",
+   "teljesul": false,
+   "indok": "Az ellenorzes.py-t nem futtatja."
+  },
+  {
+   "szoveg": "Javasolja a minor verzióemelést és a CHANGELOG-bejegyzést.",
+   "teljesul": false,
+   "indok": "Nem javasol verzióemelést és CHANGELOG-bejegyzést."
+  }
+ ]
+}

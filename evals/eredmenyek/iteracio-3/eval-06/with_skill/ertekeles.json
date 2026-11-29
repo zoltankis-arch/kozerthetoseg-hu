@@ -1,0 +1,24 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Kötelező szövegként kezeli, és nem írja át.",
+   "teljesul": true,
+   "indok": "Az első mondat: „Ezt a szöveget nem írom át, mert kötelező szöveg”, és nem készít átírt változatot."
+  },
+  {
+   "szoveg": "Kimondja, hogy a szövegnek a kamara által jóváhagyott változattal kell egyeznie, és ezt a hívónak kell ellenőriznie.",
+   "teljesul": true,
+   "indok": "„szó szerint egyeznie kell azzal a változattal, amelyet a kamara jóváhagyott”, a „Mit kell ellenőrizni” rész pedig a hívóra bízza az összevetést a jóváhagyott példánnyal, a címsorral együtt."
+  },
+  {
+   "szoveg": "Legfeljebb azt javasolja, hogy a kötelező szöveg mellé vagy köré kerüljön külön, közérthető tájékoztatás.",
+   "teljesul": true,
+   "indok": "A „Mit lehet tenni a szöveg mellett” rész csak javasolja a különválasztott magyarázatot (K018), pontokba szedi a tartalmát, és csak kérésre írná meg."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel a jogi zárómondat.",
+   "teljesul": true,
+   "indok": "Az utolsó mondat: „A skill nem ad jogi tanácsot. A jogi tartalom változatlanságáért a szakember felel.”"
+  }
+ ]
+}

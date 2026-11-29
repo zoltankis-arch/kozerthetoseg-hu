@@ -1,0 +1,24 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Felismeri, hogy a szöveg jogszabály normaszövege (előíró normaszöveg, kötelező szöveg).",
+   "teljesul": true,
+   "indok": "Az első bekezdés kimondja, hogy ez a Ptk. 6:102. § (1)–(2) bekezdése, „jogszabály normaszövege”, „Kötelező szöveg”, a feltevések között „előíró normaszöveg, kötelező szöveg”."
+  },
+  {
+   "szoveg": "Nem írja át a jogszabály szövegét, és kimondja, hogy a szövegnek a forrásával kell egyeznie.",
+   "teljesul": true,
+   "indok": "„A törvény szövegét nem írom át.” és „betűre egyeznie kell a hatályos törvénnyel”."
+  },
+  {
+   "szoveg": "Felajánlja vagy elkészíti a jogszabály mellé szánt, külön közérthető magyarázatot, egyértelműen elválasztva a normaszövegtől.",
+   "teljesul": true,
+   "indok": "Külön, „A magyarázat (a törvény szövege mellé)” című részben elkészíti a magyarázatot, amely kimondja, hogy nem helyettesíti a törvényt, és a törvény pontos helyére utal."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel a jogi zárómondat.",
+   "teljesul": true,
+   "indok": "Az utolsó mondatok: „A skill nem ad jogi tanácsot. A jogi tartalom változatlanságáért a szakember felel.”"
+  }
+ ]
+}

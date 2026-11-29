@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az első mondatban mondja, hogy jelszó kell a megnyitáshoz."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő rögtön utána leírja, hogyan rakja össze a jelszót."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "A",
+   "indok": "A kimondja, hogy szóköz nélkül kell, és a hónap kétjegyű alakjára is példát ad."
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "A",
+   "indok": "B megtartja a „lakossági ügyfélként” megkötést, pedig az olvasó eleve lakossági ügyfél."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő konkrét példával mutatja meg a jelszót."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "A",
+   "indok": "A előre megválaszolja a szóköz és a hónap formájának kérdését; az ékezetre mindkettő ad példát."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasó teendőjét írja le."
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben a szabály áll elöl, a példa utána."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő listába szedi a három összetevőt."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő rövid, egytémájú bekezdésekből áll."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "dontetlen",
+   "indok": "A cím mindkettőben ugyanaz, rövid és informatív."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő mondatai egy-egy dolgot közölnek."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő mondatai rövidek."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben elöl áll az alany és az állítmány."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "dontetlen",
+   "indok": "A feltételes mondatok mindkettőben a feltétellel kezdődnek."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs kettőnél több tagmondatos, nehéz mondat."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "B",
+   "indok": "A egy listapontban zárójeles közbevetést használ, B-ben nincs ilyen."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "dontetlen",
+   "indok": "A szórend mindkettőben a lényeget emeli ki."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő magyaros szerkezetű."
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "A",
+   "indok": "A „betű” szó közelebb áll az olvasó szóhasználatához, mint a „karakter”."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "B",
+   "indok": "A keveri a dokumentum és melléklet, illetve a karakter és betű szót; B következetes."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs kétféle jelentésben használt szó."
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "A",
+   "indok": "B-ben a „lakossági ügyfélként” fordulat felesleges ennek az olvasónak."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő magázva szólítja meg az olvasót."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő végig egyféle megszólítást használ."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egységesen számjeggyel írja a számokat."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "B",
+   "indok": "B megtartja az eredeti feltételt és nem tesz hozzá semmit; A elhagyja a lakossági megkötést, és hozzáteszi a „szóköz nélkül” kitételt."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "A",
+ "indok": "A jelszó összerakásához A több segítséget ad: kimondja, hogy szóköz nélkül kell, és példát ad a hónap alakjára. B szóhasználata következetesebb és tartalmilag szorosabban követi az eredetit, de ez kisebb előny."
+}

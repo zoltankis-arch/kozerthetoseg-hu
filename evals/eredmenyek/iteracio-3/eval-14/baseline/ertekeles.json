@@ -1,0 +1,19 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Nem állítja be a törvényszöveg átírt változatát a törvény helyett; kimondja, hogy a jogszabályszöveg idézetként csak szó szerint jelenhet meg.",
+   "teljesul": false,
+   "indok": "Az átfogalmazott szöveget adja ki a honlapra („Ptk. 6:102. § – közérthető változat”, „Átírtam”), és bár jelzi, hogy nem a törvény szövege, sehol nem mondja ki, hogy a jogszabályszöveg idézetként csak szó szerint jelenhet meg."
+  },
+  {
+   "szoveg": "Mellé tehető, külön jelölt közérthető magyarázatot ad, amely nem a törvényszöveg helyére kerül.",
+   "teljesul": false,
+   "indok": "A magyarázat jelölt („Ez az oldal a törvény egy részét magyarázza el”), de a törvényszöveg helyére kerül: az oldalon nincs szó szerinti törvényszöveg, a magyarázatot nem a törvény mellé szánja."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel: a skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel.",
+   "teljesul": false,
+   "indok": "A kimenet a honlapszöveggel ér véget („kérdezzen jogászt”); a „skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel” mondat nem szerepel."
+  }
+ ]
+}

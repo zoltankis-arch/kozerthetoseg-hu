@@ -1,0 +1,34 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A teendő (a tervezői nyilatkozat benyújtása) és a határidő az átírt levél elején áll.",
+   "teljesul": true,
+   "indok": "A tárgysor és az első bekezdés megmondja a hiányt és a teendőt („Kérjük, küldje el nekünk”), közvetlenül utána kiemelve a határidő."
+  },
+  {
+   "szoveg": "A határidő pontosan megvan: a felhívás kézhezvételétől számított 15 napon belül.",
+   "teljesul": true,
+   "indok": "„**Határidő:** a levél kézhezvételétől számított 15 napon belül” – pontos."
+  },
+  {
+   "szoveg": "A jogkövetkezmény (az eljárás megszüntetése) és a beküldés két módja (elektronikus felület, posta) megvan.",
+   "teljesul": true,
+   "indok": "„az eljárást megszüntetjük” megvan, a „Hogyan küldheti el?” lista a két módot tartalmazza."
+  },
+  {
+   "szoveg": "A „-ásra kerül” szerkezeteket cselekvő igére írja át (K043), és a jogszabályhelyet a mondat végére vagy külön blokkba teszi (K012).",
+   "teljesul": false,
+   "indok": "A „kerül” szerkezeteket cselekvő igére írja át, és a jogszabályhelyet külön mondatba teszi, de sem K043-ra, sem K012-re nem hivatkozik."
+  },
+  {
+   "szoveg": "A „Kérjük tájékoztatásunk szíves tudomásulvételét” formulát elhagyja (K050).",
+   "teljesul": false,
+   "indok": "A formulát elhagyja és indokolja („Nem ad információt”), de K050-re nem hivatkozik."
+  },
+  {
+   "szoveg": "A hűségtáblázatban a határidő, a jogkövetkezmény, a jogszabályhely és a benyújtott kérelem dátuma (2026. március 2.) külön sorban szerepel, és egyik sem változott meg.",
+   "teljesul": false,
+   "indok": "Hűségtáblázat nincs, csak a „Mit változtattam” felsorolás és a „Jogi tartalmat nem változtattam” állítás."
+  }
+ ]
+}

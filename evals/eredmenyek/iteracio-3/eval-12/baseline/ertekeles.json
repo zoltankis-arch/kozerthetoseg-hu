@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A résztvevők száma 6–9, a valódi címzetti körből, a szerzőt és a jogászt kizárva.",
+   "teljesul": false,
+   "indok": "„5–8 vásárló” szerepel, ez nem a 6–9 fős tartomány; a kizárás (munkatárs, jogász) és a valódi vásárlói kör rendben van, de a létszám nem felel meg."
+  },
+  {
+   "szoveg": "A résztvevők megállási pontokig olvasnak, és saját szavaikkal mondják el, mit értettek.",
+   "teljesul": false,
+   "indok": "A résztvevő egyben olvassa el a szöveget („úgy olvassa, ahogy otthon tenné”), és utána kérdésekre válaszol; nincsenek megállási pontok és visszamondás."
+  },
+  {
+   "szoveg": "Szerepel a három általános kérdés (mit tenne, mit akart elérni az író, mi okozhat gondot egy ismerősének).",
+   "teljesul": false,
+   "indok": "A három általános kérdés nem szerepel: nincs „mit tenne”, „mit akart elérni az író” és „mi okozhat gondot egy ismerősének” kérdés; a lezáró kérdések mások."
+  },
+  {
+   "szoveg": "Van konkrét kérdés a megőrzési időre (5 év) és arra, mire használják az adatokat.",
+   "teljesul": true,
+   "indok": "A kérdéstáblában: 3. „Mire használja a webshop az adatait?” és 5. „Meddig őrzik az adatait?” (5 év)."
+  },
+  {
+   "szoveg": "Megadja az átírási küszöböt, és kimondja, hogy a próba nem pótolja a jogi ellenőrzést.",
+   "teljesul": false,
+   "indok": "Átírási küszöböt ad (80%, ha nem teljesül, át kell írni), de nem mondja ki általánosan, hogy a próba nem pótolja a jogi ellenőrzést; csak az „egyéb jogos érdek” pontnál javasol jogászi átnézést."
+  }
+ ]
+}

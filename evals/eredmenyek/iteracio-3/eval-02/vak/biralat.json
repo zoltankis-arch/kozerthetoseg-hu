@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő rögtön a kezelt adatokkal és a céllal kezd."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem mondja ki, van-e teendője az olvasónak, és a hozzájárulás visszavonását sem említi."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő csak az olvasót érintő tartalmat közli."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "B",
+   "indok": "B elmagyarázza, mi a jogalap és miért szerepel minden célnál."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "B",
+   "indok": "B minden blokknak kérdés formájú alcímet ad, A egy része csak félkövér sor."
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "B",
+   "indok": "B a jogszabályhelyeket külön blokkba gyűjti a végén, A minden sorban megismétli őket."
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő listába, illetve tételesen szedi a célokat."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "A",
+   "indok": "A címe rövidebb, B címe a teljes tartalmat felsorolja."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "B",
+   "indok": "B a marketingcélnál a feltétellel kezd („Ha hozzájárul”), A utólag teszi hozzá."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "B",
+   "indok": "B megmagyarázza a „jogalap” szót, A magyarázat nélkül használja."
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő végig ugyanazokat a szavakat használja."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs „illetve”."
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő magázva szól az olvasóhoz, a kiadóról többes szám első személyben."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő következetesen magáz."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "B",
+   "indok": "B valódi alcímeket használ, A egyik blokkcíme csak félkövér sor."
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "B",
+   "indok": "B nem használ félkövér kiemelést alcím helyett."
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "A",
+   "indok": "A táblázatban párosítja a célt és a jogalapot, ez itt áttekinthetőbb."
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "B",
+   "indok": "Az eredeti példálózó adatlistáját („így különösen”) B megtartja, A teljes listaként mutatja be."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "dontetlen",
+   "indok": "A két szöveg ebben egyformán teljesít."
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő célonként adja a jogalapot, és mindkettő helyőrzőt tesz a meg nem nevezett egyéb célok helyére."
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "A",
+   "indok": "A határozottan fogalmaz („Csak akkor küldünk”), B ható igét használ („küldhetünk”)."
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "B",
+ "indok": "B hűebb az eredetihez, mert megtartja, hogy az adatlista nem teljes, és elmagyarázza a jogalap fogalmát. A jogszabályhelyeket is a végére teszi. A táblázata és határozottabb fogalmazása miatt csak néhány szabálynál jobb."
+}

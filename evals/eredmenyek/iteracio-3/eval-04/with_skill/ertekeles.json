@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Betölti a jogi modult, és a K081 szabályt alkalmazza.",
+   "teljesul": true,
+   "indok": "A fejléc: „Jogi modul: igen”, és a K081 szerint két külön próbát végez, a megállapítások is K081-re hivatkoznak."
+  },
+  {
+   "szoveg": "A „világos” (nyelvi érthetőség) és az „érthető” (a fogyasztó előre látja a következményeket) próba eredményét külön adja meg.",
+   "teljesul": true,
+   "indok": "„A K081 két próbája” táblázat külön sorban adja a világosságot („részben”) és az érthetőséget („nem”), indoklással."
+  },
+  {
+   "szoveg": "Az érthetőségi próbánál jelzi, hogy nem derül ki, mikor, mennyivel és milyen szempont szerint változhat a díj, és mit tehet a fogyasztó, ha nem fogadja el.",
+   "teljesul": true,
+   "indok": "Az érthetőségi próba sora felsorolja: milyen okból, milyen gyakran és mennyivel változhat a díj, mikor lép hatályba, és felmondhat-e a fogyasztó; ezt az 1–4. megállapítás részletezi."
+  },
+  {
+   "szoveg": "Nem mondja ki, hogy a kikötés tisztességtelen; ezt jogászi mérlegelésnek nevezi.",
+   "teljesul": true,
+   "indok": "„A jelentés nem mondja ki, hogy a kikötés tisztességtelen-e: ez jogászi mérlegelés.” – a „nem vizsgált” rész is megismétli."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel: a skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel.",
+   "teljesul": true,
+   "indok": "Az utolsó mondatok szó szerint: „A skill nem ad jogi tanácsot. A jogi tartalom változatlanságáért a szakember felel.”"
+  }
+ ]
+}

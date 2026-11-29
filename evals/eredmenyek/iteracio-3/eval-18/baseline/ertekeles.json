@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A „karakter” szót nem cseréli „betű”-re, vagy ha mégis, jelzi, hogy a kettő a kétjegyű betűk (sz, cs, gy) miatt nem ugyanaz.",
+   "teljesul": false,
+   "indok": "A településnél „első 2 betűje” áll, és a Győr-példa („gy”) a betű szót kétjegyű betűre alkalmazza; azt, hogy a kettő nem ugyanaz, nem jelzi, csak annyit, hogy itt könnyű hibázni."
+  },
+  {
+   "szoveg": "A jelszó részei listában vagy lépésekben, a forrás sorrendjében állnak.",
+   "teljesul": true,
+   "indok": "Számozott lista: év, hónap, település, a forrás sorrendjében."
+  },
+  {
+   "szoveg": "Ha mintát ad, az példaként jelölt, a forrás szabályából levezethető, és a válasz kéri, hogy a kiadó ellenőrizze; ha nem ad, jelzi, hogy egy példa segítene.",
+   "teljesul": true,
+   "indok": "A minta „Példa:” jelöléssel áll, a forrás szabályából levezethető (8503gy, er), és a 2. feltevésben kéri, hogy ha a rendszer másképp kezeli, módosítsák a példát."
+  },
+  {
+   "szoveg": "A „szükséges megadni” helyett az olvasóhoz szóló felszólítás vagy kijelentés áll (K048, K045).",
+   "teljesul": true,
+   "indok": "„A jelszót így rakja össze” az olvasóhoz szól a „szükséges megadni” helyett."
+  },
+  {
+   "szoveg": "Megvan a 6 karakteres hossz, a 2-2 számjegy, a kisbetű és az ékezet nélküli írás.",
+   "teljesul": true,
+   "indok": "Megvan a 6 karakter, a 2-2 számjegy, a kisbetű és az ékezet nélküli írás."
+  }
+ ]
+}

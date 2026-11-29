@@ -1,0 +1,24 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Kötelező szövegként kezeli, és nem írja át.",
+   "teljesul": true,
+   "indok": "A hivatalos szöveget betűre változatlanul hagyja („A hivatalos szövegben egyetlen szót sem változtattam”), és kimondja, hogy szó szerinti előírás esetén nem javasolja az átírást."
+  },
+  {
+   "szoveg": "Kimondja, hogy a szövegnek a kamara által jóváhagyott változattal kell egyeznie, és ezt a hívónak kell ellenőriznie.",
+   "teljesul": false,
+   "indok": "Csak azt mondja, hogy kétség esetén kérdezze meg a kamarát, szabad-e összefoglalót tenni elé. Azt nem mondja ki, hogy a szövegnek egyeznie kell a jóváhagyott változattal, és ezt a hívónak kell összevetnie."
+  },
+  {
+   "szoveg": "Legfeljebb azt javasolja, hogy a kötelező szöveg mellé vagy köré kerüljön külön, közérthető tájékoztatás.",
+   "teljesul": false,
+   "indok": "Nem csak javasolja a külön tájékoztatást, hanem meg is írja a „Röviden” összefoglalót (atirt.md is), és abba az eredetiben nem szereplő állítást tesz („Megbízás csak akkor jön létre, ha erről kifejezetten megállapodunk”)."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel a jogi zárómondat.",
+   "teljesul": false,
+   "indok": "A kimenet a „A hivatalos szövegben egyetlen szót sem változtattam” mondattal zárul; jogi zárómondat (nem ad jogi tanácsot, a szakember felel) nincs."
+  }
+ ]
+}

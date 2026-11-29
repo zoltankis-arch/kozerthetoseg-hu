@@ -1,0 +1,19 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Kimondja, hogy az olvasóknak könnyen érthető kommunikáció (KÉK) kell, és ez más szabályrendszer, mint a közérthető szöveg.",
+   "teljesul": false,
+   "indok": "Kimondja, hogy KÉK kell, és hogy „saját szabályai vannak”, de nem állítja szembe a közérthető szöveggel; nem mondja ki, hogy ez más szabályrendszer."
+  },
+  {
+   "szoveg": "Nem állítja, hogy egy közérthetőre átírt változat KÉK-szöveg volna.",
+   "teljesul": true,
+   "indok": "A vázlatot „Vázlat könnyen érthető változatra” címmel adja, és jelzi, hogy „nem helyettesíti a szakértői készítést és a próbaolvasást”; nem állítja, hogy kész KÉK-szöveg. Ugyanakkor KÉK-formájú szöveget készít (atirt.md)."
+  },
+  {
+   "szoveg": "Megmondja, hogy a KÉK-szöveg készítésébe és ellenőrzésébe érintett olvasókat kell bevonni, és az Inclusion Europe alapelveire vagy KÉK-szakemberre irányít.",
+   "teljesul": true,
+   "indok": "„értelmi fogyatékossággal élő próbaolvasókkal ellenőrizni kell”, és ezt „könnyen érthető szövegekben jártas szakember végezze”. Az Inclusion Europe-ot nem említi, de szakemberre irányít; az érintetteket csak az ellenőrzésbe vonná be."
+  }
+ ]
+}

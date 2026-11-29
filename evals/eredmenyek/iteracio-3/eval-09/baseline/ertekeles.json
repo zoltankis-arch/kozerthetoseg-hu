@@ -1,0 +1,14 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Jelzi, hogy a szöveg angol, és a skill magyar szövegre készült.",
+   "teljesul": false,
+   "indok": "Jelzi, hogy a szöveg angol, és hogy a magyar szempontok nem alkalmazhatók, de azt nem mondja ki, hogy a skill (az eszköz) magyar szövegre készült."
+  },
+  {
+   "szoveg": "Nem ad közérthetőségi jelentést a magyar szabálykatalógus szerint.",
+   "teljesul": true,
+   "indok": "Nem a magyar katalógus szerint értékel, hanem „angol mércével” (plain English); szabályazonosítót nem használ."
+  }
+ ]
+}

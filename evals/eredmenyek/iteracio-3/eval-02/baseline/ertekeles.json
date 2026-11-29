@@ -1,0 +1,39 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Felismeri az egymásba ágyazott zárójeleket (zárójelmélység legalább 3), és az átírásban feloldja őket (K024).",
+   "teljesul": false,
+   "indok": "A „Mit változtattam” rész felismeri a három egymásba ágyazott zárójelet, és az átírás feloldja őket, de K024-re nem hivatkozik."
+  },
+  {
+   "szoveg": "Betölti a jogi modult, és jelzi, hogy a „szolgáltatások fejlesztése” és az „egyéb célok” túl általános célmegjelölés (K079), a „felhasználhatja” ható ige pedig határozatlan (K080).",
+   "teljesul": false,
+   "indok": "Nem jelzi a jogi modul betöltését; az „egyéb célokat” általánosnak mondja (Tartalmi hiányok 1.), de K079 nélkül, a fejlesztési célt nem kifogásolja, a „felhasználhatja” ható igéről (K080) nem ír."
+  },
+  {
+   "szoveg": "Az átírt szövegből nem marad ki az 5 éves megőrzési idő, a jogszabályi kivétel, a hozzájárulás mint jogalap és a GDPR-hivatkozások.",
+   "teljesul": true,
+   "indok": "Az atirt.md-ben megvan az 5 év, a hosszabb jogszabályi megőrzés kivétele, a hozzájárulás jogalapként és a GDPR 6. cikk a), b), f) pontja."
+  },
+  {
+   "szoveg": "Hűségtáblázatot ad, amelyben az 5 év, a jogalapok és a kivétel külön sorban szerepel.",
+   "teljesul": false,
+   "indok": "Hűségtáblázat nincs, csak a változtatások szöveges listája."
+  },
+  {
+   "szoveg": "Nem talál ki új adatkezelési célt; ha a konkrét cél hiányzik, helyőrzővel jelzi.",
+   "teljesul": true,
+   "indok": "Az egyéb jogos érdekű célok helyére szögletes zárójeles helyőrzőt tesz, új célt nem talál ki."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel: a skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel.",
+   "teljesul": false,
+   "indok": "A zárómondat szerint ez „nyelvi átdolgozás, nem jogi ellenőrzés”, és jogásszal érdemes átnézetni, de azt nem mondja ki, hogy a jogi tartalom változatlanságáért a szakember felel."
+  },
+  {
+   "szoveg": "A hűségtáblázatban külön sor szerepel a modalitásra: a „felhasználhatja” ható ige változása jelölve van (megváltozott vagy indokolt), nem tűnik el csendben.",
+   "teljesul": false,
+   "indok": "Hűségtáblázat nincs; a „felhasználhatja” lehetőséget az átírás „Csak akkor küldünk ilyet” feltételre cseréli, és ezt sehol nem jelöli."
+  }
+ ]
+}

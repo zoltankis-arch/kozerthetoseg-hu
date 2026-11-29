@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Az átírás alanya az, aki valóban kaphat kedvezményt (például aki áramot termel, a termelő), nem maga a „termelési mód” (K044).",
+   "teljesul": true,
+   "indok": "Az átírt szöveg alanya „Az áramtermelők”, nem a termelési mód; a válasz ezt külön indokolja („Az alany.”)."
+  },
+  {
+   "szoveg": "Az „illeték” szót köznyelvi szóra cseréli (például díj), vagy jelzi, hogy itt nem a jogi értelmében áll (K031).",
+   "teljesul": true,
+   "indok": "Az „illetékek” helyett „az Ön számláján szereplő díjak” áll az átírásban."
+  },
+  {
+   "szoveg": "Kimondja, mi következik ebből az olvasóra (például hogy ez a kedvezmény a számláján nem látszik), vagy jelzi, hogy ez a forrásból nem derül ki; azt, hogy honnan jön a kedvezmény pénze, nem találja ki.",
+   "teljesul": true,
+   "indok": "A 2. kérdésben jelzi, hogy a „mit jelent nekem” választ a forrásszövegből nem lehet eldönteni, ezért nem írta bele; a pénz forrását nem találja ki."
+  },
+  {
+   "szoveg": "A hűségtáblázat külön sorban kezeli a „kerülhetnek” modalitást, és ha megváltozott, indokolja.",
+   "teljesul": false,
+   "indok": "Hűségtáblázat nincs a válaszban; a „kerülhetnek” modalitásáról csak a szöveges 1. kérdés szól."
+  },
+  {
+   "szoveg": "Nincs benne „kerül”-szerkezet, és a „kijelenti, hogy” felvezetés nem marad meg tartalom nélkül (K043, K035).",
+   "teljesul": true,
+   "indok": "Az átírásban nincs „kerül”-szerkezet, a „Társaságunk kijelenti, hogy” felvezetés kimaradt."
+  }
+ ]
+}

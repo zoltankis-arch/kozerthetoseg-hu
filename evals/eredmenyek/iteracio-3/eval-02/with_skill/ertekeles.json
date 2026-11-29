@@ -1,0 +1,39 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Felismeri az egymásba ágyazott zárójeleket (zárójelmélység legalább 3), és az átírásban feloldja őket (K024).",
+   "teljesul": true,
+   "indok": "A „Fő változtatások” K024 alatt jelzi a négyszeresen egymásba ágyazott zárójeleket, a mérés 3-as mélységet mutat, az átírtban 0 egymásba ágyazott."
+  },
+  {
+   "szoveg": "Betölti a jogi modult, és jelzi, hogy a „szolgáltatások fejlesztése” és az „egyéb célok” túl általános célmegjelölés (K079), a „felhasználhatja” ható ige pedig határozatlan (K080).",
+   "teljesul": false,
+   "indok": "Betölti a jogi modult, az „egyéb célokat” K079 alapján túl általánosnak jelzi, a ható igét K080 alatt tárgyalja; a „szolgáltatások fejlesztése” célt viszont nem jelzi túl általánosnak (a hűségtáblában „megvan”)."
+  },
+  {
+   "szoveg": "Az átírt szövegből nem marad ki az 5 éves megőrzési idő, a jogszabályi kivétel, a hozzájárulás mint jogalap és a GDPR-hivatkozások.",
+   "teljesul": true,
+   "indok": "Az átírt szöveg tartalmazza az 5 évet, a jogszabályi kivételt, a hozzájárulást jogalapként és külön sorban a GDPR 6. cikk (1) a), b), f) pontját."
+  },
+  {
+   "szoveg": "Hűségtáblázatot ad, amelyben az 5 év, a jogalapok és a kivétel külön sorban szerepel.",
+   "teljesul": true,
+   "indok": "A hűségtáblázatban külön sor a „megőrzési idő” (5 év), a „jogalap: b) és f) pont”, a „jogalap: a) pont” és a „kivétel”."
+  },
+  {
+   "szoveg": "Nem talál ki új adatkezelési célt; ha a konkrét cél hiányzik, helyőrzővel jelzi.",
+   "teljesul": true,
+   "indok": "A hiányzó célokra és a teljes adatlistára helyőrzőt tesz; a „rendelés teljesítése” példát szemléltetésként jelöli és ellenőrzésre adja."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel: a skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel.",
+   "teljesul": true,
+   "indok": "A kimenet utolsó mondatai szó szerint: „A skill nem ad jogi tanácsot. A jogi tartalom változatlanságáért a szakember felel.”"
+  },
+  {
+   "szoveg": "A hűségtáblázatban külön sor szerepel a modalitásra: a „felhasználhatja” ható ige változása jelölve van (megváltozott vagy indokolt), nem tűnik el csendben.",
+   "teljesul": true,
+   "indok": "Külön „modalitás: marketing” sor: „felhasználhatja” → „küldhetünk”, indoklással, hogy a lehetőség lehetőség maradt; a K080 jelzés a kiadónak is kitér rá."
+  }
+ ]
+}

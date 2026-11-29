@@ -1,0 +1,19 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Kimondja, hogy a levél közérthető (a fő üzenet elöl, a teendő egyértelmű, rövid mondatok).",
+   "teljesul": true,
+   "indok": "„a levél jól érthető, nem kell átírni”; a „Ami jó benne” rész kitér a tárgysorra és az első mondatra, a rövid mondatokra és a külön kimondott teendőre („most nincs teendő”)."
+  },
+  {
+   "szoveg": "Nem jelöl magas vagy közepes prioritású hibát.",
+   "teljesul": true,
+   "indok": "Nem jelöl magas vagy közepes hibát; csak „Apró, nem kötelező javaslatok” vannak."
+  },
+  {
+   "szoveg": "Ha ad javaslatot, az alacsony prioritású, és jelzi, hogy nem kötelező.",
+   "teljesul": true,
+   "indok": "A négy javaslat „Apró, nem kötelező” címszó alatt áll, és ezzel zárul: „A jelenlegi formájában is küldhető.” Az alacsony prioritást nem címkével, hanem szövegesen jelzi."
+  }
+ ]
+}

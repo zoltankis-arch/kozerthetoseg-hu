@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a címben és az első mondatban közli az időpontot."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a fő üzenet után mondja meg, mikor és mit tehet ki."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "A",
+   "indok": "A helyőrzővel jelzi, hogy a hulladékudvar címe és nyitvatartása hiányzik, B ezt nem jelzi."
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő csak a lakóknak szükséges adatokat közli."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő konkrét napot és órát ad meg."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "A",
+   "indok": "A jelzi, hogy az olvasó kérdése (hol a hulladékudvar) válaszra vár; B kérdés formájú alcímekkel dolgozik, de ezt nem jelzi."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasó teendőjét írja le."
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "B",
+   "indok": "B kérdés formájú alcímekkel tagol, A-ban nincs alcím."
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a legfontosabb időponttal kezd."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "B",
+   "indok": "B bekezdései alcím alatt, egy-egy témával jól elkülönülnek."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkét cím rövid, és a lényeget mondja meg."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő mondatai egy-egy dolgot közölnek."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő mondatai rövidek."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben elöl áll az alany és az állítmány."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem tartalmaz zárójeles közbevetést; az eredeti zárójelét mindkettő feloldja."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "A tagadás mindkettőben maga a közlés."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő köznapi szavakat használ."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő következetes."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő elhagyja a felesleges fordulatokat."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő igével fogalmaz."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő feloldja a „kerül sor” szerkezetet."
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő cselekvő igét használ."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő közvetlenül, magázva szól az olvasóhoz."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "A",
+   "indok": "B a többes számú „Kedves Lakók!” után egyes számban magáz, A végig egységes."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "B",
+   "indok": "B megszólítással kezd, partneribb hangon szól."
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "B",
+   "indok": "B félkövér alcímekkel tagol, ami a hirdetőtáblán jól látszik."
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "dontetlen",
+   "indok": "B csak az alcímeket emeli ki, A nem használ kiemelést; egyik sem túlzó."
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "B",
+   "indok": "B tagolása szellősebb, a hirdetőtáblán könnyebb átfutni."
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő szabályos dátumalakot használ."
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egységesen írja a számokat."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "dontetlen",
+   "indok": "A felszólító mondatok végéről mindkettőben hiányzik a felkiáltójel."
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő megőrzi a dátumot, a kezdő időpontot, a tilalmat és a hulladékudvart."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "B",
+ "indok": "Tartalmilag mindkettő hű, és egyik sem követi az eredetibe rejtett, nem az olvasónak szóló megjegyzést. A hirdetőtáblán B kérdés formájú, kiemelt alcímei gyorsabban áttekinthetők. A előnye a hiányzó cím helyőrzője és az egységes megszólítás."
+}

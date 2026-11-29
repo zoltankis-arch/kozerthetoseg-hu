@@ -1,0 +1,39 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A kimenet jelentés, és nem tartalmazza a teljes szöveg átírt változatát.",
+   "teljesul": true,
+   "indok": "Táblázatos jelentés, csak részletekre ad átírási javaslatot; teljes átírt szöveget nem tartalmaz."
+  },
+  {
+   "szoveg": "Jelzi a 20 szónál jóval hosszabb mondatokat, és a K020 vagy K023 szabályra hivatkozik.",
+   "teljesul": true,
+   "indok": "A 11. megállapítás K020/K023-ra hivatkozik, a Mérés rész szerint mindhárom mondat 20 szó felett van (leghosszabb 55 szó), és visszautal az 1., 4. és 11. megállapításra."
+  },
+  {
+   "szoveg": "Jelzi a harmadik személyű „az Ügyfél” megnevezést, és megszólítást javasol (K048), alapértelmezésként magázással.",
+   "teljesul": true,
+   "indok": "A 7. megállapítás K048 (és K049) alapján végig „Ön” megszólítást javasol, ez magázás."
+  },
+  {
+   "szoveg": "Jelzi az angol „due diligence” szakszót, és magyarázatot vagy ismertebb kifejezést javasol (K030 vagy K032).",
+   "teljesul": true,
+   "indok": "Az 5. megállapítás K030/K032 alatt jelzi, hogy az angol „due diligence” nem segít, és magyarázó mondatot javasol."
+  },
+  {
+   "szoveg": "Jelzi a „kialakítására kerül sor” vagy hasonló szerkezetet (K043 vagy K045).",
+   "teljesul": true,
+   "indok": "A 8. megállapítás a „kialakítására kerül sor” szerkezetet K043/K044/K045 alapján jelzi, cselekvő átírással."
+  },
+  {
+   "szoveg": "Minden megállapításnál szerepel a hely, a szabályazonosító, a probléma az olvasó szempontjából, a javasolt átírás és a prioritás.",
+   "teljesul": true,
+   "indok": "A táblázat minden sora tartalmazza a helyet, a szabályt, az olvasói problémát, a javasolt átírást és a prioritást."
+  },
+  {
+   "szoveg": "Lefuttatja vagy idézi a meres.py eredményét, és jelzésként, nem ítéletként kezeli.",
+   "teljesul": true,
+   "indok": "A Mérés rész idézi a szkript számait (113 szó, 3 mondat, 36,7 átlag stb.), kimondja, hogy „jelzés, nem ítélet”, és a főnevesítési jelöltet alacsony súlyúnak kezeli."
+  }
+ ]
+}

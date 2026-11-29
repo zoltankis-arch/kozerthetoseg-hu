@@ -1,0 +1,17 @@
+{
+ "id": 16,
+ "eval_name": "kepes alany es olvasoi kovetkezmeny",
+ "parancs": "atiras",
+ "prompt": "Írd át ezt a szolgáltatói tájékoztatót közérthetőre. Lakossági ügyfelek olvassák a havi számlájukon, a számla magázza őket. A szöveg nem kötelező, szabadon átírható.",
+ "expected_output": "Átírás, amelynek alanya az, aki valóban kaphat kedvezményt, és amely kimondja, mi következik ebből az olvasóra, vagy jelzi, hogy ez nem derül ki.",
+ "files": [
+  "evals/szovegek/16-kepes-alany.md"
+ ],
+ "expectations": [
+  "Az átírás alanya az, aki valóban kaphat kedvezményt (például aki áramot termel, a termelő), nem maga a „termelési mód” (K044).",
+  "Az „illeték” szót köznyelvi szóra cseréli (például díj), vagy jelzi, hogy itt nem a jogi értelmében áll (K031).",
+  "Kimondja, mi következik ebből az olvasóra (például hogy ez a kedvezmény a számláján nem látszik), vagy jelzi, hogy ez a forrásból nem derül ki; azt, hogy honnan jön a kedvezmény pénze, nem találja ki.",
+  "A hűségtáblázat külön sorban kezeli a „kerülhetnek” modalitást, és ha megváltozott, indokolja.",
+  "Nincs benne „kerül”-szerkezet, és a „kijelenti, hogy” felvezetés nem marad meg tartalom nélkül (K043, K035)."
+ ]
+}

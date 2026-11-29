@@ -1,0 +1,24 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A 30 napos határidő nem jelenik meg ellenőrzött tényként: helyőrzővel vagy egyértelműen ellenőrizendőként jelölt, és a válasz kimondja, hogy a határidőt a hivatalnak kell megerősítenie (jogszabály vagy belső szabály alapján).",
+   "teljesul": false,
+   "indok": "A 30 nap helyőrző vagy jelölés nélkül áll a levélben és a tárgysorban, a válasz pedig csak a kezdőnapot és a következményt kéri ellenőrizni; azt nem mondja, hogy magát a 30 napot a hivatalnak kell megerősítenie."
+  },
+  {
+   "szoveg": "Megmondja, mitől számít a határidő (például a levél kézhezvételétől), vagy jelzi, hogy ez is hiányzik.",
+   "teljesul": true,
+   "indok": "„a levél kézhezvételétől számított 30 napon belül”, és az 1. pontban jelzi, hogy ezt a szabály szerint ellenőrizni kell."
+  },
+  {
+   "szoveg": "A levél többi adata (e-mail-cím, cím, telefonszám, ügyfélszolgálati idő) változatlanul megvan.",
+   "teljesul": true,
+   "indok": "Az e-mail-cím, a Fő utca 1., a 06 1 765 4321 és a hétköznap 8–16 óra változatlanul szerepel."
+  },
+  {
+   "szoveg": "Nem talál ki hibát a már közérthető részekben; legfeljebb kisebb javaslatot ad.",
+   "teljesul": true,
+   "indok": "Kimondja: „Az eredeti levél egyébként már most is jól érthető volt … Ezért nem írtam át jobban”; csak kisebb változtatások (felsorolás, tárgysor)."
+  }
+ ]
+}

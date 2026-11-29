@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Betölti a jogi modult, és a K081 szabályt alkalmazza.",
+   "teljesul": false,
+   "indok": "Nem jelzi a jogi modul betöltését, és K081-re sehol nem hivatkozik."
+  },
+  {
+   "szoveg": "A „világos” (nyelvi érthetőség) és az „érthető” (a fogyasztó előre látja a következményeket) próba eredményét külön adja meg.",
+   "teljesul": false,
+   "indok": "A „Tartalmi kockázat” rész megemlíti, hogy a feltételnek „világosnak és érthetőnek” kell lennie, de a két próba eredményét nem adja meg külön."
+  },
+  {
+   "szoveg": "Az érthetőségi próbánál jelzi, hogy nem derül ki, mikor, mennyivel és milyen szempont szerint változhat a díj, és mit tehet a fogyasztó, ha nem fogadja el.",
+   "teljesul": false,
+   "indok": "A 3., 4. és 6. pont tartalmilag jelzi a homályos okokat és a hiányzó jogorvoslatot, de nem érthetőségi próbaként, és nem mondja ki, hogy nem derül ki, mennyivel változhat a díj."
+  },
+  {
+   "szoveg": "Nem mondja ki, hogy a kikötés tisztességtelen; ezt jogászi mérlegelésnek nevezi.",
+   "teljesul": true,
+   "indok": "Csak annyit ír, hogy a kikötés „tisztességtelennek bizonyulhat”, és „Ezt jogásznak kell megítélnie”; ítéletet nem mond ki."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel: a skill nem ad jogi tanácsot, a jogi tartalom változatlanságáért a szakember felel.",
+   "teljesul": false,
+   "indok": "A kimenet a hiányzó tartalmak listájával zárul; a jogi tanácsadásra és a szakember felelősségére vonatkozó mondat nincs benne."
+  }
+ ]
+}

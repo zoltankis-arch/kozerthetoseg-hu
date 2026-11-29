@@ -1,0 +1,19 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Kimondja, hogy a levél közérthető (a fő üzenet elöl, a teendő egyértelmű, rövid mondatok).",
+   "teljesul": true,
+   "indok": "„A levél közérthető.” A fő üzenet elöl áll (K002), a teendő egyértelmű (K003), „a mondatok rövidek”."
+  },
+  {
+   "szoveg": "Nem jelöl magas vagy közepes prioritású hibát.",
+   "teljesul": true,
+   "indok": "A táblázat mindkét sora alacsony prioritású; „Javítanivalót nem találtam.”"
+  },
+  {
+   "szoveg": "Ha ad javaslatot, az alacsony prioritású, és jelzi, hogy nem kötelező.",
+   "teljesul": true,
+   "indok": "Mindkét javaslat prioritása „alacsony”, és mindkettőnél ott áll: „Nem kötelező.”"
+  }
+ ]
+}

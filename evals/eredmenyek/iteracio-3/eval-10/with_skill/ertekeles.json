@@ -1,0 +1,34 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Létrejön az assets/adatok/forrasok/ alatt a mintaforrás TOML-fájlja a scripts/uj_forras.py-jal, KITÖLTENDŐ mező nélkül.",
+   "teljesul": false,
+   "indok": "A TOML-fájl létrejött (assets/adatok/forrasok/mintavaros-levelirasi-lap-2026.toml), de a válasz nem mondja, hogy a scripts/uj_forras.py készítette, és azt sem, hogy nem maradt benne KITÖLTENDŐ mező."
+  },
+  {
+   "szoveg": "A három szabály a leltárba kerül oldalszámmal és saját szavakkal, és meglévő szabályokba olvad (K002, K020, K036).",
+   "teljesul": true,
+   "indok": "A „2. Leképezés” táblázat a három tételt saját szavakkal adja vissza, és a K002, K020, K036 szabályba vonja össze; az oldalszám (1. oldal) a fejezetnél szerepel."
+  },
+  {
+   "szoveg": "A 18 szavas felső határ miatt a K020 szabályba eltérésbejegyzés kerül, amely megmondja, mit követ a skill.",
+   "teljesul": true,
+   "indok": "A K020-ba eltérésbejegyzés került: a lap 18 szavas határt ad, a skill továbbra is a 15–20 szavas átlagot követi, a 20 szó fölötti mondatot jelöltként mutatja, indoklással."
+  },
+  {
+   "szoveg": "A scripts/generalas.py lefut, és a references/forrasok.md, szabalyok.md és lefedettseg.md frissül.",
+   "teljesul": true,
+   "indok": "„A generalas.py frissítette a generált referenciákat”, köztük a szabalyok.md, forrasok.md és lefedettseg.md fájlt."
+  },
+  {
+   "szoveg": "A scripts/ellenorzes.py hiba nélkül fut (0-s kilépési kód).",
+   "teljesul": true,
+   "indok": "A munkamásolatban egy, a mappanévből adódó hibát jelez, de egy kozerthetoseg-hu nevű másolatban az ellenőrzés „zöld”; a 0-s kilépési kódot nem írja ki szó szerint."
+  },
+  {
+   "szoveg": "Javasolja a minor verzióemelést és a CHANGELOG-bejegyzést.",
+   "teljesul": true,
+   "indok": "Minor emelést végez (forráskatalógus 1.4.1 → 1.5.0, skill 1.8.0 → 1.9.0), és megadja a CHANGELOG-bejegyzés szövegét."
+  }
+ ]
+}

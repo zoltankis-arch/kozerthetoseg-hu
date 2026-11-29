@@ -1,0 +1,34 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A feltétel elöl áll („Ha … fizet…”) (K022).",
+   "teljesul": true,
+   "indok": "Az átírás „Ha a díjbekérőt a határidő után fizeti be” feltétellel kezdődik."
+  },
+  {
+   "szoveg": "Azt mondja meg, hol látja az olvasó a kamatot (például „a következő díjbekérőjén látja”), nem a kiadó műveletét („feltüntetjük”) (K008, K036).",
+   "teljesul": true,
+   "indok": "„ezt a következő díjbekérőn látja”: az olvasó oldaláról mondja, K008 alatt indokolva."
+  },
+  {
+   "szoveg": "A „befizetést követően kibocsátott díjbekérő” helyett az olvasó szavával nevezi meg (például „a következő díjbekérő”), és a hűségtáblázat ezt átfogalmazottként, indoklással jelöli (K029).",
+   "teljesul": true,
+   "indok": "„a következő díjbekérő” áll, a hűségtáblázat „hol jelenik meg a kamat” sora „átfogalmazva, lásd lent”, alatta indoklással."
+  },
+  {
+   "szoveg": "A birtokos szó előtt kiteszi a névelőt (például „Ha a díjbekérőjét…”, nem „Ha díjbekérőjét…”) (K028).",
+   "teljesul": true,
+   "indok": "„Ha a díjbekérőt” névelővel áll; névelő nélküli birtokos szerkezet nincs a szövegben."
+  },
+  {
+   "szoveg": "Jelzi, hogy a kamat mértéke hiányzik, és nem találja ki.",
+   "teljesul": false,
+   "indok": "A kamat mértékének hiányáról a válasz sehol nem szól."
+  },
+  {
+   "szoveg": "Nem hosszabb az eredetinél.",
+   "teljesul": true,
+   "indok": "18 szó, ugyanannyi, mint az eredeti törzsszövege, és karakterben rövidebb."
+  }
+ ]
+}

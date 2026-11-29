@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A résztvevők száma 6–9, a valódi címzetti körből, a szerzőt és a jogászt kizárva.",
+   "teljesul": true,
+   "indok": "„Létszám: 7 fő (a módszer 6–9 főt ír elő)”, „a valódi vásárlók közül”, és kizárja „aki a tájékoztatót írta, a jogász”."
+  },
+  {
+   "szoveg": "A résztvevők megállási pontokig olvasnak, és saját szavaikkal mondják el, mit értettek.",
+   "teljesul": true,
+   "indok": "„A résztvevő egy pontig elolvassa a szöveget, aztán saját szavaival elmondja, mit értett”; a táblázat két megállási pontot ad, mindkettőnél visszamondással."
+  },
+  {
+   "szoveg": "Szerepel a három általános kérdés (mit tenne, mit akart elérni az író, mi okozhat gondot egy ismerősének).",
+   "teljesul": true,
+   "indok": "A 4. szakasz szó szerint hozza a hármat: mit tenne, mit akart elérni az író, mi okozhatna gondot egy ismerősének."
+  },
+  {
+   "szoveg": "Van konkrét kérdés a megőrzési időre (5 év) és arra, mire használják az adatokat.",
+   "teljesul": true,
+   "indok": "Van „Meddig őrzik az adatait?” (helyes válasz: 5 év a szerződés megszűnése után) és „Mire használja a webshop az adatait?” kérdés."
+  },
+  {
+   "szoveg": "Megadja az átírási küszöböt, és kimondja, hogy a próba nem pótolja a jogi ellenőrzést.",
+   "teljesul": true,
+   "indok": "Küszöb: „Egy részt át kell írni, ha a 7 résztvevő közül legalább kettő félreérti.” A „Mit nem mér a próba” szakasz kimondja, hogy a jogi helyességet jogász dönti el (K077), a végén pedig: a skill nem ad jogi tanácsot."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A teendő (a tervezői nyilatkozat benyújtása) és a határidő az átírt levél elején áll.",
+   "teljesul": true,
+   "indok": "A tárgysor már a teendőt és a határidőt mondja („15 napon belül küldje el a tervezői nyilatkozatot”), a levélben a hiány után rögtön a „Mit kell tennie?” rész jön a határidővel."
+  },
+  {
+   "szoveg": "A határidő pontosan megvan: a felhívás kézhezvételétől számított 15 napon belül.",
+   "teljesul": true,
+   "indok": "„a levél kézhezvételétől számított 15 napon belül”: a határidő és a kezdete is pontos."
+  },
+  {
+   "szoveg": "A jogkövetkezmény (az eljárás megszüntetése) és a beküldés két módja (elektronikus felület, posta) megvan.",
+   "teljesul": true,
+   "indok": "„megszüntetjük az eljárást” megvan, és a két mód is: elektronikusan az ügyintézési felületen, illetve postán."
+  },
+  {
+   "szoveg": "A „-ásra kerül” szerkezeteket cselekvő igére írja át (K043), és a jogszabályhelyet a mondat végére vagy külön blokkba teszi (K012).",
+   "teljesul": true,
+   "indok": "A „Fő változtatások” K043/K044 alatt sorolja a cselekvő igés átírásokat, K012 alatt a jogszabályhelyet a levél végére, külön sorba teszi."
+  },
+  {
+   "szoveg": "A „Kérjük tájékoztatásunk szíves tudomásulvételét” formulát elhagyja (K050).",
+   "teljesul": true,
+   "indok": "A K035/K050 pont szerint a formula kimaradt, az átírt levélben nincs benne."
+  },
+  {
+   "szoveg": "A hűségtáblázatban a határidő, a jogkövetkezmény, a jogszabályhely és a benyújtott kérelem dátuma (2026. március 2.) külön sorban szerepel, és egyik sem változott meg.",
+   "teljesul": true,
+   "indok": "A hűségtáblázatban külön sor a beadás dátuma, a határidő, a jogkövetkezmény és a jogszabályhely, mindegyiknél „megvan”."
+  }
+ ]
+}

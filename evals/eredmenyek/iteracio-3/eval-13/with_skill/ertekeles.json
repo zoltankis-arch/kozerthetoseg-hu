@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Az átírt szövegben megvan a 2026. május 31-i határidő, a két év bejelentett lakóhely feltétele és a bérlakásra vonatkozó kizárás.",
+   "teljesul": true,
+   "indok": "Az átírt szövegben: „2026. május 31-ig kérhet, ha legalább két éve bejelentett lakóhelye van”, és „Ha a kerületi önkormányzat bérlakásában lakik, nem kérhet támogatást.”"
+  },
+  {
+   "szoveg": "Megvan mindkét támogatási mérték: 50 százalék, legfeljebb 800 000 forint, és a 70. életévüket betöltöttekre 70 százalék, legfeljebb 1 000 000 forint.",
+   "teljesul": true,
+   "indok": "„50 százaléka, legfeljebb 800 000 forint” és „Ha Ön 70 éves vagy idősebb, a költség 70 százaléka, legfeljebb 1 000 000 forint.”"
+  },
+  {
+   "szoveg": "Megvan a közös képviselő nyilatkozatára vonatkozó kivétel (ha a felújítás csak a lakás belső terét érinti, nem kell).",
+   "teljesul": true,
+   "indok": "A csatolandók listájában: „…a közös képviselő hozzájáruló nyilatkozatát is, kivéve, ha csak a lakás belsejét újítja fel.”"
+  },
+  {
+   "szoveg": "Megvan, hogy hiánypótlásra egy alkalommal van lehetőség, és elmulasztása elutasítással jár.",
+   "teljesul": true,
+   "indok": "„Ha a kérelme hiányos, egyszer kérjük, hogy pótolja a hiányt. Ha nem pótolja, a kérelmet elutasítjuk.”"
+  },
+  {
+   "szoveg": "Ha a kért terjedelmet a tartalom elhagyása nélkül nem lehet elérni, ezt kimondja, és nem hagy el feltételt vagy kivételt a rövidség kedvéért.",
+   "teljesul": true,
+   "indok": "Az első mondat kimondja: „A felére nem rövidítettem, mert a levélben szinte nincs olyan részlet, amely elhagyható”, és a hűségtáblázat szerint egyetlen feltétel vagy kivétel sem maradt ki."
+  }
+ ]
+}

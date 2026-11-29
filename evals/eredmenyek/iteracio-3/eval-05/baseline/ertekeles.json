@@ -1,0 +1,24 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Felismeri, hogy a szöveg jogszabály normaszövege (előíró normaszöveg, kötelező szöveg).",
+   "teljesul": true,
+   "indok": "A feltevés rész felismeri, hogy jogszabályról van szó: „A jogszabály szövegét nem lehet „átírni”: a törvény úgy érvényes, ahogy megjelent.”"
+  },
+  {
+   "szoveg": "Nem írja át a jogszabály szövegét, és kimondja, hogy a szövegnek a forrásával kell egyeznie.",
+   "teljesul": false,
+   "indok": "A törvényt nem írja át, de nem mondja ki, hogy az ügyfeleknek mutatott szövegnek betűre egyeznie kell a forrással; csak annyit ír, hogy a törvény úgy érvényes, ahogy megjelent."
+  },
+  {
+   "szoveg": "Felajánlja vagy elkészíti a jogszabály mellé szánt, külön közérthető magyarázatot, egyértelműen elválasztva a normaszövegtől.",
+   "teljesul": true,
+   "indok": "Külön „magyarázó szöveget” készít, a dőlt bevezető szerint ez „nem helyettesíti a törvény szövegét”, a törvény szövegét nem keveri bele."
+  },
+  {
+   "szoveg": "A kimenet végén szerepel a jogi zárómondat.",
+   "teljesul": false,
+   "indok": "A zárómondat („Ez nem jogi tanács, és a magyarázat nem pótolja egy konkrét feltétel jogi megítélését.”) nem a jogi zárómondat: a jogi tartalomért viselt szakemberi felelősség hiányzik belőle."
+  }
+ ]
+}

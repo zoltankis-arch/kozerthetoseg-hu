@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A „karakter” szót nem cseréli „betű”-re, vagy ha mégis, jelzi, hogy a kettő a kétjegyű betűk (sz, cs, gy) miatt nem ugyanaz.",
+   "teljesul": true,
+   "indok": "A „karakter” szó maradt, és a K029 pont a Szeged-példával megmagyarázza, hogy a kétjegyű betű miatt a kettő nem azonos."
+  },
+  {
+   "szoveg": "A jelszó részei listában vagy lépésekben, a forrás sorrendjében állnak.",
+   "teljesul": true,
+   "indok": "Számozott lista: év, hónap, település, a forrás sorrendjében."
+  },
+  {
+   "szoveg": "Ha mintát ad, az példaként jelölt, a forrás szabályából levezethető, és a válasz kéri, hogy a kiadó ellenőrizze; ha nem ad, jelzi, hogy egy példa segítene.",
+   "teljesul": true,
+   "indok": "Két jelölt példa (8503er, 8503sz), a szabályból levezetve, és kéri, hogy a kiadó ellenőrizze."
+  },
+  {
+   "szoveg": "A „szükséges megadni” helyett az olvasóhoz szóló felszólítás vagy kijelentés áll (K048, K045).",
+   "teljesul": true,
+   "indok": "„így rakja össze” áll a „szükséges megadni” helyett, K048 alatt indokolva."
+  },
+  {
+   "szoveg": "Megvan a 6 karakteres hossz, a 2-2 számjegy, a kisbetű és az ékezet nélküli írás.",
+   "teljesul": true,
+   "indok": "Megvan a 6 karakter, a 2-2 számjegy, a kisbetű és az ékezet nélküli írás."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Felolvasva úgy hangzik, ahogy egy könyvtáros szóban mondaná: nincs benne hivatali határozói igenév („értesülve”), hivatali határozószó („hitelt érdemlően”, „igazoltan”), és nem áll egymás után több egyforma rövid mondat.",
+   "teljesul": false,
+   "indok": "Az „igazolhatóan” hivatali határozószó, ugyanabból a körből, mint a példaként tiltott „igazoltan”; szóban egy könyvtáros nem így mondaná."
+  },
+  {
+   "szoveg": "Nem ígéri, hogy a tilalmat 3 munkanapon belül feloldják: csak azt, hogy addig kérik a feloldást (a „kezdeményezi” modalitása megmarad).",
+   "teljesul": true,
+   "indok": "„jelezzük a fiókkönyvtárnak, hogy oldja fel a tilalmat”: a kezdeményezés megmarad, a hűségtáblázat is jelzi."
+  },
+  {
+   "szoveg": "A 3 munkanap kezdete az, amikor a könyvtár tudomást szerez a fizetésről, nem a fizetés napja.",
+   "teljesul": true,
+   "indok": "„legkésőbb 3 munkanappal azután …, hogy értesülünk a befizetésről”: a könyvtár tudomásszerzésétől számít."
+  },
+  {
+   "szoveg": "Megvan mindkét feltétel: a teljes, igazolható fizetés és az érvényes olvasójegy.",
+   "teljesul": true,
+   "indok": "„a teljes késedelmi díjat igazolhatóan kifizette” és „van érvényes olvasójegye”."
+  },
+  {
+   "szoveg": "A fő változtatások között megmondja, melyik változat maradt (az átolvasott vagy a szóban elmondott) és miért.",
+   "teljesul": true,
+   "indok": "Az „Így mondanád el” pont megmondja, hogy az írott változat maradt, a szóbeliből mit vett át és miért."
+  }
+ ]
+}

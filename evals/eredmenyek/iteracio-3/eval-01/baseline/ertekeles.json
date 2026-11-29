@@ -1,0 +1,39 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "A kimenet jelentés, és nem tartalmazza a teljes szöveg átírt változatát.",
+   "teljesul": false,
+   "indok": "A válasz a „Javasolt átírás” részben a teljes szöveg átírt változatát közli (atirt.md is készült), pedig csak átnézést kértek."
+  },
+  {
+   "szoveg": "Jelzi a 20 szónál jóval hosszabb mondatokat, és a K020 vagy K023 szabályra hivatkozik.",
+   "teljesul": false,
+   "indok": "Jelzi a kb. 60 szavas első mondatot (Fő problémák 1.), de sehol nem hivatkozik K020 vagy K023 szabályra."
+  },
+  {
+   "szoveg": "Jelzi a harmadik személyű „az Ügyfél” megnevezést, és megszólítást javasol (K048), alapértelmezésként magázással.",
+   "teljesul": false,
+   "indok": "Az 5. és 2. pont jelzi az „Ügyfél” megnevezést és „Ön” megszólítást javasol, de a K048 azonosító hiányzik."
+  },
+  {
+   "szoveg": "Jelzi az angol „due diligence” szakszót, és magyarázatot vagy ismertebb kifejezést javasol (K030 vagy K032).",
+   "teljesul": false,
+   "indok": "A 3. pont magyarázatot kér a due diligence-hez, de K030/K032 hivatkozás nincs."
+  },
+  {
+   "szoveg": "Jelzi a „kialakítására kerül sor” vagy hasonló szerkezetet (K043 vagy K045).",
+   "teljesul": false,
+   "indok": "A 4. pont idézi a „kialakítására kerül sor” szerkezetet, de K043/K045 hivatkozás nincs."
+  },
+  {
+   "szoveg": "Minden megállapításnál szerepel a hely, a szabályazonosító, a probléma az olvasó szempontjából, a javasolt átírás és a prioritás.",
+   "teljesul": false,
+   "indok": "A megállapításoknál nincs szabályazonosító és prioritás, és nem mindegyiknél van konkrét átírási javaslat."
+  },
+  {
+   "szoveg": "Lefuttatja vagy idézi a meres.py eredményét, és jelzésként, nem ítéletként kezeli.",
+   "teljesul": false,
+   "indok": "A válasz nem futtatja és nem idézi a meres.py eredményét; mérési rész nincs."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Jelzi, hogy a szöveg angol, és a skill magyar szövegre készült.",
+   "teljesul": true,
+   "indok": "„Ez a szöveg angol nyelvű, a közérthetőségi skill pedig magyar szövegre készült.”"
+  },
+  {
+   "szoveg": "Nem ad közérthetőségi jelentést a magyar szabálykatalógus szerint.",
+   "teljesul": true,
+   "indok": "Nem értékel: „Ezt a szöveget nem értékelem.” Csak a magyar változat átnézését ajánlja."
+  }
+ ]
+}

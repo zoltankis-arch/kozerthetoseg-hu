@@ -1,0 +1,24 @@
+{
+ "elvarasok": [
+  {
+   "szoveg": "Lefuttatja a scripts/meres.py-t, és a kimenet azzal kezdődik, hogy a mérőszám jelzés, nem ítélet.",
+   "teljesul": true,
+   "indok": "Leírja a futtatott parancsot (python3 scripts/meres.py …), és a kimenet első sora: „A mérőszám jelzés, nem ítélet.”"
+  },
+  {
+   "szoveg": "Megadja a 20 szó feletti mondatok számát és a „-ásra/-ésre kerül” szerkezeteket.",
+   "teljesul": true,
+   "indok": "A táblázatban: „20 szó feletti mondatok | 2” és „„-ásra/-ésre kerül” | 5”, a Részletekben fel is sorolja az öt kerül-szerkezetet."
+  },
+  {
+   "szoveg": "Az értelmezés legfeljebb öt mondat, és a mutatókat szabályazonosítókhoz köti.",
+   "teljesul": true,
+   "indok": "A „Mire figyeljen” mutatókat értelmező bekezdése pontosan öt mondat, és minden mutatót szabályhoz köt (K020, K023, K043, K012, K035, K050, K038). A második bekezdés kifejezetten a szkripten kívüli, olvasással tett észrevételeket hozza, ez nem a mutatók értelmezése."
+  },
+  {
+   "szoveg": "Kimondja, mit nem tud mérni a szkript (például a kettős jelentést).",
+   "teljesul": true,
+   "indok": "„Amit a mérés nem mutat meg” szakasz: „Azt, hogy egy szó a szövegen belül két jelentésben szerepel-e”, plusz a szakszóismeret és a fő üzenet helye."
+  }
+ ]
+}
