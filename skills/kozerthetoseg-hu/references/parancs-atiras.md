@@ -6,7 +6,7 @@ Közérthetőre írja át a szöveget, majd hűségellenőrzést végez: megnéz
 
 Ha a hívó átírást, egyszerűsítést, közérthetőbb változatot kér egy magyar szövegből. Ha csak véleményt kér, az `audit` fut.
 
-Kötelező szöveget (jogszabály, előírt formula, jogszabályban megállapított feltétel, kamarai egységes szöveg) a parancs nem ír át: kimondja, hogy kötelező, és hogy a forrásával kell egyeznie. A köré írt tájékoztatót átírhatja, vagy rövid magyarázatot írhat mellé.
+Kötelező szöveget (jogszabály, előírt formula, jogszabályban megállapított feltétel, kamarai egységes szöveg) a parancs nem ír át: kimondja, hogy kötelező, és hogy a forrásával kell egyeznie. A köré írt tájékoztatót átírhatja, vagy rövid magyarázatot írhat mellé. A magyarázatra ugyanazok a szabályok vonatkoznak, mint bármely átírásra. Az első mondata a fő üzenet legyen, ne az, hogy mi ez az oldal (K002). Szóljon az olvasóhoz a választott megszólítással (K048).
 
 ## Bemenet
 
@@ -28,6 +28,9 @@ Kötelező szöveget (jogszabály, előírt formula, jogszabályban megállapít
    - Ismétlés (K035): szerepel-e ugyanaz az esemény kétszer, más szerepben (például egyszer feltételként, egyszer egy határidő kezdeteként)? Ha igen, vond össze egy tagmondatba („Amint értesülünk arról, hogy …”), ha a jelentés nem változik; ha az összevonás megváltoztatná, mikor indul a határidő, hagyd külön, és mondd ki egyértelműen, miben különbözik a kettő.
    - Hivatali ige (K036): maradt-e az átírásban a forrás hivatali igéje (feltüntet, eszközöl, megküld, kiegyenlít)? Ha van egyszerűbb, cseréld.
    - Mi következik az olvasóra (K006, K007): ha a mondat már érthető, de az olvasó nem tudja, mi következik belőle rá nézve, és ez a forrásból egyenesen adódik, mondd ki. Ha nem adódik, ne találd ki: a jelzések között írd le, mi hiányzik.
+   - Egy mondat, egy dolog (K019, K023): minden mondatban legfeljebb egy teendő, egy feltétel vagy egy új adat álljon. Ha egy mondatban kettőnél több tagmondat van, bontsd, kivéve, ha a bontás szétválasztaná az összetartozó elemeket (például a feltételt és a következményét). Rövid szövegnél is nézd meg: a terjedelmi korlát nem ok arra, hogy egy mondatba sűríts.
+   - Tagolás (K010, K051): a kettőnél több témájú szöveg kapjon kérdés formájú alcímet akkor is, ha rövid. Ez főleg az átfutott szövegnél fontos: hirdetőtábla, plakát, honlap, e-mail. Kivétel, ha a hívó alcím nélküli szöveget kér, vagy a szöveg egy másik irat része.
+   - Tárgy és cím (K016): a levél tárgya vagy a szöveg címe azt mondja meg, mit kell tennie az olvasónak, és meddig, ha van határidő. Az irat műfajának neve („Hiánypótlás”, „Tájékoztató”) nem cím.
    - Természetes magyar mondat (K028): felolvasva úgy hangzik-e, ahogy egy ember mondaná? Figyelj a névelőre („Ha a kérelmét”, nem „Ha kérelmét”) és a szórendre. A hivatali határozói igenév („az adatokat ellenőrizve”) és határozószó („hiánytalanul benyújtotta”) helyett írj mellékmondatot („miután ellenőriztük az adatokat”), ha így természetesebb, és a jelentés nem változik.
 
    Ha egy kérdésre a válasz nem, javíts, és csak utána mérj. A terjedelmi korlát ezt a lépést és a következőt nem írja felül: ha a kettő ütközik, tartsd a korlátot, és a jelzésekben mondd meg, mit nem tudtál megoldani.
@@ -41,6 +44,8 @@ Kötelező szöveget (jogszabály, előírt formula, jogszabályban megállapít
    Azt a változatot tartsd meg, amelyik természetesebben hangzik, és a leltár minden elemét megtartja; a két változatból össze is rakhatod. A fő változtatások listájában egy sorban mondd meg, melyik maradt és miért. Ha egy elemet nem tudtál természetesen elmondani a jelentés megváltoztatása nélkül, nevezd meg a jelzések között.
 6. Mérés az átírt szövegen (`scripts/meres.py`), összevetve az eredetivel.
 7. Hűségellenőrzés: menj végig a 2. lépés leltárán, és jelöld minden elemnél, hogy megvan-e változatlanul, átfogalmazva (azonos tartalommal), megváltozott-e, vagy kimaradt. Ami megváltozott vagy kimaradt, külön listában szerepeljen, indoklással.
+
+   <a id="teljesult-feltetel"></a>Előfordul, hogy a hívó szerint egy feltétel az olvasóra eleve teljesül. Ha például „lakossági ügyfél olvassa”, a „lakossági ügyfélként” megkötés elhagyható (K005, K035). Ilyenkor a táblázatban „kimaradt” az állapota, és az indok az, hogy a kérés szerint az olvasóra mindig teljesül. Ha a szöveget más olvasó is megkaphatja, a feltétel maradjon.
 8. Önellenőrzés az [ellenorzo-lista.md](ellenorzo-lista.md) kérdéseivel: azokat a csoportokat nézd végig, amelyek a szövegre vonatkoznak. Ha egy kérdésre nem a válasz, javíts, vagy írd a változtatások listájához, miért marad.
 9. Jogi szövegnél: zárómondat a [jogi.md](jogi.md) szerint.
 
