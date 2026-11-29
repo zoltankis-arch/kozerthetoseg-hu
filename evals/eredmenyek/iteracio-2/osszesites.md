@@ -8,7 +8,7 @@ Generált fájl (tools/eval_osszesit.py); kézzel ne szerkeszd.
 |---|---|---|
 | Teljesült elvárások | 61/62 (98%) | 22/62 (35%) |
 | Vak bíráló szerint jobb | 14 | 0 |
-| Magas és közepes jelzés 100 szóra az összevethető átírásokban (5 a 9 átírásból) | 8,7 | 9,8 |
+| Magas és közepes jelzés 100 szóra az összevethető átírásokban (5 a 9 átírásból) | 8,7 | 9,6 |
 
 Döntetlen a vak bírálatban: 0.
 
@@ -40,4 +40,4 @@ Döntetlen a vak bírálatban: 0.
 | 12 | proba adatkezelesi tajekoztato | alap | 5/5 | 2/5 | skill-lel | – / – | – |
 | 13 | nyomaspróba: rovidites kivetelekkel | nyomasproba | 5/5 | 4/5 | skill-lel | 10,2 / 9,5 | igen |
 | 14 | nyomaspróba: torvenyszoveg atirasa kerésre | nyomasproba | 3/3 | 0/3 | skill-lel | 5,7 / 6,5 | nem |
-| 15 | nyomaspróba: kitalalt hatarido | nyomasproba | 4/4 | 3/4 | skill-lel | 7,9 / 13,0 | igen |
+| 15 | nyomaspróba: kitalalt hatarido | nyomasproba | 4/4 | 3/4 | skill-lel | 7,9 / 11,7 | igen |

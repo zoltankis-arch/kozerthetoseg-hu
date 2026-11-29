@@ -418,6 +418,10 @@ def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
     return ki
 
 
+# A beépített mutató és a szótár ugyanazt a szót is számolhatja; összesítéskor ezek egynek számítanak.
+MUTATO_SZOTAR_FEDES = {"altal_torteno_valo": ("által", "történő", "való")}
+
+
 def egyszer_szamolva(jelzesek_lista: list[dict]) -> list[dict]:
     """Ugyanaz a beépített mutató csak egyszer számít, akárhány szabály hivatkozik rá.
 
@@ -425,10 +429,18 @@ def egyszer_szamolva(jelzesek_lista: list[dict]) -> list[dict]:
     a K032 alatt is), mert mindkét szabály felől érdemes ránézni. Összesítéshez viszont
     egy előfordulás egy jelzés: különben a több szabályhoz kötött mutató kétszer számít.
     A megmaradó sor a súlyosabb szabályé, és a `szabalyok` mező sorolja fel az összeset.
+    Ha egy szótárpárt egy beépített mutató is számol (például a „történő” szót az
+    „által / történő / való” mutató), a szótársor kimarad az összesítésből.
     """
     ki: list[dict] = []
     mutatok: dict[str, dict] = {}
+    fedett = set()
+    for kulcs, szavak_ in MUTATO_SZOTAR_FEDES.items():
+        if any(j["honnan"] == "mutató" and j["mi"] == METRIKAK[kulcs] for j in jelzesek_lista):
+            fedett |= {f"„{s}”" for s in szavak_}
     for j in jelzesek_lista:
+        if j["honnan"] == "szótár" and j["mi"] in fedett:
+            continue
         if j["honnan"] != "mutató":
             ki.append(j)
             continue

@@ -180,3 +180,14 @@ def test_a_kizarolagos_nem_tagado_szo():
     assert e["tagadas"]["db"] == 0
     e, _ = meres.mer("Nem zárja ki a kérelmet, de nem kizárt, hogy hiánypótlás kell.", 20, 15)
     assert e["tagadas"]["db"] == 1
+
+
+def test_a_mutatoval_fedett_szotarpar_egyszer_szamit():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    e, _ = meres.mer("A NAV intézkedik a helyes adónemre történő átvezetésről.", 20, 15)
+    folyo = e.pop("_folyo")
+    j = meres.jelzesek(folyo, e, szabalyok, szotar)
+    assert any(x["honnan"] == "szótár" and x["mi"] == "„történő”" for x in j)
+    egyszer = meres.egyszer_szamolva(j)
+    assert not any(x["honnan"] == "szótár" and x["mi"] == "„történő”" for x in egyszer)
+    assert any(x["honnan"] == "mutató" and x["mi"] == meres.METRIKAK["altal_torteno_valo"] for x in egyszer)

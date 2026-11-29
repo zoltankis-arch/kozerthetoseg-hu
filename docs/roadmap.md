@@ -40,7 +40,7 @@ Három új forrás (Gergely Vera, Pátkai 2017, Gönczi 2025), az `atiras` olvas
 
 Az eddigi evalok kitalált szövegekre épülnek, evalonként egy futással, és az elvárások egy része a skill saját fogalmait kéri számon. A bemutató a skill nyers kimenetén múlik, ezért a minőség mérése megelőzi az új funkciókat.
 
-12. **A jelzésszám kivizsgálása.** A skill átírásaiban több jelzés jutott 100 szóra, mint nélküle (10,8 és 9,6). Két ok volt: a több szabályhoz kötött mutató többször számított, és az átlagba olyan evalok is bekerültek, ahol a skill szándékosan nem ír át (kötelező szöveg, audit). Javítás után 8,7 és 9,8.
+12. **A jelzésszám kivizsgálása.** A skill átírásaiban több jelzés jutott 100 szóra, mint nélküle (10,8 és 9,6). Két ok volt: a több szabályhoz kötött mutató többször számított, és az átlagba olyan evalok is bekerültek, ahol a skill szándékosan nem ír át (kötelező szöveg, audit). Javítás után 8,7 és 9,6.
    Kész (2026-11-29). Nyitva maradt, ezért a 13. pontba kerül: a K042 a bevett szakszavakat is főnevesítésnek veszi, a K080 az olvasó jogáról szóló ható igét is jelzi, a K024 a helyőrzőbe ágyazott zárójelet is közbevetésnek számolja.
 13. **A mérés kalibrálása előtte–utána párokon.** A katalógus forrásaiban (Világos Beszéd kézikönyv, NAV 2024b) és Üveges korpuszában szakértők által átírt párok vannak. A párokon kiderül, melyik jelzés változik az átírással, és melyik nem; ennek alapján igazodik a küszöb (köztük a 20 szavas mondathossz) és a K042 kivétellistája. A repóba csak a párokból számolt statisztika kerül, forrásszöveg nem.
    Kész, ha: minden gépi szabálynál le van írva, a párokon milyen arányban változik a jelzése, és a küszöbök döntése erre hivatkozik.

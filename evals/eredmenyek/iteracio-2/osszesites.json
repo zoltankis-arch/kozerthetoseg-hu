@@ -14,7 +14,7 @@
     },
     "jelzes_100_szora_atlag": {
       "with_skill": 8.7,
-      "baseline": 9.8
+      "baseline": 9.6
     },
     "atirasok_szama": 9,
     "osszevetheto_atirasok_szama": 5,
@@ -268,7 +268,7 @@
       "baseline": {
         "teljesult": 3,
         "osszes": 4,
-        "jelzes_100_szora": 13.0
+        "jelzes_100_szora": 11.7
       },
       "biralat": "with_skill"
     }
