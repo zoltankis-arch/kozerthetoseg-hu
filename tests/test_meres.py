@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import types
 
@@ -257,3 +258,30 @@ def test_a_mondat_vegi_zarojeles_hivatkozas_nem_kozbevetes():
     assert e["zarojelmelyseg"]["egymasba_agyazott"] == 0
     e, _ = meres.mer(kozben, 20, 15)
     assert e["zarojelmelyseg"]["egymasba_agyazott"] > 0
+
+
+def test_jogszabaly_rovidites_szam_elott_nem_mondathatar():
+    szoveg = ("A panaszra a Be. 369. § (1) bekezdése vonatkozik. A Btk. 396. § szerint minősül. "
+              "Postacím: 8201 Veszprém Pf. 134. Fizesse be. 5 napja van rá.")
+    assert meres.mondatokra_bont(szoveg) == [
+        "A panaszra a Be. 369. § (1) bekezdése vonatkozik.",
+        "A Btk. 396. § szerint minősül.",
+        "Postacím: 8201 Veszprém Pf. 134.",
+        "Fizesse be.",
+        "5 napja van rá.",
+    ]
+
+
+def test_a_jelentesben_egy_talalat_egy_sor():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    szoveg = ("Tájékoztatjuk, hogy a kérelmet a hivatal által kiadott nyomtatványon kell benyújtani. "
+              "Felhívjuk figyelmét, hogy a határidő 15 nap.")
+    e, _ = meres.mer(szoveg, 20, 15)
+    folyo = e.pop("_folyo")
+    e["jelzesek"] = meres.jelzesek(folyo, e, szabalyok, szotar)
+    sorok = [s for s in meres.markdown(e).splitlines() if re.match(r"\| K\d", s)]
+    mik = [s.split(" | ")[3] for s in sorok]
+    assert len(mik) == len(set(mik))
+    assert not any("„által”, „történő”, „való”" in m for m in mik)
+    assert any(s.startswith("| K035, K036") for s in sorok)
+

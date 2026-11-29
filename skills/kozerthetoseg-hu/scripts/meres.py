@@ -88,6 +88,14 @@ NEM_MONDATVEG = {
     "kft", "zrt", "nyrt", "bt",
 }
 
+# Jogszabályok és postai jelölések rövidítése, amely után szám jön („Be. 58. §”,
+# „Btk. 396. §”, „Szja tv. 3. §”, „Pf. 134”). Csak szám előtt és nagybetűvel nem
+# mondathatár (a „tv.” kivétel): a kisbetűs „be.” igekötőként mondatot is zárhat.
+SZAM_ELOTTI_ROVIDITES = {
+    "be", "btk", "ptk", "mt", "art", "air", "ákr", "ket", "tny", "tbj", "ltv", "gtbkr",
+    "infotv", "szja", "pp", "vht", "kbt", "ctv", "eht", "tv", "pf", "ör", "korm", "rend",
+}
+
 FONEV_VEG = re.compile(
     r"^[a-záéíóöőúüű]{3,}(?:ás|és)"
     r"(?:a|e|á|é|ai|ei|ái|éi|uk|ük|unk|ünk|aik|eik|ok|ek)?"
@@ -224,6 +232,8 @@ def mondatokra_bont(szoveg: str) -> list[str]:
             kov = utana[0]
             kicsi = utolso_szo.lower().rstrip(".")
             if kicsi in NEM_MONDATVEG:
+                hatar = False
+            elif kicsi in SZAM_ELOTTI_ROVIDITES and kov.isdigit() and (kicsi == "tv" or utolso_szo[:1].isupper()):
                 hatar = False
             elif re.fullmatch(r"\d+", utolso_szo) or re.fullmatch(r"[IVXLC]+", utolso_szo):
                 hatar = kov.isupper() and BETU.match(kov) is not None
@@ -443,7 +453,7 @@ def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
         talalat = list(re.finditer(p["regex"], folyo, re.IGNORECASE))
         if talalat and p.get("szabaly") in szabalyok:
             uj(p["szabaly"], "szótár", f"„{p['kifejezes']}”", len(talalat), kornyezet(folyo, talalat[0]),
-               p.get("javaslat", ""), p.get("mikor_nem", ""))
+               p.get("javaslat", ""), p.get("mikor_nem", ""), p.get("sulyossag"))
     ki.sort(key=lambda j: (SULY_SORREND.get(j["sulyossag"], 1), j["szabaly"], j["honnan"], j["mi"]))
     return ki
 
@@ -480,6 +490,33 @@ def egyszer_szamolva(jelzesek_lista: list[dict]) -> list[dict]:
             mutatok[j["mi"]] = uj
             ki.append(uj)
         else:
+            elso["szabalyok"].append(j["szabaly"])
+    return ki
+
+
+def jelentes_sorai(jelzesek_lista: list[dict]) -> list[dict]:
+    """A jelentés táblázatának sorai: minden találat egyszer, az összes szabályával.
+
+    A több szabályhoz kötött beépített mutató egy sorba kerül, a Szabály oszlopban az
+    összes szabállyal. Ha egy mutató szavait a szótár is jelzi, a szótársorok maradnak,
+    mert ezekben van példa és javaslat, és a mutató sora kimarad.
+    """
+    szotar_mi = {j["mi"] for j in jelzesek_lista if j["honnan"] == "szótár"}
+    ki: list[dict] = []
+    mutatok: dict[str, dict] = {}
+    for j in jelzesek_lista:
+        if j["honnan"] != "mutató":
+            ki.append(dict(j, szabalyok=[j["szabaly"]]))
+            continue
+        fedo = [k for k, sz in MUTATO_SZOTAR_FEDES.items() if METRIKAK[k] == j["mi"]]
+        if fedo and any(f"„{s}”" in szotar_mi for s in MUTATO_SZOTAR_FEDES[fedo[0]]):
+            continue
+        elso = mutatok.get(j["mi"])
+        if elso is None:
+            uj = dict(j, szabalyok=[j["szabaly"]])
+            mutatok[j["mi"]] = uj
+            ki.append(uj)
+        elif j["szabaly"] not in elso["szabalyok"]:
             elso["szabalyok"].append(j["szabaly"])
     return ki
 
@@ -591,11 +628,11 @@ def markdown(e: dict) -> str:
         s.append("")
         s.append("| Szabály | Súlyosság | Ellenőrzés | Mit talált | Db | Példa | Javaslat |")
         s.append("|---|---|---|---|---|---|---|")
-        for j in e["jelzesek"]:
+        for j in jelentes_sorai(e["jelzesek"]):
             jog = " (jogi)" if j["kor"] == "jogi" else ""
             jav = j["javaslat"] + (f" Kivétel: {j['mikor_nem']}" if j["mikor_nem"] else "")
             cella = lambda x: x.replace("|", "\\|").replace("\n", " ")
-            s.append(f"| {j['szabaly']}{jog} | {SULY_NEV.get(j['sulyossag'], j['sulyossag'])} | "
+            s.append(f"| {', '.join(j['szabalyok'])}{jog} | {SULY_NEV.get(j['sulyossag'], j['sulyossag'])} | "
                      f"{ELL_NEV.get(j['ellenorzes'], j['ellenorzes'])} | {cella(j['mi'])} | {j['db']} | "
                      f"{cella(j['pelda'])} | {cella(jav)} |")
         s.append("")
