@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a címmel és az első szakasszal rögtön a fő kérdésre felel."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem mondja ki, hogy az olvasónak van-e teendője."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő csak a törvényhely tartalmát közli."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő általánosan ismerteti a szabályt."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "A",
+   "indok": "Az A kimondja, hogy a feltételeknek egyszerre kell teljesülniük, és megmagyarázza, ki a hátrányt elszenvedő fél."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő kérdés formájú, önmagában érthető alcímeket használ."
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "A sorrend mindkettőben ugyanaz: a fogalom, majd a vizsgálandó szempontok."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "A",
+   "indok": "Az A saját szavaival magyaráz, a B szinte szó szerint ismétli a törvényt, csak a hivatkozást teszi a végére."
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő listába szedi a három feltételt és a három szempontot."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben egy-egy témájú, rövid blokkok vannak."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs belső kereszthivatkozás."
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "dontetlen",
+   "indok": "A cím a kettőben azonos."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő jelzi, hogy a magyarázat nem pótolja a törvényt."
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "A",
+   "indok": "Az A minden feltételt külön mondatba tesz, a B egyetlen listába tördelt mondatban marad."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "A",
+   "indok": "Az A mondatai rövidebbek, a B egy hosszú törvényi mondatot tart meg."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "A",
+   "indok": "Az A az alannyal kezd, a B az állítmánnyal („Tisztességtelen az a feltétel”) és messze tolja a lényeget."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs feltétellel kezdődő átrendezés, de nagy hátrányt egyik sem okoz."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "A",
+   "indok": "Az A kevesebb tagmondatot fűz egy mondatba."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs mondatközi közbevetés; a hivatkozások külön sorban állnak."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "dontetlen",
+   "indok": "A szórend egyikben sem zavaró."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő állító mondatokat használ."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "dontetlen",
+   "indok": "A kötőszóhasználat mindkettőben megfelelő."
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "dontetlen",
+   "indok": "Idegen mondatszerkezet egyikben sincs."
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "A",
+   "indok": "Az A köznyelvibb („mire szolgál”), a B a törvényi szavakat tartja meg („rendeltetését”)."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem magyarázza meg az általános szerződési feltétel és a jóhiszeműség fogalmát."
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "A",
+   "indok": "A ritka „rendeltetés” helyett az A ismertebb kifejezést használ."
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő végig ugyanazokat a szavakat használja."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "B",
+   "indok": "Az A tartalmatlan fordulatot told be („mindent figyelembe kell venni, ami számít”)."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "A",
+   "indok": "A B a „Ptk.” rövidítést bevezetés nélkül használja, az A kiírja a nevet."
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "A",
+   "indok": "Az A igét használ („megsérti”), a B főnévi szerkezeteket („megsértésével”, „megállapításakor”)."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő személytelen „kell” szerkezettel írja le a vizsgálatot."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "B",
+   "indok": "Az A jogi tartalmú szövegben „illetve”-t használ, a B egyértelmű „vagy”-ot."
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem szólítja meg az olvasót."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő semleges, magyarázó hangú."
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő látható alcímeket használ."
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "dontetlen",
+   "indok": "Félkövér kiemelés egyikben sincs."
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egyszintű listát használ."
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "dontetlen",
+   "indok": "Az A az „illetve” elé helyesen vesszőt tesz; a B-ben nincs ilyen eset."
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "B",
+   "indok": "A B minden elemet hűen megtart, az A általános kitételt told be, és a „minden körülmény” kitételt gyengíti."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "dontetlen",
+   "indok": ""
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "A",
+   "indok": "Az A kimondja, hogy mindhárom feltételnek egyszerre kell teljesülnie, a B ezt csak a mondatszerkezetre bízza."
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "A",
+ "indok": "Az A saját szavaival, rövidebb mondatokban magyarázza a szabályt, és kimondja, hogy a feltételeknek együtt kell teljesülniük. A B tartalmilag hűbb, és kerüli az „illetve” szót, de lényegében a törvény szövegét ismétli. A közérthetőségi szabályok többségénél ezért az A a jobb."
+}

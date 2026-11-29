@@ -9,6 +9,11 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 
 ## [Kiadatlan]
 
+### Hozzáadva
+
+- Vak páros bírálat szabályonként (`tools/vak_biralat.py`, roadmap 19. pont). A bíráló a két átírt szöveget a katalógus 83 szabálya mentén veti össze; nem tudja, melyik készült a skill-lel, és nem látja az elvárásokat. A kimenetről szóló megjegyzések (például „A skill nem talál ki határidőt”) mindkét szövegből kimaradnak. Az összesítés (`tools/eval_osszesit.py`) szabályonként is közli az eredményt.
+- Az első futás a meglévő 9 átírási evalon (az iteráció 2 kimenetein, újragenerálás nélkül): az 5 összevethető evalban a bíráló mind az ötször a skill-lel készült szöveget tartotta jobbnak; a szabályonkénti döntések közül 52 a skill, 22 az alapváltozat javára dőlt el (190 döntetlen). A kötelező szöveges evalok közül kettőben (5., 14.) az alapváltozat nyert, mert szabadabban magyarázott.
+
 ### Változott
 
 - A mérés mutatónként is kaphat saját súlyosságot (`meres.METRIKA_SULYOSSAG`). A szakértői előtte–utána párokon kalibrálva (65 pár, NAV 2024b, Világos Beszéd 2025, EU 2013): a főnevesítési jelölt (K042) alacsony, mert az átírt mondatok majdnem felében is megmaradt. Az „által / történő / való” mutató közepes marad: minden átírásból eltűnt.

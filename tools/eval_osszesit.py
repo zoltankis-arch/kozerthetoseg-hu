@@ -48,6 +48,19 @@ def jelzes_100_szora(fajl: Path, szabalyok: dict, szotar: list) -> float | None:
     return round(100 * db / szavak, 1) if szavak else None
 
 
+def vak_biralat(ed: Path) -> dict | None:
+    """A szabályonkénti vak páros bírálat eredménye változatnevekre fordítva (tools/vak_biralat.py)."""
+    b, m = ed / "vak" / "biralat.json", ed / "vak" / "megfeleltetes.json"
+    if not (b.is_file() and m.is_file()):
+        return None
+    bd = json.loads(b.read_text(encoding="utf-8"))
+    mf = json.loads(m.read_text(encoding="utf-8"))
+    fordit = {"A": mf["A"], "B": mf["B"], "dontetlen": "dontetlen", "nem_vonatkozik": "nem_vonatkozik"}
+    szabalyok = {x["azonosito"]: fordit[x["gyoztes"]] for x in bd["szabalyok"]}
+    db = {k: sum(1 for v in szabalyok.values() if v == k) for k in ("with_skill", "baseline", "dontetlen")}
+    return {"szabalyok": szabalyok, "db": db, "osszesen": fordit[bd["osszesen"]]}
+
+
 def osszesit(mappa: Path) -> dict:
     szabalyok, szotar = meres.katalogus_betolt(GYOKER / "skills" / "kozerthetoseg-hu")
     evalok = []
@@ -77,6 +90,7 @@ def osszesit(mappa: Path) -> dict:
                 sor["biralat"] = a_konfig if bd["gyoztes"] == "A" else b_konfig
         else:
             sor["biralat"] = None
+        sor["vak"] = vak_biralat(ed)
         evalok.append(sor)
 
     def osszeg(k):
@@ -102,11 +116,61 @@ def osszesit(mappa: Path) -> dict:
             "dontetlen": sum(1 for e in evalok if e["biralat"] == "dontetlen"),
         },
     }
+    vakok = [e for e in evalok if e.get("vak")]
+    if vakok:
+        szabalyonkent = {}
+        for e in vakok:
+            if not e["jelzes_osszevetheto"]:
+                continue
+            for sid, gy in e["vak"]["szabalyok"].items():
+                if gy == "nem_vonatkozik":
+                    continue
+                c = szabalyonkent.setdefault(sid, {"with_skill": 0, "baseline": 0, "dontetlen": 0})
+                c[gy] += 1
+        ossz["vak"] = {
+            "evalok_szama": len(vakok),
+            "osszevetheto": sum(1 for e in vakok if e["jelzes_osszevetheto"]),
+            "evalonkent": {k: sum(1 for e in vakok if e["jelzes_osszevetheto"] and e["vak"]["osszesen"] == k)
+                           for k in ("with_skill", "baseline", "dontetlen")},
+            "szabalydontes": {k: sum(e["vak"]["db"][k] for e in vakok if e["jelzes_osszevetheto"])
+                              for k in ("with_skill", "baseline", "dontetlen")},
+            "szabalyonkent": dict(sorted(szabalyonkent.items())),
+        }
     return {"osszesen": ossz, "evalok": evalok}
 
 
 def tizedes(x) -> str:
     return "–" if x is None else f"{x}".replace(".", ",")
+
+
+def vak_markdown(o: dict) -> list[str]:
+    v = o["osszesen"].get("vak")
+    if not v:
+        return []
+    ev, sd = v["evalonkent"], v["szabalydontes"]
+    dontott = sd["with_skill"] + sd["baseline"]
+    arany = f" ({round(100 * sd['with_skill'] / dontott)}% a skill javára a nem döntetlen döntésekből)" if dontott else ""
+    ki = ["## Vak páros bírálat szabályonként", "",
+          f"A bíráló {v['evalok_szama']} átírási evalban (ebből {v['osszevetheto']} összevethető) szabályonként vetette össze "
+          "a két szöveget. Nem tudta, melyik készült a skill-lel, és nem látta az elvárásokat; a kimenetről szóló "
+          "megjegyzések mindkét szövegből kimaradtak (tools/vak_biralat.py). Az alábbi számok az összevethető evalokból valók.", "",
+          "| | Skill-lel | Skill nélkül | Döntetlen |", "|---|---|---|---|",
+          f"| Összesített döntés evalonként | {ev['with_skill']} | {ev['baseline']} | {ev['dontetlen']} |",
+          f"| Szabályonkénti döntések | {sd['with_skill']} | {sd['baseline']} | {sd['dontetlen']} |", "",
+          f"Szabályonkénti döntések összesen{arany}.", "",
+          "Korlátok: evalonként egy bíráló és egy futás; a bíráló ugyanannak a modellcsaládnak a tagja, mint a szövegek írója; "
+          "a szabálylista a skill saját katalógusa, amelyet a skill ismer, az alapváltozat nem, ezért ez a mérés is a skill "
+          "javára torzíthat. Erősebb annál a régi bírálatnál, amely látta az elvárásokat, de nem független mérce.", ""]
+    sor = [(sid, c) for sid, c in v["szabalyonkent"].items() if c["with_skill"] or c["baseline"]]
+    nyer = sorted((x for x in sor if x[1]["with_skill"] > x[1]["baseline"]),
+                  key=lambda x: (-(x[1]["with_skill"] - x[1]["baseline"]), x[0]))
+    veszit = sorted((x for x in sor if x[1]["baseline"] >= x[1]["with_skill"]),
+                    key=lambda x: (-(x[1]["baseline"] - x[1]["with_skill"]), x[0]))
+    tabla = lambda lista: ["| Szabály | Skill-lel | Skill nélkül | Döntetlen |", "|---|---|---|---|"] + [
+        f"| {sid} | {c['with_skill']} | {c['baseline']} | {c['dontetlen']} |" for sid, c in lista]
+    ki += ["### Ahol a skill-lel készült szöveg nyert", ""] + (tabla(nyer[:15]) if nyer else ["Nincs ilyen szabály."]) + [""]
+    ki += ["### Ahol a skill nélküli szöveg nyert, vagy egyenlő", ""] + (tabla(veszit) if veszit else ["Nincs ilyen szabály."]) + [""]
+    return ki
 
 
 def markdown(o: dict) -> str:
@@ -135,6 +199,7 @@ def markdown(o: dict) -> str:
           "- Egy beépített mutató egyszer számít akkor is, ha több szabály hivatkozik rá "
           "(például a hosszú szavak a K029 és a K032 alatt).",
           "- Ahol csak skill-lel futott az eval (például új forrás felvétele), ott nincs összevetés.", "",
+          ] + vak_markdown(o) + [
           "## Evalonként", "",
           "| # | Eval | Típus | Skill-lel | Skill nélkül | Vak bíráló | Jelzés 100 szóra (skill-lel / nélküle) | Átlagba számít |",
           "|---|---|---|---|---|---|---|---|"]

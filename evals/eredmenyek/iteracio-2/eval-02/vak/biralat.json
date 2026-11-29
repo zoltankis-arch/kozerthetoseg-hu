@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "A",
+   "indok": "Az A az első bekezdésben rögtön megmondja, mely adatokat kezelik, a B fogalommeghatározással indít."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem mondja ki, hogy az olvasónak van-e teendője."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő csak a szükséges tartalmat adja."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "B",
+   "indok": "A B helyőrzőkkel jelzi, hol kell a webshop konkrét gyakorlatát leírni, az A általános marad."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "B",
+   "indok": "A B megmondja, ki a „mi”, és mit jelent a jogos érdek, ezekre az A nem válaszol."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs olvasói folyamat, a kettő egyformán az olvasó szemszögéből ír."
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő kérdés formájú, önmagában érthető alcímeket használ."
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az általános adatkezeléssel kezd, a marketinget és a kivételt később hozza."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "B",
+   "indok": "A B a mondat végére teszi a jogszabályhelyet, és a jogos érdeket meg is magyarázza; az A csak megnevezi."
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő listába szedi a célokat, a többi bekezdésben marad."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő rövid, egytémájú bekezdésekből áll."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkét cím rövid és informatív."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "B",
+   "indok": "Az A második listaeleme két különböző célt zsúfol egy mondatba, a B külön elemekre bontja."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő rövid mondatokat használ."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben elöl áll az alany és az állítmány."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "B",
+   "indok": "A B a marketingnél is a feltétellel kezd („Ha Ön hozzájárul”), az A ott a feltételt a mondat végére teszi."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs kettőnél több tagmondatú, nehezen követhető mondat."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a mondat vagy listaelem végére teszi a zárójeles jogszabályhelyet."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "dontetlen",
+   "indok": "A szórend mindkettőben a lényeget emeli ki."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "A tagadás mindkettőben maga a közlés (nem kötelező megadni)."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő megfelelően kapcsolja a gondolatokat."
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs idegen mondatszerkezet."
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "A",
+   "indok": "Az A a köznapi „reklám, ajánlat” szót használja, a B a hivatali „marketing célú megkeresés” kifejezést."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "B",
+   "indok": "A B megmagyarázza az „érintett” és a „jogos érdek” fogalmát, az A a jogos érdeket magyarázat nélkül hagyja."
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs félrevezető köznyelvi szó."
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő ismert szavakat használ."
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő következetesen nevezi meg a fogalmakat."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sem jelent egy szó két dolgot."
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs számottevő felesleges fordulat."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az „amennyiben” helyett „ha”-t használ."
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs felesleges igekötő."
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs felesleges névutós szerkezet."
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs „lehetőség van” szerkezet."
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem oldja fel a GDPR rövidítést, a többi megjelölés rendben van."
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "dontetlen",
+   "indok": "Az „egyéb célok” mindkettőben homályos; ezt a K079 méri."
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs főnévvé tett cselekvés."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő megszünteti a „megőrzésre kerülnek” szerkezetet."
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő megnevezi a cselekvőt (mi)."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs terpeszkedő szerkezet."
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs kettős tagadás."
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő elhagyja az „illetve” szót."
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "B",
+   "indok": "A B az alapértelmezett magázással szólítja meg az olvasót, az A tegez."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő végig ugyanazt a megszólítást és a „mi” megnevezést használja."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő hangja semleges, partneri."
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő ugyanúgy jelöli az alcímeket."
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs túlzott kiemelés."
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egyszintű listát használ."
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőben helyes a szakkifejezések írása."
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő számjeggyel írja az 5 évet."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő helyesen használja a vesszőt."
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "B",
+   "indok": "A B megtartja az „így különösen” nyitott felsorolást, és a jogalapokat az eredeti szerint együtt adja meg; az A zárt listává szűkíti az adatokat, és célonként saját maga osztja szét a jogalapokat."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő átdolgozza a sablonszöveget."
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "B",
+   "indok": "A B helyőrzőkkel jelzi, hogy a célokat konkretizálni kell, az A az általános célmegjelölésnél marad."
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "A",
+   "indok": "Az A kijelentő igét használ („küldünk”), a B ható igét („küldhetünk”) indoklás nélkül."
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "dontetlen",
+   "indok": "A célok felsorolása mindkettőben egyformán egyértelmű."
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "B",
+ "indok": "A B hűségesebb az eredetihez: megtartja a nyitott adatfelsorolást, és nem osztja szét önkényesen a jogalapokat. Magázza az olvasót, megmagyarázza a jogos érdeket, és helyőrzőkkel jelzi a konkrét célok hiányát. Az A a köznapibb szóhasználatban és a gyorsabb kezdésben jobb."
+}

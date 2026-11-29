@@ -1,0 +1,421 @@
+{
+ "szabalyok": [
+  {
+   "azonosito": "K001",
+   "gyoztes": "A",
+   "indok": "Az A az építtető kérdései szerint tagol, és megmondja, mi a teendő; a B is ügyfélközpontú, de kevésbé az olvasó helyzetéből épül fel."
+  },
+  {
+   "azonosito": "K002",
+   "gyoztes": "B",
+   "indok": "A B első bekezdése kimondja a hiányt, a teendőt és a határidőt; az A első bekezdése a beérkezéssel és a vizsgálattal kezd."
+  },
+  {
+   "azonosito": "K003",
+   "gyoztes": "B",
+   "indok": "A B rögtön a fő üzenettel együtt adja a teendőt; az A-ban a teendő csak a második blokkban jön."
+  },
+  {
+   "azonosito": "K004",
+   "gyoztes": "B",
+   "indok": "A B megadja a módot, a következményt, a postacím és a segítség helyét (helyőrzővel); az A-ból hiányzik, hol kap segítséget és hová postázza."
+  },
+  {
+   "azonosito": "K005",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az ügy adott szakaszához szükséges információra szorítkozik."
+  },
+  {
+   "azonosito": "K006",
+   "gyoztes": "A",
+   "indok": "Az A elmondja, mit jelent a megszüntetés az olvasó ügyében (nem kap engedélyt), és honnan szerzi be a nyilatkozatot."
+  },
+  {
+   "azonosito": "K007",
+   "gyoztes": "A",
+   "indok": "Az A megválaszolja a kimondatlan kérdéseket (honnan szerzem be, mi lesz, ha nem küldöm), bár egy részük az eredetiben nem szerepel; a B ezt csak helyőrzővel jelzi."
+  },
+  {
+   "azonosito": "K008",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő az olvasó teendőjeként írja le a beküldést."
+  },
+  {
+   "azonosito": "K009",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem ad útvonalat vagy beszédes nevet az elektronikus felülethez."
+  },
+  {
+   "azonosito": "K010",
+   "gyoztes": "A",
+   "indok": "Az A kérdés formájú, önmagukban érthető alcímeket használ; a B-ben nincs alcím."
+  },
+  {
+   "azonosito": "K011",
+   "gyoztes": "B",
+   "indok": "A B elöl tartja a teendőt és a határidőt, a háttér és a jogkövetkezmény utána jön; az A időrendben kezd."
+  },
+  {
+   "azonosito": "K012",
+   "gyoztes": "A",
+   "indok": "Az A elmagyarázza a megszüntetés jelentését, és a jogszabályhelyet külön zárójelbe teszi; a B csak hivatkozik rá."
+  },
+  {
+   "azonosito": "K013",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő listába szedi a két beküldési módot, a többit bekezdésben hagyja."
+  },
+  {
+   "azonosito": "K014",
+   "gyoztes": "A",
+   "indok": "Az A blokkjai egy-egy témáról szólnak alcímmel; a B bekezdései is rövidek, de az első két bekezdés részben ismétli egymást."
+  },
+  {
+   "azonosito": "K015",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs belső kereszthivatkozás."
+  },
+  {
+   "azonosito": "K016",
+   "gyoztes": "B",
+   "indok": "A B címe rövidebb és a lényeget mondja; az A címe hosszabb, két üzenetet zsúfol bele."
+  },
+  {
+   "azonosito": "K017",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K018",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K019",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő rövid, egy gondolatot közlő mondatokból áll."
+  },
+  {
+   "azonosito": "K020",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkét szöveg mondatai rövidek, jóval 20 szó alatt."
+  },
+  {
+   "azonosito": "K021",
+   "gyoztes": "B",
+   "indok": "A B mondatai alannyal és állítmánnyal kezdenek; az A első mondata („Önnek ... kérelme érkezett hozzánk”) torz szerkezetű."
+  },
+  {
+   "azonosito": "K022",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a feltétellel kezdi a feltételes mondatot („Ha nem ...”, „Ha ... időben”)."
+  },
+  {
+   "azonosito": "K023",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs kettőnél több tagmondatos, bontandó mondat."
+  },
+  {
+   "azonosito": "K024",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő a mondat végére vagy külön mondatba teszi a jogszabályi utalást."
+  },
+  {
+   "azonosito": "K025",
+   "gyoztes": "B",
+   "indok": "A B a lényeget (hiányzó irat, határidő) teszi előre; az A első mondatában a dátum és a beérkezés kap hangsúlyt."
+  },
+  {
+   "azonosito": "K026",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő tagadást használ ott, ahol a tagadás a közlés (nem csatolták, nem találtuk)."
+  },
+  {
+   "azonosito": "K027",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő kevés kötőszót használ, halmozás nélkül."
+  },
+  {
+   "azonosito": "K028",
+   "gyoztes": "B",
+   "indok": "Az A nyitómondata idegenszerű, félreérthető szerkezet; a B mondatai természetes magyar szórendűek."
+  },
+  {
+   "azonosito": "K029",
+   "gyoztes": "A",
+   "indok": "Az A köznyelvibb szavakat használ (küldje be, postán); a B megtartja a „benyújt” hivatali szót."
+  },
+  {
+   "azonosito": "K030",
+   "gyoztes": "B",
+   "indok": "A B helyőrzővel jelzi, hogy a tervezői nyilatkozatot magyarázni kell; az A nem magyarázza a fogalmat."
+  },
+  {
+   "azonosito": "K031",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K032",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő ismert szavakat használ."
+  },
+  {
+   "azonosito": "K033",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő következetesen tervezői nyilatkozatnak és kérelemnek nevezi a fogalmakat."
+  },
+  {
+   "azonosito": "K034",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs több jelentésben használt szó."
+  },
+  {
+   "azonosito": "K035",
+   "gyoztes": "B",
+   "indok": "Az A tartalmaz magától értetődő vagy kitalált zárómondatokat („nincs más teendője”, „Más iratot ... nem kérünk”); a B tömörebb."
+  },
+  {
+   "azonosito": "K036",
+   "gyoztes": "dontetlen",
+   "indok": "Egyik sem használ körülményes kötőszót."
+  },
+  {
+   "azonosito": "K037",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs felesleges igekötő."
+  },
+  {
+   "azonosito": "K038",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő ragot használ (postán)."
+  },
+  {
+   "azonosito": "K039",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő -hat/-het alakot használ (küldheti, nyújthatja)."
+  },
+  {
+   "azonosito": "K040",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K041",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő konkrét szavakkal ír."
+  },
+  {
+   "azonosito": "K042",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő igét használ a főnévi szerkezetek helyett."
+  },
+  {
+   "azonosito": "K043",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs „-ásra kerül” szerkezet."
+  },
+  {
+   "azonosito": "K044",
+   "gyoztes": "A",
+   "indok": "Az A végig megnevezi a cselekvőt; a B-ben is így van, de az A a következményt is cselekvő igével írja le az olvasóra vetítve."
+  },
+  {
+   "azonosito": "K045",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs terpeszkedő szerkezet."
+  },
+  {
+   "azonosito": "K046",
+   "gyoztes": "dontetlen",
+   "indok": "Egyikben sincs kettős tagadás."
+  },
+  {
+   "azonosito": "K047",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K048",
+   "gyoztes": "A",
+   "indok": "Az A „Tisztelt Ügyfelünk!” megszólítással és végig Ön-nel szól; a B megtartja a személytelenebb „Tisztelt Ügyfél!” formát."
+  },
+  {
+   "azonosito": "K049",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő végig egységesen magáz, és a hatóságról többes szám első személyben ír."
+  },
+  {
+   "azonosito": "K050",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő udvarias és elhagyja a merev hivatali zárást."
+  },
+  {
+   "azonosito": "K051",
+   "gyoztes": "A",
+   "indok": "Az A félkövér alcímeket használ; a B-ben nincsenek alcímek."
+  },
+  {
+   "azonosito": "K052",
+   "gyoztes": "A",
+   "indok": "Az A csak az alcímeket emeli ki, egységesen; a B nem használ kiemelést, ami itt nem hiba, de az A tagolása átláthatóbb."
+  },
+  {
+   "azonosito": "K053",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő szellős és egységes íráskép."
+  },
+  {
+   "azonosito": "K054",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egyszintű listát használ."
+  },
+  {
+   "azonosito": "K055",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K056",
+   "gyoztes": "dontetlen",
+   "indok": "A szakkifejezések helyesírása mindkettőben rendben van."
+  },
+  {
+   "azonosito": "K057",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő egységesen írja a dátumot (2026. március 2-án)."
+  },
+  {
+   "azonosito": "K058",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő számjeggyel írja a 15 napot."
+  },
+  {
+   "azonosito": "K059",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K060",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K061",
+   "gyoztes": "B",
+   "indok": "A B-ben nincs vitatható jelhasználat; az A címében a gondolatjel két külön üzenetet kapcsol össze."
+  },
+  {
+   "azonosito": "K062",
+   "gyoztes": "dontetlen",
+   "indok": "Nincs olyan szerkezet, ahol a vessző hibás lenne."
+  },
+  {
+   "azonosito": "K063",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő pontot tesz a kérésszerű felszólításokra, a megszólítás után felkiáltójel áll."
+  },
+  {
+   "azonosito": "K064",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K065",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K066",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K067",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K068",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K069",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K070",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K071",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K072",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K073",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K074",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettőn látszik a tervezett szerkezet."
+  },
+  {
+   "azonosito": "K075",
+   "gyoztes": "B",
+   "indok": "Az A nyitómondata hangosan felolvasva döccen és félreérthető; a B mondatai gördülékenyek."
+  },
+  {
+   "azonosito": "K076",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K077",
+   "gyoztes": "B",
+   "indok": "Az A az eredetiben nem szereplő állításokat tesz (új kérelem kell, más iratot nem kérnek, a tervezőtől kérhető); a B hű marad, a hiányt helyőrzővel jelzi."
+  },
+  {
+   "azonosito": "K078",
+   "gyoztes": "dontetlen",
+   "indok": "Mindkettő átdolgozza a régi sablont."
+  },
+  {
+   "azonosito": "K079",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K080",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K081",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  },
+  {
+   "azonosito": "K082",
+   "gyoztes": "dontetlen",
+   "indok": "A beküldési módok közötti „vagy” kapcsolat mindkettőben egyértelmű."
+  },
+  {
+   "azonosito": "K083",
+   "gyoztes": "nem_vonatkozik",
+   "indok": ""
+  }
+ ],
+ "osszesen": "B",
+ "indok": "Az A jobban tagol, kérdés formájú alcímekkel és közvetlenebb hanggal, de az eredetiben nem szereplő állításokat tesz, és a nyitómondata hibás szerkezetű. A B elöl adja a fő üzenetet és a határidőt, hű marad a tartalomhoz, és a hiányzó adatokat (segítség, postacím, fogalommagyarázat) helyőrzővel jelzi. A tartalmi hűség és a teendőhöz szükséges adatok miatt a B a jobb."
+}
