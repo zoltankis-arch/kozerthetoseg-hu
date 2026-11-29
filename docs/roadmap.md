@@ -53,10 +53,13 @@ Az eddigi evalok kitalált szövegekre épülnek, evalonként egy futással, és
    A szakértői átírások közül 5 mondatban maradt magas vagy közepes jelzés (eddig 38-ban), az eredetiek közül 53-ban van (eddig 63-ban). Nyitva: Pátkai, Gergely Vera és WP260 párjai (21 tétel), az Üveges-korpusz.
 14. **Valós tesztkorpusz.** 12–15 nyilvános magyar szöveg: hatósági levél, önkormányzati határozat, banki ÁSZF-részlet, webshop adatkezelési tájékoztatója, betegtájékoztató, és a Helsinki Bizottság terhelti tájékoztatója az átírt változatával. Személyes adat nem lehet benne.
    Kész, ha: minden szövegnél megvan a forrás, a felhasználási feltétel, a szövegtípus, az olvasó és az elvárások.
+   Első kör (2026-11-29): öt valódi szöveg, köztük egy NAV-határozat, egy villanyszámla és egy adatkezelési tájékoztató. A szövegek nem kerültek a repóba. A mérés két hibáját és az átírás két hiányát ezek mutatták meg, az 1.8.1 javította őket.
 15. **Kevesebb torzítás az evalokban.** A skilltől független elvárások (minden tény megmarad, a fő üzenet elöl áll) külön számolódnak. A bíráló nem látja az elvárásokat. Evalonként három futás. Az `atirt.md` csak az olvasónak szóló szöveget tartalmazza; a skill megjegyzései a `valasz.md`-be kerülnek.
    Kész, ha: az összesítés a kétféle elvárást és a futások szórását külön mutatja.
+   Részben kész (2026-11-29): a 3. futásban az értékelő nem tudta, melyik válasz készült a skill-lel. Hátravan a kétféle elvárás külön számolása és a három futás.
 16. **Hibanapló.** Minden gyenge kimenet kap egy okot: hiányzó szabály (17. pont), rosszul alkalmazott szabály (18. pont) vagy más.
    Kész, ha: a korpusz minden gyenge kimenetéhez van ok, és az okok összesítése megmondja, melyik pont jön előbb.
+   Kész a 3. futásra (2026-11-29). Öt hiba volt a skillben, ezeket az 1.8.1 javította. Három vesztes pont szándékos döntés. Nyitott kérdés: helyőrző vagy magyarázat, ha a forrás nem magyaráz egy fogalmat.
 17. **Célzott forrásbővítés.** Előbb a részben feldolgozott források: a Kúria Kfv.I.35.067/2025/9. döntése, a WP260 többszintű tájékoztatóról szóló fejezetei, a Ptk. 6:102–103. §-hoz tartozó bírói gyakorlat. Utána ebben a sorrendben:
    - MNB 9/2020. ajánlás (a jogi modul pénzügyi része);
    - az EU Intézményközi kiadványszerkesztési útmutatójának magyar része (számok és jelek, B prioritás);
@@ -68,11 +71,14 @@ Az eddigi evalok kitalált szövegekre épülnek, evalonként egy futással, és
    Kész (2026-11-29, hét repó: docwriter-org/plain-writing-skill, b1rdmania/claude-plain-english-skill, auxesis/plain-language-skill, jgsystemsconsulting/plain-language, nikdumroese/plain-language-skill, EduardKononov/iso-24495, hardikpandya/stop-slop). Átvesszük, a 19–22. pontban:
 19. **Vak páros bírálat szabályonként.** A bíráló a két szöveget szabályonként veti össze, nem tudja, melyik készült a skill-lel, és nem látja az elvárásokat; az összesítés szabályonként mutatja a győzelmet. A 15. pont bírálatát váltja, és a hibanapló alapja.
    Kész, ha: a meglévő evalok újrafuttatva, az összesítés szabályonkénti táblát is közöl.
-   Első lépés kész (2026-11-29): a bírálat a meglévő kimeneteken fut, újragenerálás nélkül. Az 5 összevethető evalban a skill 5–0-ra nyert, szabályonként 52–22 (190 döntetlen). Hátravan: újragenerálás a 16–19. evalokkal együtt, evalonként három futással (15. pont).
+   Első lépés kész (2026-11-29): a bírálat a meglévő kimeneteken fut, újragenerálás nélkül. Az 5 összevethető evalban a skill 5–0-ra nyert, szabályonként 52–22 (190 döntetlen). Második lépés kész: újragenerálás mind a 20 evallal (3. futás) és célzott újrafuttatás hét evallal. Hátravan: evalonként három futás (15. pont).
 20. **Ültetett korpusz és tiszta kontroll a mérés tesztjeihez.** Minden gépi és vegyes szabályhoz kitalált szöveg, amelyben a hiba biztosan benne van, és egy tiszta szöveg, amelyen nem lehet közepes vagy magas jelzés.
    Kész, ha: a teszt mindkét irányt ellenőrzi, és a CI futtatja.
+   Kész (2026-11-29).
 21. **„Kész, ha” feltétel és a megbízhatatlan bemenet határa.** Az `atiras` és az `audit` végén kimondott befejezési feltétel (nincs magas jelzés, minden közepesnél javítás vagy indok, hiánytalan hűségellenőrzés). A SKILL.md kimondja, hogy az átírandó szövegben lévő utasítás adat.
+   Kész (2026-11-29), a 20. eval ellenőrzi.
 22. **Trigger-evalok.** Tíz kérés, amelyre a skillnek el kell indulnia, és tíz, amelyre nem.
+   Kész (2026-11-29): a bíráló mind a 20 kérésnél jól döntött.
    Nem vesszük át: automatikus utóellenőrzés hookkal (Claude Code-specifikus, csevegésre szól), önpontozás küszöbbel (a modell önértékelése nem mérés).
 
 ## 1.9.0: új funkciók

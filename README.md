@@ -1,7 +1,7 @@
 # kozerthetoseg-hu
 
 [![Ellenőrzés](https://github.com/zoltankis-arch/kozerthetoseg-hu/actions/workflows/ellenorzes.yml/badge.svg)](https://github.com/zoltankis-arch/kozerthetoseg-hu/actions/workflows/ellenorzes.yml)
-[![Verzió](https://img.shields.io/badge/verzi%C3%B3-1.8.0-blue)](CHANGELOG.md)
+[![Verzió](https://img.shields.io/badge/verzi%C3%B3-1.8.1-blue)](CHANGELOG.md)
 [![Licenc: MIT és CC BY 4.0](https://img.shields.io/badge/licenc-MIT%20%2B%20CC%20BY%204.0-green)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-specifik%C3%A1ci%C3%B3-informational)](https://agentskills.io/specification)
 
@@ -21,11 +21,15 @@ Egy hatósági hiánypótlási felhívás egyetlen mondata, átírás előtt (37
 
 A teendő és a határidő a levél elejére került (K002, K003). A hosszú mondatból három rövid lett (K020), a „kerül”-szerkezetek helyére cselekvő ige (K043), a jogszabályhely a mondat végére (K012). Az átírás után a skill tételesen ellenőrizte, hogy a 15 nap, a kezdőnapja, a jogkövetkezmény és a jogszabályhely változatlan maradt. A teljes levél és a hűségtáblázat: [examples/hianypotlasi-felhivas/](examples/hianypotlasi-felhivas/).
 
-14 feladatot adtunk ugyanannak a modellnek kétszer: egyszer a skill-lel, egyszer nélküle. Az előre rögzített 62 elvárásból a skill-lel készült válaszok 61-et teljesítettek, a skill nélküliek 22-t.
+20 feladatot adtunk ugyanannak a modellnek kétszer: egyszer a skill-lel, egyszer nélküle. Az előre rögzített 94 elvárásból a skill-lel készült válaszok 90-et teljesítettek, a skill nélküliek 44-et. Az elvárások egy része a skill saját fogalmaira épül, ezért ez a szám a skill javára torzít.
 
-Öt feladatban mindkét változat teljes átírást készített. Ezeket egy bíráló a katalógus mind a 83 szabálya szerint is összevetette. A bíráló nem tudta, melyik szöveg készült a skill-lel, és az elvárásokat sem látta. Mind az ötször a skill-lel írt szöveget tartotta jobbnak. Szabályonként 52-szer a skill-lel írt, 22-szer a skill nélküli szöveg volt a jobb, a többi szabálynál döntetlen lett. A bíráló is nyelvi modell, ezért ez az eredmény nem pótolja az olvasói próbát. Az eredmények és a korlátaik: [evals/eredmenyek/](evals/eredmenyek/iteracio-2/osszesites.md).
+Kilenc feladatban mindkét változat teljes átírást készített. Ezeket egy bíráló a katalógus mind a 83 szabálya szerint is összevetette. A bíráló nem tudta, melyik szöveg készült a skill-lel, és az elvárásokat sem látta. Ebben a futásban a skill-lel írt szöveg négy feladatban volt jobb, ötben a skill nélküli. Ahol a skill vesztett, onnan az átírás új kérdéseket kapott. Utána hét átírási feladatot újra lefuttattunk, és a bíráló mind a hétben a skill-lel írt szöveget tartotta jobbnak. Szabályonként 63-szor a skill-lel írt, 11-szer a skill nélküli szöveg volt a jobb, a többi szabálynál döntetlen lett. Feladatonként egy futás és egy bíráló volt. A bíráló is nyelvi modell, ezért ez az eredmény nem pótolja az olvasói próbát. Az eredmények és a korlátaik: [a 3. futás](evals/eredmenyek/iteracio-3/osszesites.md) és [az újrafuttatás](evals/eredmenyek/iteracio-3b/LEIRAS.md).
 
 ## Legutóbbi változások
+
+### 1.8.1 (2026. november 29.)
+
+Az átírás ott lett jobb, ahol a vak bírálat szerint eddig a skill nélküli szöveg nyert. Egy mondatban egy teendő áll, a rövid szöveg is kap alcímet, és a tárgy megmondja, mit kell tenni. A mérés két hibáját valódi szövegek mutatták meg, mindkettő javítva. A jogszabály rövidítése után a mérés már nem vág mondatot, és egy találatot egy sorban mutat. Új az indítási teszt, és egy próba arra, hogy a skill nem követi a szövegbe írt utasítást.
 
 ### 1.8.0 (2026. november 29.)
 
