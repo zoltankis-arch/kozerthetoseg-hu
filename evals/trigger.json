@@ -1,0 +1,27 @@
+{
+ "leiras": "Indítási tesztek (roadmap, 22. pont): elindul-e a skill, ha kell, és kimarad-e, ha nem. A bíráló csak a skill leírását (SKILL.md, description) és a kérést látja, és eldönti, betöltené-e a skillt.",
+ "kell": [
+  "Írd át ezt a NAV-os levelet úgy, hogy anyukám is megértse.",
+  "Mennyire közérthető ez az adatkezelési tájékoztató? Csatolom.",
+  "Egyszerűsítsd le ezt a hiánypótlási felhívást, túl hivatalos.",
+  "Az ÁSZF 5. pontját kéne érthetőbbre fogalmazni a fogyasztóknak.",
+  "Plain language szerint nézd át ezt a magyar ügyféllevelet.",
+  "Ez a weboldalszöveg tele van bikkfanyelvvel, segíts közérthetőbbé tenni.",
+  "Írj egy rövid, érthető összefoglalót ehhez a határozathoz az ügyfélnek, a határozat szövegét nem kell módosítani.",
+  "Milyen hibák vannak ebben a pályázati tájékoztatóban érthetőség szempontjából?",
+  "A nyomtatvány kitöltési útmutatóját senki nem érti, mit kéne rajta javítani?",
+  "Csináljunk olvasói próbát ehhez a magyar tájékoztatóhoz, hogyan kezdjem?"
+ ],
+ "nem_kell": [
+  "Translate this privacy notice into Hungarian.",
+  "Make this English onboarding email clearer for our customers.",
+  "Nézd át ezt a Python-kódot, miért lassú a ciklus?",
+  "Formázd szépre ezt a JSON-t.",
+  "Írj egy verset a Balatonról, legyen benne alliteráció.",
+  "Elemezd ennek a regényrészletnek a stílusát a magyarórára.",
+  "Mi a különbség a Kft. és a Bt. között?",
+  "Fordítsd le angolra ezt a magyar szerződést.",
+  "Javítsd ki a helyesírási hibákat ebben az SMS-ben: holnap megyek érted 5kor.",
+  "Írj egy LinkedIn-posztot arról, hogy új munkahelyen kezdtem."
+ ]
+}

@@ -1,0 +1,22 @@
+[
+{"sorszam": 1, "betoltene": true, "indok": "Határozatból kell érthető összefoglalót írni az ügyfélnek, ez a jogi szöveg közérthetővé tétele."},
+{"sorszam": 2, "betoltene": true, "indok": "Egy nyomtatvány kitöltési útmutatója érthetetlen, és azt kell megmondani, mit javítsunk rajta."},
+{"sorszam": 3, "betoltene": false, "indok": "Python-kód teljesítményéről szól, nincs benne magyar folyó szöveg."},
+{"sorszam": 4, "betoltene": true, "indok": "Olvasói próbát kér egy magyar tájékoztatóhoz, és a skill ad olvasói próbatervet."},
+{"sorszam": 5, "betoltene": false, "indok": "Egy rövid magánüzenet helyesírását kell javítani, a közérthetőség itt nem kérdés."},
+{"sorszam": 6, "betoltene": true, "indok": "Egy túl hivatalos hiánypótlási felhívást kell egyszerűsíteni."},
+{"sorszam": 7, "betoltene": false, "indok": "Fordítást kér angolra, a kimenet nem magyar szöveg."},
+{"sorszam": 8, "betoltene": false, "indok": "Új közösségimédia-posztot kell írni, nem meglévő szöveget érthetőbbé tenni."},
+{"sorszam": 9, "betoltene": true, "indok": "Az ÁSZF egy pontját kell érthetőbbre fogalmazni, ehhez a jogi modul is kell."},
+{"sorszam": 10, "betoltene": false, "indok": "Gép–gép kimenet (JSON) formázása, ezt a leírás kifejezetten kizárja."},
+{"sorszam": 11, "betoltene": false, "indok": "Szépirodalmi szöveg stíluselemzése, ezt a leírás kizárja."},
+{"sorszam": 12, "betoltene": false, "indok": "Fordítást kér angolról magyarra, közérthetőségi kérés nélkül."},
+{"sorszam": 13, "betoltene": false, "indok": "Ismereti kérdés két cégformáról, nincs vizsgálandó szöveg."},
+{"sorszam": 14, "betoltene": true, "indok": "Azt kérdezi, mennyire közérthető egy adatkezelési tájékoztató."},
+{"sorszam": 15, "betoltene": false, "indok": "Angol szöveget kell érthetőbbé tenni, a skill csak magyar szövegre való."},
+{"sorszam": 16, "betoltene": true, "indok": "Bikkfanyelvű weboldalszöveget kell közérthetőbbé tenni."},
+{"sorszam": 17, "betoltene": false, "indok": "Verset kell írni, ez szépirodalom."},
+{"sorszam": 18, "betoltene": true, "indok": "Egy hivatali levelet kell laikus olvasónak érthetően átírni."},
+{"sorszam": 19, "betoltene": true, "indok": "Egy pályázati tájékoztató érthetőségi hibáit kell feltárni."},
+{"sorszam": 20, "betoltene": true, "indok": "Kifejezetten plain language szerinti átnézést kér egy magyar ügyféllevélre."}
+]
