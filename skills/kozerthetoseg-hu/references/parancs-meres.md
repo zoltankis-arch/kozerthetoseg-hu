@@ -14,7 +14,7 @@ Ha a hívó számokat kér a szövegről (mondathossz, főnevesítés, „kerül
 ## Lépések
 
 1. Futtasd: `python scripts/meres.py szoveg.md` (gépi feldolgozáshoz `--json`). A szkript csak a Python 3.11+ standard könyvtárát használja, hálózat nem kell, és ugyanarra a szövegre mindig ugyanazt adja.
-2. Olvasd ki a mutatókat és a „Szabályonkénti jelzések” táblázatot. Minden jelzés egy szabályhoz kötődik, a szabály alapértelmezett súlyosságával és az ellenőrzés módjával: a „gépi” jelzés megbízható, a „jelölt” csak arra mutat, hol érdemes ránézni.
+2. Olvasd ki a mutatókat és a „Szabályonkénti jelzések” táblázatot. Minden jelzés egy szabályhoz kötődik, a szabály alapértelmezett súlyosságával és az ellenőrzés módjával: a „gépi” jelzés megbízható, a „jelölt” csak arra mutat, hol érdemes ránézni. Egy találat egy sor: ha egy mutató több szabályhoz tartozik, a Szabály oszlopban mind szerepel. A szótári találat súlyossága eltérhet a szabályétól: az „esetén” például közepes, pedig a K022 magas súlyú.
 3. Minden kiugró értéknél nézd meg magát a mondatot: a szám csak jelölt. Egy 24 szavas, jól tagolt mondat lehet rendben; egy 12 szavas, kettős tagadással nem.
 4. Ha a szkript hibával lép ki (nincs fájl, üres bemenet, nincs HuSpaCy), add tovább a magyar hibaüzenetet.
 

@@ -346,6 +346,9 @@ kifejezes = "esetén"
 regex = "(?<!szükség )\\besetén\\b"
 javaslat = "ha …"
 szabaly = "K022"
+# A K022 magas súlyú, de a szótári találat csak jelölt: valódi hivatali szövegeken a felsorolások
+# címkéiben és rövid kapcsolatokban is sokszor előfordul. A szakértő átírja, ezért közepes marad.
+sulyossag = "kozepes"
 forrasok = ["vilagos-beszed-kezikonyv-2025#060"]
 mikor_nem = "Rövid, egyértelmű kapcsolatban („baleset esetén hívja…”) maradhat. A „szükség esetén” állandósult kifejezés, a mérés nem jelzi: az uniós útmutató átírt mondata is megtartja."
 

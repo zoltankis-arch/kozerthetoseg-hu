@@ -285,3 +285,10 @@ def test_a_jelentesben_egy_talalat_egy_sor():
     assert not any("„által”, „történő”, „való”" in m for m in mik)
     assert any(s.startswith("| K035, K036") for s in sorok)
 
+
+def test_az_eseten_kozepes_sulyossagu():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    e, _ = meres.mer("Késedelmes fizetés esetén kamatot számítunk fel.", 20, 15)
+    folyo = e.pop("_folyo")
+    j = [x for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["mi"] == "„esetén”"]
+    assert j and j[0]["sulyossag"] == "kozepes"

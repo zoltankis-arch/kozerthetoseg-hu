@@ -23,6 +23,12 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 - A kötelező szöveg mellé írt magyarázat a fő üzenettel kezdődik, és megszólítja az olvasót (K002, K048).
 - Ha a kérés szerint egy feltétel az olvasóra mindig teljesül, az átírás elhagyhatja („lakossági ügyfélként”). A hűségtáblázat ezt „kimaradt” állapottal és indokkal jelöli.
 
+### Javítva
+
+- A mérés a jogszabály rövidítése után nem vág mondatot, ha szám jön utána („Be. 369. §”, „Btk. 396. §”, „Pf. 134”). Egy valódi NAV-határozaton eddig 75 mondatot számolt 62 helyett, ezért a hosszú mondatok egy része rejtve maradt.
+- A mérés jelentésében egy találat egy sor. Eddig ugyanaz a hivatali fordulat négyszer szerepelt (K035, K036, K045, K050 alatt), és az „által” kétszer.
+- Az „esetén” szótári találat közepes súlyú, nem magas. Egy valódi adatkezelési tájékoztatóban 19 magas jelzés volt csak ettől, és elnyomta a többit. A szakértői párokon a mérés eredménye nem változott.
+
 ## [1.8.0] - 2026-11-29
 
 A mérőszkript most kevesebb téves jelzést ad. A beállításhoz 65 mondatpárt használtunk, amelyet szakértők írtak át közérthetőre. A párok a NAV *Az érthető hivatal 2.* kötetéből, a Világos Beszéd kézikönyvéből és kisokosából, valamint az EU *A pontos fogalmazás művészete* című kiadványából valók. A szakértői átírásokban eddig 38 mondatban maradt magas vagy közepes jelzés, most 5-ben. Az eredeti, hivatali mondatok közül 53-ban van ilyen jelzés (eddig 63-ban).

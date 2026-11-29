@@ -50,6 +50,14 @@
             "type": "string",
             "minLength": 1,
             "description": "Mikor ne cseréld."
+          },
+          "sulyossag": {
+            "enum": [
+              "alacsony",
+              "kozepes",
+              "magas"
+            ],
+            "description": "A jelzés súlyossága, ha eltér a szabályétól. Szótári találat jelölt: olvasva kell eldönteni, valóban hiba-e."
           }
         }
       }
