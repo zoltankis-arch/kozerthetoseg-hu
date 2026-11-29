@@ -214,3 +214,16 @@ def test_a_hosszu_szo_alacsony_sulyossagu():
     folyo = e.pop("_folyo")
     j = [x for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["mi"] == meres.METRIKAK["hosszu_szavak"]]
     assert j and all(x["sulyossag"] == "alacsony" for x in j)
+
+
+def test_a_mondathossz_ket_szintje():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    huszonkettő = "Ez " + " ".join(["szó"] * 21) + " vége."
+    harminc = "Az " + " ".join(["szó"] * 29) + " vége."
+    e, _ = meres.mer(huszonkettő + " " + harminc, 20, 15)
+    assert e["mondathossz"]["kuszob_feletti"] == 2
+    assert e["mondathossz"]["eros_kuszob_feletti"] == 1
+    folyo = e.pop("_folyo")
+    j = {(x["szabaly"], x["mi"]): x for x in meres.jelzesek(folyo, e, szabalyok, szotar)}
+    assert j[("K020", meres.METRIKAK["mondathossz"])]["sulyossag"] == "alacsony"
+    assert j[("K020", meres.METRIKAK["mondathossz_25"])]["sulyossag"] == "kozepes"

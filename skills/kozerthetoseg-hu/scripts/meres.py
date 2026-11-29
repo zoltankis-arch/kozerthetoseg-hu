@@ -56,6 +56,7 @@ NEM_MERI = [
 # A meres mezőben ezekre a kulcsokra lehet hivatkozni a szabályokból.
 METRIKAK = {
     "mondathossz": "Mondathossz: átlag, maximum és a küszöb feletti mondatok.",
+    "mondathossz_25": "25 szónál hosszabb mondatok.",
     "fonevesites": "Főnevesítési jelöltek (-ás/-és képzős főnevek).",
     "kerul_szerkezet": "„-ásra/-ésre kerül” szerkezetek.",
     "altal_torteno_valo": "„által”, „történő”, „való” előfordulásai.",
@@ -72,7 +73,10 @@ METRIKAK = {
 METRIKA_SULYOSSAG = {
     "fonevesites": "alacsony",
     "hosszu_szavak": "alacsony",
+    "mondathossz": "alacsony",
 }
+# A mondathossz második szintje: a szakértői átírásokban egy mondat sem haladta meg.
+EROS_MONDATHOSSZ = 25
 
 SZO = re.compile(r"§|[^\W_]+(?:[-'’][^\W_]+)*")
 BETU = re.compile(r"[^\W\d_]")
@@ -281,6 +285,8 @@ def mer(szoveg: str, kuszob: int = 20, szohossz: int = 15) -> dict:
         "kuszob": kuszob,
         "kuszob_feletti": len(hosszu),
         "kuszob_feletti_mondatok": hosszu,
+        "eros_kuszob": max(EROS_MONDATHOSSZ, kuszob),
+        "eros_kuszob_feletti": sum(1 for n in hosszak if n > max(EROS_MONDATHOSSZ, kuszob)),
     }
 
     kisbetus = [w.lower() for w in szavak(folyo)]
@@ -353,6 +359,8 @@ def metrika_db(e: dict, kulcs: str) -> int:
     """Egy beépített mutató jelzéseinek száma (0 = nincs mit jelezni)."""
     if kulcs == "mondathossz":
         return e["mondathossz"]["kuszob_feletti"]
+    if kulcs == "mondathossz_25":
+        return e["mondathossz"]["eros_kuszob_feletti"]
     if kulcs == "fonevesites":
         return e["fonevesites"]["jeloltek"]
     if kulcs == "kerul_szerkezet":
@@ -525,6 +533,7 @@ def markdown(e: dict) -> str:
     s.append(f"| Átlagos mondathossz | {szam(mh['atlag'])} szó (medián {szam(mh['median'])}) |")
     s.append(f"| Leghosszabb mondat | {mh['maximum']} szó |")
     s.append(f"| {mh['kuszob']} szó feletti mondatok | {mh['kuszob_feletti']} |")
+    s.append(f"| {mh['eros_kuszob']} szó feletti mondatok | {mh['eros_kuszob_feletti']} |")
     fv = e["fonevesites"]
     s.append(f"| Főnevesítési jelöltek | {fv['jeloltek']} ({szam(fv['szaz_szavankent'])} / 100 szó) |")
     s.append(f"| „-ásra/-ésre kerül” | {e['kerul_szerkezet']['db']} |")

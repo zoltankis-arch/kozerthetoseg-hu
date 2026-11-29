@@ -14,6 +14,7 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 - A mérés mutatónként is kaphat saját súlyosságot (`meres.METRIKA_SULYOSSAG`). A szakértői előtte–utána párokon kalibrálva (65 pár, NAV 2024b, Világos Beszéd 2025, EU 2013): a főnevesítési jelölt (K042) alacsony, mert az átírt mondatok majdnem felében is megmaradt. Az „által / történő / való” mutató közepes marad: minden átírásból eltűnt.
 - A főnevesítési jelölt kihagyja a szakértői átírásokban megmaradó bevett szakszavakat: bevallás, eljárás, ellenőrzés, kapcsolattartás, lefoglalás, nyugellátás, szolgáltatás, vámkezelés, változás.
 - A hosszú szó mutatója (K029, K032) alacsony súlyosságú. A szakértői párokon nem választotta szét a két változatot: hosszú szó 12 átírt és 10 eredeti mondatban volt.
+- A mondathossz két szintű (K020): a 20 szó feletti mondat alacsony súlyú jelölt, a 25 szó feletti közepes (új mutató: `mondathossz_25`). A 65 szakértői párban egy átírt mondat sem volt 25 szónál hosszabb.
 
 ### Javítva
 

@@ -25,6 +25,7 @@ Ha a hívó számokat kér a szövegről (mondathossz, főnevesítés, „kerül
 | Mutató | Mit számol | Szabály |
 |---|---|---|
 | `mondathossz` | átlag, medián, maximum, a küszöb feletti mondatok | K020, K023 |
+| `mondathossz_25` | 25 szónál hosszabb mondatok (ha a `--kuszob` nagyobb, annál hosszabbak) | K020 |
 | `fonevesites` | -ás/-és képzős főnevek (jelöltek), 100 szóra vetítve | K042 |
 | `kerul_szerkezet` | „-ásra/-ésre kerül” és fordított sorrendje | K043 |
 | `altal_torteno_valo` | „által”, „történő”, „való” és az előttük álló szó | K042 |
@@ -63,6 +64,8 @@ A szkript nem tudja megmérni:
 Ezeket olvasva kell megnézni. A szkript kimenete is kimondja ezt.
 
 A főnevesítési jelölt felszíni minta: a lexikalizálódott főneveket és a szakértői átírásokban is megmaradó bevett szakszavakat (például kérdés, szerződés, eljárás, bevallás, ellenőrzés, változás) kihagyja, de más, nem igéből képzett szót is jelölhet. Ezért alacsony súlyosságú: a szakértői előtte–utána párok majdnem felében az átírt mondatban is maradt jelölt.
+
+A mondathossznak két szintje van. A küszöb (alapból 20 szó) feletti mondat alacsony súlyú jelölt; a 25 szó feletti közepes. A szakértői párokban az átírt mondatok közül három volt 20 szónál hosszabb, egy sem 25-nél.
 
 A hosszú szó (alapból 15 betű felett) szintén alacsony súlyosságú. Magyarban a toldalékolt és az összetett szó hosszú, ezért a szakértői párokon a hosszú szó nem választotta szét a két változatot: több átírt mondatban fordult elő, mint eredetiben. Látics és Gombos (2025) is arra jut, hogy a szóhossz magyarban önmagában nem mérce.
 

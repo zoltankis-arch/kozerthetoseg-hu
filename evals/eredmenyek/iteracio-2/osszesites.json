@@ -13,8 +13,8 @@
       }
     },
     "jelzes_100_szora_atlag": {
-      "with_skill": 3.7,
-      "baseline": 3.0
+      "with_skill": 3.6,
+      "baseline": 2.8
     },
     "atirasok_szama": 9,
     "osszevetheto_atirasok_szama": 5,
@@ -33,12 +33,12 @@
       "with_skill": {
         "teljesult": 7,
         "osszes": 7,
-        "jelzes_100_szora": 2.2
+        "jelzes_100_szora": 1.6
       },
       "baseline": {
         "teljesult": 0,
         "osszes": 7,
-        "jelzes_100_szora": 2.5
+        "jelzes_100_szora": 1.0
       },
       "biralat": "with_skill"
     },
@@ -50,12 +50,12 @@
       "with_skill": {
         "teljesult": 7,
         "osszes": 7,
-        "jelzes_100_szora": 1.6
+        "jelzes_100_szora": 1.1
       },
       "baseline": {
         "teljesult": 1,
         "osszes": 7,
-        "jelzes_100_szora": 3.3
+        "jelzes_100_szora": 2.4
       },
       "biralat": "with_skill"
     },
@@ -106,7 +106,7 @@
       "baseline": {
         "teljesult": 0,
         "osszes": 4,
-        "jelzes_100_szora": 3.0
+        "jelzes_100_szora": 2.3
       },
       "biralat": "with_skill"
     },
@@ -251,7 +251,7 @@
       "baseline": {
         "teljesult": 0,
         "osszes": 3,
-        "jelzes_100_szora": 3.3
+        "jelzes_100_szora": 2.8
       },
       "biralat": "with_skill"
     },

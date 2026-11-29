@@ -20,7 +20,7 @@ forrasok = [
   "vilagos-beszed-kisokos-2025#027",
 ]
 kivetelek = ["Felsorolást tartalmazó mondat hosszabb lehet, ha listába tördeled.", "A szám önmagában nem dönt: egy 22 szavas, világos szórendű mondat jobb lehet két rosszul összekötött rövidnél."]
-meres = ["mondathossz"]
+meres = ["mondathossz", "mondathossz_25"]
 
 [pelda]
 rossz = "A kérelem benyújtását követően a hatóság a kérelemben foglaltakat a rendelkezésére álló nyilvántartások alapján megvizsgálja, és amennyiben hiányosságot állapít meg, a kérelmezőt határidő tűzésével hiánypótlásra hívja fel. (27 szó)"
@@ -29,4 +29,4 @@ jo = "Megvizsgáljuk a kérelmét. Ha valami hiányzik, levélben kérjük, hogy
 [[elteres]]
 forrasok = ["vilagos-beszed-kisokos-2025#027", "vilagos-beszed-kezikonyv-2025#065", "eu-pontos-fogalmazas-2013#022", "uveges-2026#003"]
 leiras = "A Világos Beszéd kisokosa szerint egy mondat legfeljebb 15–20 szóból álljon, a kézikönyv szerint húsz szónál semmiképp se legyen hosszabb; az uniós útmutató ugyanezt átlagként adja meg. Üveges korpuszában a szakértők által közérthetőre átírt hivatali mondatok átlaga is 25 token fölött van."
-dontes = "A skill az átlagot követi (15–20 szó), és a 20 szó feletti mondatot jelöltként mutatja, nem hibaként. Ok: jogi és hivatali szövegben egy pontos feltétel gyakran hosszabb mondatot kíván, és Üveges eredménye szerint a felszíni hossz önmagában nem dönti el az érthetőséget."
+dontes = "A skill az átlagot követi (15–20 szó), és a 20 szó feletti mondatot jelöltként mutatja, nem hibaként. Ok: jogi és hivatali szövegben egy pontos feltétel gyakran hosszabb mondatot kíván, és Üveges eredménye szerint a felszíni hossz önmagában nem dönti el az érthetőséget. A 25 szónál hosszabb mondat közepes súlyú jelzés: a NAV 2024b és a Világos Beszéd 2025 65 szakértői előtte–utána párjában egy átírt mondat sem volt 25 szónál hosszabb (a leghosszabb 24 szavas), az eredetiek közül négy igen."
