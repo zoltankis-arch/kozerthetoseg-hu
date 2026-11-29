@@ -104,6 +104,9 @@ FONEV_LEXIKALIZALT = (
     "szolgáltatás", "vámkezelés", "változás",
 )
 
+# Ön-megszólítás: nagybetűs „Ön” és ragozott alakjai.
+MAGAZAS = re.compile(r"\b[Öö]n(?:ök)?(?:nek|t|nel|nél|től|hez|re|ről|ben|ből|be|ért|é|ét|ök)?\b")
+
 KERUL = re.compile(
     r"\b([^\W\d_]+(?:ásra|ésre|ására|ésére))\s+(?:[^\W\d_]+\s+)?(kerül[^\W\d_]*|került[^\W\d_]*)\b"
     r"|\b(kerül[^\W\d_]*|került[^\W\d_]*)\s+(?:[^\W\d_]+\s+)?([^\W\d_]+(?:ásra|ésre|ására|ésére))\b",
@@ -404,6 +407,7 @@ def kornyezet(szoveg: str, m: re.Match, szel: int = 30) -> str:
 def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
     """Minden jelzés egy szabályhoz kötve: beépített mutató, katalógusminta vagy szótárpár."""
     ki = []
+    magazo = bool(MAGAZAS.search(folyo))
 
     def uj(sid, honnan, mi, db, pelda="", javaslat="", mikor_nem="", sulyossag=None):
         d = szabalyok.get(sid, {})
@@ -427,7 +431,8 @@ def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
             if db:
                 uj(sid, "mutató", METRIKAK.get(kulcs, kulcs), db, sulyossag=METRIKA_SULYOSSAG.get(kulcs))
         for mt in d.get("minta", []):
-            talalat = list(re.finditer(mt["regex"], folyo, re.IGNORECASE))
+            regex = mt["regex_magazo"] if magazo and "regex_magazo" in mt else mt["regex"]
+            talalat = list(re.finditer(regex, folyo, re.IGNORECASE))
             if talalat:
                 uj(sid, "minta", mt["leiras"], len(talalat), kornyezet(folyo, talalat[0]))
     for p in szotar:

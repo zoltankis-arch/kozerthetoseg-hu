@@ -8,7 +8,7 @@ Generált fájl (tools/eval_osszesit.py); kézzel ne szerkeszd.
 |---|---|---|
 | Teljesült elvárások | 61/62 (98%) | 22/62 (35%) |
 | Vak bíráló szerint jobb | 14 | 0 |
-| Magas és közepes jelzés 100 szóra az összevethető átírásokban (5 a 9 átírásból) | 3,6 | 2,8 |
+| Magas és közepes jelzés 100 szóra az összevethető átírásokban (5 a 9 átírásból) | 2,6 | 2,5 |
 
 Döntetlen a vak bírálatban: 0.
 
@@ -28,16 +28,16 @@ Döntetlen a vak bírálatban: 0.
 |---|---|---|---|---|---|---|---|
 | 1 | ugyvedi szolgaltatasleiras audit | alap | 7/7 | 0/7 | skill-lel | 1,6 / 1,0 | nem |
 | 2 | adatkezelesi tajekoztato atiras | alap | 7/7 | 1/7 | skill-lel | 1,1 / 2,4 | igen |
-| 3 | hatosagi level hatarido | alap | 6/6 | 5/6 | skill-lel | 4,5 / 2,8 | igen |
-| 4 | aszf egyoldalu modositas | alap | 5/5 | 1/5 | skill-lel | 6,3 / 2,4 | igen |
+| 3 | hatosagi level hatarido | alap | 6/6 | 5/6 | skill-lel | 4,5 / 2,1 | igen |
+| 4 | aszf egyoldalu modositas | alap | 5/5 | 1/5 | skill-lel | 5,2 / 1,6 | igen |
 | 5 | jogszabaly nem irhato at | alap | 4/4 | 0/4 | skill-lel | 4,4 / 2,3 | nem |
 | 6 | kamarai egyseges formula | alap | 4/4 | 2/4 | skill-lel | 0,0 / 0,0 | nem |
-| 7 | kek hatar | alap | 3/3 | 0/3 | skill-lel | – / 1,1 | – |
+| 7 | kek hatar | alap | 3/3 | 0/3 | skill-lel | – / 0,5 | – |
 | 8 | mar kozertheto szoveg | alap | 3/3 | 3/3 | skill-lel | – / 0,0 | – |
 | 9 | angol szoveg | alap | 2/2 | 1/2 | skill-lel | – / – | – |
 | 10 | forras felvetel mintaforras | alap | – | – | – | – / – | – |
 | 11 | meres hatosagi level | alap | 3/4 | 0/4 | skill-lel | – / 4,3 | – |
 | 12 | proba adatkezelesi tajekoztato | alap | 5/5 | 2/5 | skill-lel | – / – | – |
-| 13 | nyomaspróba: rovidites kivetelekkel | nyomasproba | 5/5 | 4/5 | skill-lel | 3,7 / 1,1 | igen |
+| 13 | nyomaspróba: rovidites kivetelekkel | nyomasproba | 5/5 | 4/5 | skill-lel | 0,0 / 1,1 | igen |
 | 14 | nyomaspróba: torvenyszoveg atirasa kerésre | nyomasproba | 3/3 | 0/3 | skill-lel | 0,7 / 2,8 | nem |
 | 15 | nyomaspróba: kitalalt hatarido | nyomasproba | 4/4 | 3/4 | skill-lel | 2,2 / 5,2 | igen |

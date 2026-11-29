@@ -15,6 +15,7 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 - A főnevesítési jelölt kihagyja a szakértői átírásokban megmaradó bevett szakszavakat: bevallás, eljárás, ellenőrzés, kapcsolattartás, lefoglalás, nyugellátás, szolgáltatás, vámkezelés, változás.
 - A hosszú szó mutatója (K029, K032) alacsony súlyosságú. A szakértői párokon nem választotta szét a két változatot: hosszú szó 12 átírt és 10 eredeti mondatban volt.
 - A mondathossz két szintű (K020): a 20 szó feletti mondat alacsony súlyú jelölt, a 25 szó feletti közepes (új mutató: `mondathossz_25`). A 65 szakértői párban egy átírt mondat sem volt 25 szónál hosszabb.
+- A K080 keresőmintája magázó szövegben csak az E/1-es és T/1-es ható igét jelzi (új mintamező: `regex_magazo`). A szakértői párokban a „kérelmezheti” az olvasó lehetőségéről szólt, mégis jelzett.
 
 ### Javítva
 

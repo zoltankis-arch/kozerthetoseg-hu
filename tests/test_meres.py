@@ -227,3 +227,14 @@ def test_a_mondathossz_ket_szintje():
     j = {(x["szabaly"], x["mi"]): x for x in meres.jelzesek(folyo, e, szabalyok, szotar)}
     assert j[("K020", meres.METRIKAK["mondathossz"])]["sulyossag"] == "alacsony"
     assert j[("K020", meres.METRIKAK["mondathossz_25"])]["sulyossag"] == "kozepes"
+
+
+def test_a_hato_ige_magazo_szovegben_csak_a_kiado_alakjat_jelzi():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    def k080(szoveg):
+        e, _ = meres.mer(szoveg, 20, 15)
+        folyo = e.pop("_folyo")
+        return sum(x["db"] for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["szabaly"] == "K080")
+    assert k080("Ha segítségre van szüksége, Ön a kormányhivatalnál kérelmezheti.") == 0
+    assert k080("Az Ön adatait harmadik félnek is átadhatjuk.") == 1
+    assert k080("A szolgáltató az adatokat harmadik félnek is átadhatja.") == 1

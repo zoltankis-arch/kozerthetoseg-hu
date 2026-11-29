@@ -11,10 +11,12 @@ sulyossag = "kozepes"
 forrasok = [
   "wp260-2018#010",
 ]
+kivetelek = ["Magázó szövegben az E/3-as ható ige („kérelmezheti”) többnyire az olvasó lehetőségéről szól, nem a kiadóéról. Ilyenkor a mérés csak az E/1-es és T/1-es alakot jelzi („kezelhetjük”)."]
 
 [[minta]]
 leiras = "ható ige a kiadó tevékenységéről (jelölt)"
 regex = "\\b[^\\W\\d_]+(?:hatja|heti|hatjuk|hetjük|hatják|hetik)\\b"
+regex_magazo = "\\b[^\\W\\d_]+(?:hatjuk|hetjük|hatom|hetem)\\b"
 
 [pelda]
 rossz = "Adatait esetenként harmadik félnek is átadhatjuk."

@@ -263,6 +263,10 @@ Ellenőrző kérdés: A kiadó saját tevékenységéről szóló részekben nin
 - Rossz: Adatait esetenként harmadik félnek is átadhatjuk.
 - Jó: A szállítási címét átadjuk a futárszolgálatnak, hogy kézbesítse a csomagot. Más harmadik félnek nem adjuk át.
 
+Kivételek:
+
+- Magázó szövegben az E/3-as ható ige („kérelmezheti”) többnyire az olvasó lehetőségéről szól, nem a kiadóéról. Ilyenkor a mérés csak az E/1-es és T/1-es alakot jelzi („kezelhetjük”).
+
 Kör: csak jogi szövegnél. Alapértelmezett súlyosság: közepes. Ellenőrzés: jelölt. Keresőminta: ható ige a kiadó tevékenységéről (jelölt).
 
 Források: [WP260 2018, 10. o.](forrasok.md#wp260-2018-010).

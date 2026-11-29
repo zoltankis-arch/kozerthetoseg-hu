@@ -145,6 +145,11 @@
           "regex": {
             "type": "string",
             "minLength": 1
+          },
+          "regex_magazo": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Ha a szöveg magázó (Ön-megszólítás), ezt a mintát kell használni a regex helyett. Magázó szövegben az E/3-as igealak többnyire az olvasóra vonatkozik."
           }
         }
       }
