@@ -247,6 +247,9 @@ def mondatokra_bont(szoveg: str) -> list[str]:
 
 # --- Mérés -------------------------------------------------------------------------------
 
+MONDATVEGI_ZAROJEL = re.compile(r"\s*\((?:[^()]|\([^()]*\))*\)(?=\s*[.!?…](?:\s|$))")
+
+
 def zarojel_melyseg(szoveg: str) -> tuple[int, int]:
     """(legnagyobb mélység, egymásba ágyazott zárójelpárok száma)."""
     melyseg = legnagyobb = beagyazott = 0
@@ -320,7 +323,8 @@ def mer(szoveg: str, kuszob: int = 20, szohossz: int = 15) -> dict:
         "illetőleg": len(re.findall(r"\billetőleg\b", folyo, re.IGNORECASE)),
     }
 
-    legmelyebb, beagyazott = zarojel_melyseg(folyo)
+    # A mondat végén álló zárójel nem közbevetés: a K012 épp oda ajánlja a jogszabályhelyet.
+    legmelyebb, beagyazott = zarojel_melyseg(MONDATVEGI_ZAROJEL.sub("", folyo))
     zarojel = {"legnagyobb_melyseg": legmelyebb, "egymasba_agyazott": beagyazott}
 
     hosszu_szo = sorted({w for w in osszes_szo if len(BETU.findall(w)) > szohossz},

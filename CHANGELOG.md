@@ -17,6 +17,7 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 - A mondathossz két szintű (K020): a 20 szó feletti mondat alacsony súlyú jelölt, a 25 szó feletti közepes (új mutató: `mondathossz_25`). A 65 szakértői párban egy átírt mondat sem volt 25 szónál hosszabb.
 - A K080 keresőmintája magázó szövegben csak az E/1-es és T/1-es ható igét jelzi (új mintamező: `regex_magazo`). A szakértői párokban a „kérelmezheti” az olvasó lehetőségéről szólt, mégis jelzett.
 - A „szükség esetén” állandósult kifejezés, a K022 szótárpárja nem jelzi.
+- A zárójelmélység (K024) nem számolja a mondat végén álló zárójelet. A Világos Beszéd által ajánlott forma (jogszabályhely zárójelben a mondat végén) eddig beágyazott közbevetésként jelzett, és ütközött a K012-vel.
 
 ### Javítva
 

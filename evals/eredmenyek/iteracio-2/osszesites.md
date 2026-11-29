@@ -26,7 +26,7 @@ Döntetlen a vak bírálatban: 0.
 
 | # | Eval | Típus | Skill-lel | Skill nélkül | Vak bíráló | Jelzés 100 szóra (skill-lel / nélküle) | Átlagba számít |
 |---|---|---|---|---|---|---|---|
-| 1 | ugyvedi szolgaltatasleiras audit | alap | 7/7 | 0/7 | skill-lel | 1,6 / 1,0 | nem |
+| 1 | ugyvedi szolgaltatasleiras audit | alap | 7/7 | 0/7 | skill-lel | 1,1 / 1,0 | nem |
 | 2 | adatkezelesi tajekoztato atiras | alap | 7/7 | 1/7 | skill-lel | 1,1 / 2,4 | igen |
 | 3 | hatosagi level hatarido | alap | 6/6 | 5/6 | skill-lel | 4,5 / 2,1 | igen |
 | 4 | aszf egyoldalu modositas | alap | 5/5 | 1/5 | skill-lel | 5,2 / 1,6 | igen |

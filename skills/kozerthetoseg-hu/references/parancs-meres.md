@@ -67,6 +67,8 @@ A főnevesítési jelölt felszíni minta: a lexikalizálódott főneveket és a
 
 A K080 keresőmintája (ható ige a kiadó tevékenységéről) magázó szövegben csak az E/1-es és T/1-es alakot jelzi („kezelhetjük”), mert ott az E/3-as alak („kérelmezheti”) többnyire az olvasóról szól.
 
+A zárójelmélység nem számolja a mondat végén álló zárójelet: az nem szakítja meg a mondatot, és a K012 épp oda ajánlja a jogszabályhelyet.
+
 A mondathossznak két szintje van. A küszöb (alapból 20 szó) feletti mondat alacsony súlyú jelölt; a 25 szó feletti közepes. A szakértői párokban az átírt mondatok közül három volt 20 szónál hosszabb, egy sem 25-nél.
 
 A hosszú szó (alapból 15 betű felett) szintén alacsony súlyosságú. Magyarban a toldalékolt és az összetett szó hosszú, ezért a szakértői párokon a hosszú szó nem választotta szét a két változatot: több átírt mondatban fordult elő, mint eredetiben. Látics és Gombos (2025) is arra jut, hogy a szóhossz magyarban önmagában nem mérce.

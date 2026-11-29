@@ -248,3 +248,12 @@ def test_a_szukseg_eseten_nem_jelzes():
         return [x for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["mi"] == "„esetén”"]
     assert not eseten("Szükség esetén igényelhet határidő-módosítást.")
     assert eseten("Késedelmes fizetés esetén kamatot számítunk fel.")
+
+
+def test_a_mondat_vegi_zarojeles_hivatkozas_nem_kozbevetes():
+    vegen = "A BKK látja el a feladatokat (a 20/2012. [III. 14.] Főv. Kgy. rendelet 1. § [1] bekezdése alapján)."
+    kozben = "A BKK (a 20/2012. [III. 14.] Főv. Kgy. rendelet alapján) látja el a feladatokat."
+    e, _ = meres.mer(vegen, 20, 15)
+    assert e["zarojelmelyseg"]["egymasba_agyazott"] == 0
+    e, _ = meres.mer(kozben, 20, 15)
+    assert e["zarojelmelyseg"]["egymasba_agyazott"] > 0
