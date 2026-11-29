@@ -265,7 +265,7 @@ Ellenőrző kérdés: A kiadó saját tevékenységéről szóló részekben nin
 
 Kivételek:
 
-- Magázó szövegben az E/3-as ható ige („kérelmezheti”) többnyire az olvasó lehetőségéről szól, nem a kiadóéról. Ilyenkor a mérés csak az E/1-es és T/1-es alakot jelzi („kezelhetjük”).
+- A harmadik személyű ható ige („kérelmezheti”, „kiteheti”) többnyire az olvasó lehetőségéről szól, nem a kiadóéról. A mérés ezért csak a többes szám első személyű alakot jelzi („kezelhetjük”), és a harmadik személyűt akkor, ha ugyanabban a tagmondatban a kiadó is szerepel („a Szolgáltató módosíthatja”).
 
 Kör: csak jogi szövegnél. Alapértelmezett súlyosság: közepes. Ellenőrzés: jelölt. Keresőminta: ható ige a kiadó tevékenységéről (jelölt).
 

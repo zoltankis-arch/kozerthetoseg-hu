@@ -65,7 +65,7 @@ Ezeket olvasva kell megnézni. A szkript kimenete is kimondja ezt.
 
 A főnevesítési jelölt felszíni minta. Kihagyja a lexikalizálódott főneveket és azokat a bevett szakszavakat, amelyeket a szakértők is megtartanak (például kérdés, szerződés, eljárás, bevallás, ellenőrzés, változás). Más, nem igéből képzett szót viszont jelölhet. Ezért alacsony súlyosságú: a szakértői előtte–utána párok majdnem felében az átírt mondatban is maradt jelölt.
 
-A K080 a kiadó tevékenységéről szóló ható igét keresi. Magázó szövegben csak az E/1-es és T/1-es alakot jelzi („kezelhetjük”), mert ott az E/3-as alak („kérelmezheti”) többnyire az olvasóról szól.
+A K080 a kiadó tevékenységéről szóló ható igét keresi. A többes szám első személyű alakot mindig jelzi („kezelhetjük”). A harmadik személyűt csak akkor, ha ugyanabban a tagmondatban a kiadó is szerepel („a Szolgáltató módosíthatja”), mert e nélkül többnyire az olvasóról szól („kérelmezheti”, „kiteheti”).
 
 A zárójelmélység nem számolja a mondat végén álló zárójelet: az nem szakítja meg a mondatot, és a K012 épp oda ajánlja a jogszabályhelyet.
 
