@@ -159,3 +159,17 @@ def test_ugyanarra_ugyanazt_adja(capsys):
     _, egy, _ = futtat(meres, ["--json", str(f)], capsys)
     _, ketto, _ = futtat(meres, ["--json", str(f)], capsys)
     assert egy == ketto
+
+
+def test_a_tobb_szabalyhoz_kotott_mutato_egyszer_szamit():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    szoveg = "A kötelezettségvállalási nyilatkozatot a nyilvántartásbavételi kérelemmel együtt küldje el."
+    e, _ = meres.mer(szoveg, 20, 15)
+    folyo = e.pop("_folyo")
+    j = meres.jelzesek(folyo, e, szabalyok, szotar)
+    hosszu = [x for x in j if x["honnan"] == "mutató" and x["mi"] == meres.METRIKAK["hosszu_szavak"]]
+    assert len(hosszu) >= 2
+    egyszer = [x for x in meres.egyszer_szamolva(j)
+               if x["honnan"] == "mutató" and x["mi"] == meres.METRIKAK["hosszu_szavak"]]
+    assert len(egyszer) == 1
+    assert sorted(egyszer[0]["szabalyok"]) == sorted(x["szabaly"] for x in hosszu)

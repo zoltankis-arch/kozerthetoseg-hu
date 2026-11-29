@@ -418,6 +418,30 @@ def jelzesek(folyo: str, e: dict, szabalyok: dict, szotar: list) -> list[dict]:
     return ki
 
 
+def egyszer_szamolva(jelzesek_lista: list[dict]) -> list[dict]:
+    """Ugyanaz a beépített mutató csak egyszer számít, akárhány szabály hivatkozik rá.
+
+    A jelzéslista szabályonként mutatja a mutatót (például a hosszú szavakat a K029 és
+    a K032 alatt is), mert mindkét szabály felől érdemes ránézni. Összesítéshez viszont
+    egy előfordulás egy jelzés: különben a több szabályhoz kötött mutató kétszer számít.
+    A megmaradó sor a súlyosabb szabályé, és a `szabalyok` mező sorolja fel az összeset.
+    """
+    ki: list[dict] = []
+    mutatok: dict[str, dict] = {}
+    for j in jelzesek_lista:
+        if j["honnan"] != "mutató":
+            ki.append(j)
+            continue
+        elso = mutatok.get(j["mi"])
+        if elso is None:
+            uj = dict(j, szabalyok=[j["szabaly"]])
+            mutatok[j["mi"]] = uj
+            ki.append(uj)
+        else:
+            elso["szabalyok"].append(j["szabaly"])
+    return ki
+
+
 def huspacy_meres(mondatok: list[str], modell: str) -> dict:
     """Függőségi mélység és beágyazott tagmondatok HuSpaCy-val."""
     try:
@@ -592,7 +616,7 @@ def main(argv: list[str] | None = None) -> int:
         print(markdown(eredmeny), end="")
     if a.max_jelzes is not None:
         hatar = SULY_SORREND[a.szint]
-        db = sum(1 for j in eredmeny["jelzesek"] if SULY_SORREND.get(j["sulyossag"], 1) <= hatar)
+        db = sum(1 for j in egyszer_szamolva(eredmeny["jelzesek"]) if SULY_SORREND.get(j["sulyossag"], 1) <= hatar)
         if db > a.max_jelzes:
             print(f"A(z) {a.szint} vagy súlyosabb jelzések száma ({db}) meghaladja a megengedettet ({a.max_jelzes}).",
                   file=sys.stderr)
