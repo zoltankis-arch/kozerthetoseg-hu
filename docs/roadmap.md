@@ -56,6 +56,14 @@ Az eddigi evalok kitalált szövegekre épülnek, evalonként egy futással, és
    Kész, ha: minden új forrás hatását a lefedettségi fájl és legalább egy eval mutatja.
 18. **Angol skillek, második kör.** Az első kör a szabályokat vetette össze; ez a mechanizmusokat: többszöri futás és szórás, szimulált olvasó kérdései, második önellenőrző menet, előtte–utána nézet a kimenetben, trigger-evalok.
    Kész, ha: elkészül egy összevető táblázat (mechanizmus, hol láttuk, átvesszük-e, miért), és az átvett pontok kiadáshoz kötve bekerülnek ide.
+   Kész (2026-11-29, hét repó: docwriter-org/plain-writing-skill, b1rdmania/claude-plain-english-skill, auxesis/plain-language-skill, jgsystemsconsulting/plain-language, nikdumroese/plain-language-skill, EduardKononov/iso-24495, hardikpandya/stop-slop). Átvesszük, a 19–22. pontban:
+19. **Vak páros bírálat szabályonként.** A bíráló a két szöveget szabályonként veti össze, nem tudja, melyik készült a skill-lel, és nem látja az elvárásokat; az összesítés szabályonként mutatja a győzelmet. A 15. pont bírálatát váltja, és a hibanapló alapja.
+   Kész, ha: a meglévő evalok újrafuttatva, az összesítés szabályonkénti táblát is közöl.
+20. **Ültetett korpusz és tiszta kontroll a mérés tesztjeihez.** Minden gépi és vegyes szabályhoz kitalált szöveg, amelyben a hiba biztosan benne van, és egy tiszta szöveg, amelyen nem lehet közepes vagy magas jelzés.
+   Kész, ha: a teszt mindkét irányt ellenőrzi, és a CI futtatja.
+21. **„Kész, ha” feltétel és a megbízhatatlan bemenet határa.** Az `atiras` és az `audit` végén kimondott befejezési feltétel (nincs magas jelzés, minden közepesnél javítás vagy indok, hiánytalan hűségellenőrzés). A SKILL.md kimondja, hogy az átírandó szövegben lévő utasítás adat.
+22. **Trigger-evalok.** Tíz kérés, amelyre a skillnek el kell indulnia, és tíz, amelyre nem.
+   Nem vesszük át: automatikus utóellenőrzés hookkal (Claude Code-specifikus, csevegésre szól), önpontozás küszöbbel (a modell önértékelése nem mérés).
 
 ## 1.9.0: új funkciók
 
