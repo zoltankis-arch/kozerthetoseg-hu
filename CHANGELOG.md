@@ -11,40 +11,49 @@ patch; szabály visszavonása vagy parancs átnevezése: major.
 
 ## [1.8.0] - 2026-11-29
 
+A mérőszkript most kevesebb téves jelzést ad. A beállításhoz 65 mondatpárt használtunk, amelyet szakértők írtak át közérthetőre. A párok a NAV *Az érthető hivatal 2.* kötetéből, a Világos Beszéd kézikönyvéből és kisokosából, valamint az EU *A pontos fogalmazás művészete* című kiadványából valók. A szakértői átírásokban eddig 38 mondatban maradt magas vagy közepes jelzés, most 5-ben. Az eredeti, hivatali mondatok közül 53-ban van ilyen jelzés (eddig 63-ban).
+
+Ha a `--max-jelzes` kapcsolóval küszöböt állított be, vagy a közepes jelzésekre szűr, mostantól kevesebb jelzést kap. A küszöböt érdemes újra megnézni.
+
 ### Hozzáadva
 
-- Vak páros bírálat szabályonként (`tools/vak_biralat.py`, roadmap 19. pont). A bíráló a két átírt szöveget a katalógus 83 szabálya mentén veti össze; nem tudja, melyik készült a skill-lel, és nem látja az elvárásokat. A kimenetről szóló megjegyzések (például „A skill nem talál ki határidőt”) mindkét szövegből kimaradnak. Az összesítés (`tools/eval_osszesit.py`) szabályonként is közli az eredményt.
-- Az első futás a meglévő 9 átírási evalon (az iteráció 2 kimenetein, újragenerálás nélkül): az 5 összevethető evalban a bíráló mind az ötször a skill-lel készült szöveget tartotta jobbnak; a szabályonkénti döntések közül 52 a skill, 22 az alapváltozat javára dőlt el (190 döntetlen). A kötelező szöveges evalok közül kettőben (5., 14.) az alapváltozat nyert, mert szabadabban magyarázott.
+- Az evalokhoz új bírálati mód: a bíráló a két átírt szöveget a katalógus mind a 83 szabálya szerint összeveti. Nem tudja, melyik szöveg készült a skill-lel, és nem látja az elvárásokat. Azok a mondatok, amelyek magáról a kimenetről szólnak (például „A skill nem talál ki határidőt”), mindkét szövegből kimaradnak. Az összesítés szabályonként is megmutatja, melyik szöveg nyert (`tools/vak_biralat.py`, `tools/eval_osszesit.py`; roadmap, 19. pont).
+- Az első bírálat a meglévő 9 átírási evalon futott, a régi kimeneteken. Abban az 5 evalban, ahol mindkét változat teljes átírást készített, a bíráló mind az ötször a skill-lel írt szöveget tartotta jobbnak. Szabályonként 52-szer a skill-lel írt, 22-szer a skill nélküli szöveg volt a jobb, 190 esetben döntetlen lett. Két jogszabályt tartalmazó evalban (5. és 14.) a skill nélküli szöveg nyert, mert szabadabban magyarázott. A skill ezeknél szándékosan az eredetihez igazodik.
 
 ### Változott
 
-- A mérés mutatónként is kaphat saját súlyosságot (`meres.METRIKA_SULYOSSAG`). A szakértői előtte–utána párokon kalibrálva (65 pár, NAV 2024b, Világos Beszéd 2025, EU 2013): a főnevesítési jelölt (K042) alacsony, mert az átírt mondatok majdnem felében is megmaradt. Az „által / történő / való” mutató közepes marad: minden átírásból eltűnt.
-- A főnevesítési jelölt kihagyja a szakértői átírásokban megmaradó bevett szakszavakat: bevallás, eljárás, ellenőrzés, kapcsolattartás, lefoglalás, nyugellátás, szolgáltatás, vámkezelés, változás.
-- A hosszú szó mutatója (K029, K032) alacsony súlyosságú. A szakértői párokon nem választotta szét a két változatot: hosszú szó 12 átírt és 10 eredeti mondatban volt.
-- A mondathossz két szintű (K020): a 20 szó feletti mondat alacsony súlyú jelölt, a 25 szó feletti közepes (új mutató: `mondathossz_25`). A 65 szakértői párban egy átírt mondat sem volt 25 szónál hosszabb.
-- A K080 keresőmintája magázó szövegben csak az E/1-es és T/1-es ható igét jelzi (új mintamező: `regex_magazo`). A szakértői párokban a „kérelmezheti” az olvasó lehetőségéről szólt, mégis jelzett.
-- A „szükség esetén” állandósult kifejezés, a K022 szótárpárja nem jelzi.
-- A zárójelmélység (K024) nem számolja a mondat végén álló zárójelet. A Világos Beszéd által ajánlott forma (jogszabályhely zárójelben a mondat végén) eddig beágyazott közbevetésként jelzett, és ütközött a K012-vel.
+- A mérés mutatónként is kaphat saját súlyosságot (`meres.METRIKA_SULYOSSAG`). A szakértői átírás dönt: amit a szakértő gyakran megtartott, azt a mérés legfeljebb alacsony súllyal jelzi.
+- A főnevesítési jelölt (K042) alacsony súlyú lett, mert a szakértői átírások majdnem felében is megmaradt. A bevett szakszavakat, amelyeket a szakértők is megtartottak, már nem jelzi: bevallás, eljárás, ellenőrzés, kapcsolattartás, lefoglalás, nyugellátás, szolgáltatás, vámkezelés, változás. Az „által / történő / való” közepes marad, mert minden szakértői átírásból eltűnt.
+- A 15 betűnél hosszabb szó (K029, K032) alacsony súlyú lett. A szakértői párokon nem választotta szét a két változatot: hosszú szó 12 átírt és 10 eredeti mondatban volt.
+- A mondathossznak két szintje van (K020). A 20 szónál hosszabb mondat alacsony súlyú jelölt, a 25 szónál hosszabb közepes (új mutató: `mondathossz_25`). A 65 szakértői átírásban egy mondat sem volt 25 szónál hosszabb.
+- A ható ige (K080) magázó szövegben csak a többes és egyes szám első személyű alakban jelez („kezelhetjük”), mert ez szól a kiadóról. Ha a szövegben szerepel az „Ön”, a „kérelmezheti” többnyire az olvasó lehetőségéről szól, ezért nem jelez (új mintamező: `regex_magazo`).
+- A „szükség esetén” állandósult kifejezés, ezért az „esetén” szótárpárja (K022) nem jelzi.
+- A mondat végén álló zárójel nem számít közbevetésnek (K024). A Világos Beszéd épp ide ajánlja a jogszabályhelyet, a K012 szabály is, a mérés mégis jelezte.
+
+A szabálykatalógus verziója 1.4.1: a K020 mérése és a K080 keresőmintája változott. Új szabály vagy forrás nincs.
 
 ### Javítva
 
-- A több szabályhoz kötött beépített mutató (például a hosszú szavak a K029 és a K032 alatt, a mondathossz a K020 és a K023 alatt) az összesítésben egyszer számít. Új függvény: `meres.egyszer_szamolva()`; ezt használja a `--max-jelzes` és a `tools/eval_osszesit.py`. A jelentés szabályonkénti táblázata nem változott.
-- Az evalok jelzésszám-átlaga csak az összevethető átírásokból számol. Kötelező szövegnél (5., 6., 14. eval) és auditnál (1. eval) a skill szándékosan nem ír át szabadon, ezért ezek kimaradnak; az `evals.json` és az iteráció metaadata `jelzes_osszevetheto` mezővel jelöli őket. A két javítás után az érték skill-lel 8,7, nélküle 9,6 jelzés 100 szóra (5 átírás); a korábbi 10,8 és 9,6 ezt a két hibát tartalmazta. A „Változott” rész kalibrációja után: 2,6 és 2,5.
-- Ha egy szótárpárt egy beépített mutató is számol (a „történő”, „által”, „való” szót az „által / történő / való” mutató), az összesítésben egyszer számít (`meres.MUTATO_SZOTAR_FEDES`). A NAV 2024b párjain a „történő” 20 mondatban kétszer jelzett.
-- A kettős tagadás jelölése (K026, K046) nem veszi tagadó szónak a „kizárólag”, „kizárólagos” alakot. A NAV 2024b előtte–utána párjain ez volt az egyetlen ilyen jelzés a szakértői átírásban („Ha nem ön a kizárólagos tulajdonos…”).
-
-A szabálykatalógus verziója 1.4.1: a K020 mérése és a K080 keresőmintája változott, új szabály vagy forrás nincs.
-
-A kalibráció eredménye: a 65 szakértői előtte–utána pár eredeti mondatai közül 53-ban van magas vagy közepes jelzés, az átírt mondatok közül 5-ben (korábban 29-ben jelzett csak a főnevesítési jelölt).
+- Ha egy mutatóra több szabály hivatkozik, az összesítésben egyszer számít. Eddig például a hosszú szót a K029 és a K032, a mondathosszt a K020 és a K023 is beszámolta. Az új függvény a `meres.egyszer_szamolva()`, ezt használja a `--max-jelzes` és az eval-összesítő. A jelentés szabályonkénti táblázata nem változott.
+- Ha egy szót a mutató és a szótár is számol, az is egyszer számít (`meres.MUTATO_SZOTAR_FEDES`). A „történő” a NAV-párokon 20 mondatban kétszer jelzett.
+- A kettős tagadás jelölése (K026, K046) nem veszi tagadásnak a „kizárólag” és a „kizárólagos” szót. A NAV-párokon ez volt az egyetlen ilyen jelzés egy szakértői átírásban („Ha nem ön a kizárólagos tulajdonos…”).
+- Az evalok jelzésszámának átlaga csak abból az 5 evalból számol, ahol mindkét változat teljes átírást készített. Kimarad az audit (1.), és kimarad az a három eval is, amely jogszabályt vagy kötelező szöveget tartalmaz (5., 6., 14.). Ezekben a skill szándékosan nem ír át szabadon. A jelölésük: `jelzes_osszevetheto` az `evals.json`-ban és az iteráció metaadataiban. A régi átlag (skill-lel 10,8, nélküle 9,6 jelzés 100 szóra) ezt és a dupla számolást is tartalmazta. A két javítás után 8,7 és 9,6, a „Változott” rész után 2,6 és 2,5.
 
 ## [1.7.1] - 2026-11-25
 
 ### Javítva
 
-- Az `atiras` parancs új 4. lépése, az olvasói átolvasás, mondatonként megnézi az átírt szöveget az olvasó helyéből: valódi cselekvő áll-e az alany helyén (K044), azt írja-e le, amit az olvasó lát, kap vagy tesz (K008), az olvasó szavait használja-e a kiadó belső fogalmai helyett (K029), szerepel-e ugyanaz az esemény kétszer (K035), maradt-e hivatali ige (K036), kimondja-e, mi következik az olvasóra (K006, K007), és természetes-e a mondat (K028).
-- Új 5. lépés, „Így mondanád el”: a skill a tények leltárából úgy is elmondja a tartalmat, ahogy egy ügyintéző szóban mondaná, a két változatot felolvasva összeveti (K075), és a természetesebbet tartja meg, ha minden tény megvan benne.
-- Szócsere: a köznyelvi szóra cserél, ha a különbség az olvasó dolgán nem változtat, és ilyenkor a kiadó ellenőrzését kéri; a szakszó csak akkor marad, ha a különbség az olvasó teendőjét megváltoztatná (például kódnál a „karakter” nem „betű”). Nem jogi, nem kötelező szövegben a jogi hangzású szó is cserélhető.
-- Szemléltető példa: a skill írhat példát, ha az a forrás szabályából egyértelműen levezethető, példaként jelölve, kiadói ellenőrzésre.
+- Az `atiras` parancs új 4. lépése az olvasói átolvasás. A skill mondatonként, az olvasó helyéből olvassa végig az átírt szöveget, és ezeket nézi:
+  - valódi cselekvő áll-e az alany helyén (K044);
+  - azt írja-e le a mondat, amit az olvasó lát, kap vagy tesz (K008);
+  - az olvasó szavait használja-e a kiadó belső fogalmai helyett (K029);
+  - szerepel-e ugyanaz az esemény kétszer (K035);
+  - maradt-e hivatali ige (K036);
+  - kimondja-e, mi következik az olvasóra (K006, K007);
+  - természetes-e a mondat (K028).
+- Új 5. lépés: „Így mondanád el”. A skill a tények leltárából úgy is elmondja a tartalmat, ahogy egy ügyintéző szóban mondaná. A két változatot felolvasva összeveti (K075), és azt tartja meg, amelyik természetesebb, ha minden tény megvan benne.
+- Szócsere: a skill a köznyelvi szóra cserél, ha a különbség az olvasó dolgán nem változtat, és ilyenkor kéri, hogy a kiadó ellenőrizze. A szakszó csak akkor marad, ha a különbség az olvasó teendőjét megváltoztatná (kódnál például a „karakter” nem „betű”). Nem jogi, nem kötelező szövegben a jogi hangzású szó is cserélhető.
+- Szemléltető példa: a skill írhat példát, ha az a forrás szabályából egyértelműen levezethető. A példát példaként jelöli, és kéri, hogy a kiadó ellenőrizze.
 
 ### Hozzáadva
 
@@ -60,7 +69,9 @@ A szabálykatalógus nem változott, a forráskatalógus verziója 1.4.0 marad.
   - Gergely Vera: *Közérthető fogalmazás* (kozerthetofogalmazas.hu), mind a 25 aloldal, 100 tétel. A tételek meglévő szabályokba olvadnak; új részletek: sorhossz és sorköz (K053), betűméret (K055), táblázatigazítás (K066), folyamatábra (K067), Cloze-teszt és a szöveg teljesítményének mérése (K076).
   - Pátkai Nándor (2017): *A közérthető jogalkotásról – Az általános közigazgatási rendtartás nyelvezete*, 26 tétel. A jogi modul új szakasza (`references/jogi.md#akr`) az Ákr. kodifikációs elveiről; új fogalomütközés: „jogerős” és „végleges”.
   - Gönczi Rita könnyen érthető kommunikációs módszertana (2025), 10 tétel. A KÉK-határ (`references/kek-hatar.md`) kiegészült a nyelven belüli szintekkel és a KÉK mondattani szabályaival (legfeljebb 8 szavas mondat, legfeljebb két tagmondat).
-- Két új eltérésbejegyzés: K044 (a cselekvő elhallgatása a felelősség elmosására nem elfogadott kivétel) és K056 (a skill a helyesírási szabályzatot követi, az érthetőségért átfogalmazást javasol, nem szabálytalan írásmódot).
+- Két új eltérésbejegyzés:
+  - K044: ha a szöveg azért hallgatja el a cselekvőt, hogy elmossa a felelősséget, az nem elfogadott kivétel;
+  - K056: a skill a helyesírási szabályzatot követi, és az érthetőségért átfogalmazást javasol, nem szabálytalan írásmódot.
 
 ### Változott
 
@@ -91,7 +102,7 @@ A szabálykatalógus nem változott, a forráskatalógus verziója 1.4.0 marad.
 
 ### Hozzáadva
 
-- Claude-piactér: `.claude-plugin/marketplace.json` és `.claude-plugin/plugin.json`. A pluginnak a Claude asztali alkalmazásában, a Coworkben és a claude.ai-on a Customize, Plugins, Add marketplace lépéssel lehet felvenni a piacteret, Claude Code-ban a `/plugin marketplace add` paranccsal. A `claude plugin validate` hiba nélkül fut rá.
+- Claude-piactér: `.claude-plugin/marketplace.json` és `.claude-plugin/plugin.json`. A piacteret a Claude asztali alkalmazásában, a Coworkben és a claude.ai-on a Customize, Plugins, Add marketplace lépéssel lehet felvenni. Claude Code-ban a `/plugin marketplace add` parancs kell hozzá. A `claude plugin validate` hiba nélkül fut rá.
 - README: telepítés Claude-pluginként, lépésről lépésre.
 
 A skill viselkedése nem változott.
@@ -105,7 +116,7 @@ A skill viselkedése nem változott.
 ### Hozzáadva
 
 - `plugin.json` a repó gyökerében, az Agent Plugins 1.0.0 manifestje: `$schema`, név, verzió, leírás, szerző, licenc, kulcsszavak.
-- `tests/test_plugin.py`: a manifest a szabvány zárt mezőlistáját és névszabályát követi, a skill a `skills/` alatt van, és a `plugin.json`, a SKILL.md, a Codex-plugin és a CITATION.cff verziója egyezik.
+- `tests/test_plugin.py`. Ellenőrzi, hogy a manifest a szabvány zárt mezőlistáját és névszabályát követi, és hogy a skill a `skills/` alatt van. Azt is, hogy a `plugin.json`, a SKILL.md, a Codex-plugin és a CITATION.cff verziója egyezik.
 
 ## [1.4.0] - 2026-11-22
 
@@ -166,7 +177,7 @@ A szabálykatalógus nem változott, ezért a forráskatalógus verziója 1.3.0 
 
 - A skill első kiadása hat paranccsal: `audit`, `atiras`, `meres`, `proba`, `forras-felvetel`, `ellenorzes`.
 - Szabálykatalógus 83 szabállyal (K001–K083), 11 csoportban, saját példákkal.
-- Forráskatalógus 16 forrással és 342 leltártétellel; a négy elsődleges dokumentum (Világos Beszéd kisokos, NAV: Az érthető hivatal 1–2., Európai Bizottság: A pontos fogalmazás művészete) teljes leltára.
+- Forráskatalógus 16 forrással és 342 leltártétellel. A négy elsődleges dokumentum teljes leltára: Világos Beszéd kisokos; NAV: Az érthető hivatal 1–2.; Európai Bizottság: A pontos fogalmazás művészete.
 - Jogi modul (Jszr., Jat., Air., Ptk. 6:102–6:103., GDPR 12. cikk, WP260, EUB C-26/13).
 - Szövegtípus-döntés (Balogh, Bennion, NAV) és KÉK-határ.
 - Szkriptek: `meres.py`, `ellenorzes.py`, `generalas.py`, `uj_forras.py`, `uj_szabaly.py`; pytest-tesztek; CI.

@@ -21,11 +21,15 @@ Egy hatósági hiánypótlási felhívás egyetlen mondata, átírás előtt (37
 
 A teendő és a határidő a levél elejére került (K002, K003). A hosszú mondatból három rövid lett (K020), a „kerül”-szerkezetek helyére cselekvő ige (K043), a jogszabályhely a mondat végére (K012). Az átírás után a skill tételesen ellenőrizte, hogy a 15 nap, a kezdőnapja, a jogkövetkezmény és a jogszabályhely változatlan maradt. A teljes levél és a hűségtáblázat: [examples/hianypotlasi-felhivas/](examples/hianypotlasi-felhivas/).
 
-14 feladatot futtattunk le ugyanazzal a modellel, a skill-lel és nélküle. A skill a 62 elvárásból 61-et teljesített, a skill nélküli változat 22-t. Az öt összevethető átírást egy vak bíráló a katalógus 83 szabálya mentén is összevetette, úgy, hogy nem tudta, melyik szöveg készült a skill-lel, és nem látta az elvárásokat. Mind az ötször a skill-lel írt szöveget tartotta jobbnak; a szabályonkénti döntésekből 52 a skill, 22 a skill nélküli változat javára dőlt el. Az eredmények és a korlátaik: [evals/eredmenyek/](evals/eredmenyek/iteracio-2/osszesites.md).
+14 feladatot adtunk ugyanannak a modellnek kétszer: egyszer a skill-lel, egyszer nélküle. Az előre rögzített 62 elvárásból a skill-lel készült válaszok 61-et teljesítettek, a skill nélküliek 22-t.
+
+Öt feladatban mindkét változat teljes átírást készített. Ezeket egy bíráló a katalógus mind a 83 szabálya szerint is összevetette. A bíráló nem tudta, melyik szöveg készült a skill-lel, és az elvárásokat sem látta. Mind az ötször a skill-lel írt szöveget tartotta jobbnak. Szabályonként 52-szer a skill-lel írt, 22-szer a skill nélküli szöveg volt a jobb, a többi szabálynál döntetlen lett. A bíráló is nyelvi modell, ezért ez az eredmény nem pótolja az olvasói próbát. Az eredmények és a korlátaik: [evals/eredmenyek/](evals/eredmenyek/iteracio-2/osszesites.md).
 
 ## Legutóbbi változások
 
-**1.8.0 (2026. november 29.):** a mérőszkriptet 65 szakértői előtte–utána páron kalibráltuk (NAV, Világos Beszéd, EU). Kevesebb téves jelzés: a szakértői átírásokban 29 helyett 5 mondatban marad közepes vagy magas jelzés. Új: vak páros bírálat szabályonként az evalokhoz.
+### 1.8.0 (2026. november 29.)
+
+A mérőszkript kevesebb téves jelzést ad. A beállításhoz 65 mondatpárt használtunk, amelyet szakértők írtak át közérthetőre. A szakértői átírásokban eddig 38 mondatban maradt magas vagy közepes jelzés, most 5-ben. Új az evalokban: a bíráló szabályonként veti össze a két szöveget, és nem tudja, melyik készült a skill-lel.
 
 Minden változás: [CHANGELOG.md](CHANGELOG.md). A következő lépések: [docs/roadmap.md](docs/roadmap.md).
 
@@ -60,9 +64,21 @@ Ezután a szabályok szerint vizsgál, és lefuttatja a mérőszkriptet. A mér�
 
 A skill 20 nyilvános forrást dolgoz fel; a hat elsődleges útmutatót fejezetről fejezetre, összesen 603 tételben. Szövegrészt nem vesz át belőlük, csak a szabályt és a mintázatot.
 
-- Útmutatók: Világos Beszéd, *Hogyan írjunk közérthetően?* kisokos és kézikönyv (Budapest Főváros, 2025); NAV, *Az érthető hivatal* 1. és 2. kötet (2024); Európai Bizottság, *A pontos fogalmazás művészete* (2013); Gergely Vera, *Közérthető fogalmazás* webhely (kozerthetofogalmazas.hu, 2015 óta).
-- Tanulmányok: Horváth Péter (2021) a jogi szöveg tömörségéről; Balogh Dorka (2023) a jogi szövegtípusokról; Gerencsér Balázs Szabolcs (2023) a plain language modellről a törvényalkotásban; Üveges István (2026) a közérthetőség gépi felismeréséről; Pátkai Nándor (2017) az Ákr. közérthető kodifikációjáról.
-- Iránymutatások: az adatvédelmi munkacsoport WP260 iránymutatása az átláthatóságról (2018); az Inclusion Europe könnyen érthető kommunikációs alapelvei (2012); Gönczi Rita könnyen érthető kommunikációs módszertana (2025).
+- Útmutatók:
+  - Világos Beszéd, *Hogyan írjunk közérthetően?* kisokos és kézikönyv (Budapest Főváros, 2025)
+  - NAV, *Az érthető hivatal* 1. és 2. kötet (2024)
+  - Európai Bizottság, *A pontos fogalmazás művészete* (2013)
+  - Gergely Vera, *Közérthető fogalmazás* webhely (kozerthetofogalmazas.hu, 2015 óta)
+- Tanulmányok:
+  - Horváth Péter (2021) a jogi szöveg tömörségéről
+  - Balogh Dorka (2023) a jogi szövegtípusokról
+  - Gerencsér Balázs Szabolcs (2023) a plain language modellről a törvényalkotásban
+  - Üveges István (2026) a közérthetőség gépi felismeréséről
+  - Pátkai Nándor (2017) az Ákr. közérthető kodifikációjáról
+- Iránymutatások:
+  - az adatvédelmi munkacsoport WP260 iránymutatása az átláthatóságról (2018)
+  - az Inclusion Europe könnyen érthető kommunikációs alapelvei (2012)
+  - Gönczi Rita könnyen érthető kommunikációs módszertana (2025)
 - Jogszabályok és ítélet: Jat., Jszr., Air., Ptk. 6:102–6:103. §, GDPR 12. cikk, és az EU Bíróságának Kásler-ítélete (C-26/13).
 
 Linkekkel és tételszámokkal: [docs/forrasok.md](docs/forrasok.md). A skill-lel és nélküle futtatott tesztek eredménye: [evals/eredmenyek/](evals/eredmenyek/iteracio-2/osszesites.md).
