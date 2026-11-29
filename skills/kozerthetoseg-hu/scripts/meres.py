@@ -71,6 +71,7 @@ METRIKAK = {
 # (docs/roadmap.md, 13. pont): ami a szakértői átírásban is gyakran megmarad, legfeljebb alacsony.
 METRIKA_SULYOSSAG = {
     "fonevesites": "alacsony",
+    "hosszu_szavak": "alacsony",
 }
 
 SZO = re.compile(r"§|[^\W_]+(?:[-'’][^\W_]+)*")

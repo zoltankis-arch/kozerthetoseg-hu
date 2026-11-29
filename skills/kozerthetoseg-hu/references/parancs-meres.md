@@ -64,6 +64,8 @@ Ezeket olvasva kell megnézni. A szkript kimenete is kimondja ezt.
 
 A főnevesítési jelölt felszíni minta: a lexikalizálódott főneveket és a szakértői átírásokban is megmaradó bevett szakszavakat (például kérdés, szerződés, eljárás, bevallás, ellenőrzés, változás) kihagyja, de más, nem igéből képzett szót is jelölhet. Ezért alacsony súlyosságú: a szakértői előtte–utána párok majdnem felében az átírt mondatban is maradt jelölt.
 
+A hosszú szó (alapból 15 betű felett) szintén alacsony súlyosságú. Magyarban a toldalékolt és az összetett szó hosszú, ezért a szakértői párokon a hosszú szó nem választotta szét a két változatot: több átírt mondatban fordult elő, mint eredetiben. Látics és Gombos (2025) is arra jut, hogy a szóhossz magyarban önmagában nem mérce.
+
 ## Kimenet formája
 
 A szkript Markdown-kimenete (vagy JSON), ezzel kezdve: „A mérőszám jelzés, nem ítélet.” Utána legfeljebb öt mondat értelmezés: melyik mutató ugrik ki, melyik mondatokra érdemes ránézni, és melyik szabály szerint.

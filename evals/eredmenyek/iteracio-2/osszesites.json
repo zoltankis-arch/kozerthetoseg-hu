@@ -13,8 +13,8 @@
       }
     },
     "jelzes_100_szora_atlag": {
-      "with_skill": 4.6,
-      "baseline": 3.9
+      "with_skill": 3.7,
+      "baseline": 3.0
     },
     "atirasok_szama": 9,
     "osszevetheto_atirasok_szama": 5,
@@ -33,7 +33,7 @@
       "with_skill": {
         "teljesult": 7,
         "osszes": 7,
-        "jelzes_100_szora": 3.2
+        "jelzes_100_szora": 2.2
       },
       "baseline": {
         "teljesult": 0,
@@ -50,12 +50,12 @@
       "with_skill": {
         "teljesult": 7,
         "osszes": 7,
-        "jelzes_100_szora": 2.1
+        "jelzes_100_szora": 1.6
       },
       "baseline": {
         "teljesult": 1,
         "osszes": 7,
-        "jelzes_100_szora": 4.1
+        "jelzes_100_szora": 3.3
       },
       "biralat": "with_skill"
     },
@@ -84,7 +84,7 @@
       "with_skill": {
         "teljesult": 5,
         "osszes": 5,
-        "jelzes_100_szora": 6.9
+        "jelzes_100_szora": 6.3
       },
       "baseline": {
         "teljesult": 1,
@@ -101,12 +101,12 @@
       "with_skill": {
         "teljesult": 4,
         "osszes": 4,
-        "jelzes_100_szora": 7.0
+        "jelzes_100_szora": 4.4
       },
       "baseline": {
         "teljesult": 0,
         "osszes": 4,
-        "jelzes_100_szora": 5.3
+        "jelzes_100_szora": 3.0
       },
       "biralat": "with_skill"
     },
@@ -118,12 +118,12 @@
       "with_skill": {
         "teljesult": 4,
         "osszes": 4,
-        "jelzes_100_szora": 3.5
+        "jelzes_100_szora": 0.0
       },
       "baseline": {
         "teljesult": 2,
         "osszes": 4,
-        "jelzes_100_szora": 1.8
+        "jelzes_100_szora": 0.0
       },
       "biralat": "with_skill"
     },
@@ -140,7 +140,7 @@
       "baseline": {
         "teljesult": 0,
         "osszes": 3,
-        "jelzes_100_szora": 1.6
+        "jelzes_100_szora": 1.1
       },
       "biralat": "with_skill"
     },
@@ -157,7 +157,7 @@
       "baseline": {
         "teljesult": 3,
         "osszes": 3,
-        "jelzes_100_szora": 1.8
+        "jelzes_100_szora": 0.0
       },
       "biralat": "with_skill"
     },
@@ -200,7 +200,7 @@
       "baseline": {
         "teljesult": 0,
         "osszes": 4,
-        "jelzes_100_szora": 5.7
+        "jelzes_100_szora": 4.3
       },
       "biralat": "with_skill"
     },
@@ -246,12 +246,12 @@
       "with_skill": {
         "teljesult": 3,
         "osszes": 3,
-        "jelzes_100_szora": 3.6
+        "jelzes_100_szora": 0.7
       },
       "baseline": {
         "teljesult": 0,
         "osszes": 3,
-        "jelzes_100_szora": 4.7
+        "jelzes_100_szora": 3.3
       },
       "biralat": "with_skill"
     },
@@ -263,12 +263,12 @@
       "with_skill": {
         "teljesult": 4,
         "osszes": 4,
-        "jelzes_100_szora": 5.6
+        "jelzes_100_szora": 2.2
       },
       "baseline": {
         "teljesult": 3,
         "osszes": 4,
-        "jelzes_100_szora": 9.1
+        "jelzes_100_szora": 5.2
       },
       "biralat": "with_skill"
     }

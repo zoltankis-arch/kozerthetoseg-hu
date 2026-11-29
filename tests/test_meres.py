@@ -206,3 +206,11 @@ def test_a_bevett_szakszo_nem_fonevesitesi_jelolt():
     e, _ = meres.mer("Az eljárás során a bevallást és az ellenőrzések eredményét a szolgáltatás változásaival együtt nézzük.", 20, 15)
     szavak = {d["szo"] for d in e["fonevesites"]["leggyakoribbak"]}
     assert not szavak & {"eljárás", "bevallást", "ellenőrzések", "szolgáltatás", "változásaival"}
+
+
+def test_a_hosszu_szo_alacsony_sulyossagu():
+    szabalyok, szotar = meres.katalogus_betolt(SKILL)
+    e, _ = meres.mer("Az ügyfélszolgálatunkon a kötelezettségvállalási nyilatkozatot is átvesszük.", 20, 15)
+    folyo = e.pop("_folyo")
+    j = [x for x in meres.jelzesek(folyo, e, szabalyok, szotar) if x["mi"] == meres.METRIKAK["hosszu_szavak"]]
+    assert j and all(x["sulyossag"] == "alacsony" for x in j)
