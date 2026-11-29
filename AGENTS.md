@@ -21,7 +21,7 @@ Ez a fájl annak az agentnek szól, amely a repón dolgozik. Leírja, mit hol ta
 3. A forrásokból ne másolj át hosszabb szövegrészt. A repó nyilvános: szabályt és mintázatot vegyél át, rövid idézetet csak forrásmegjelöléssel.
 4. A repóba nem kerülhet helyi elérési út, személyes adat, ügyféladat, és semmi, ami konkrét megbízásra utal.
 5. A verzió hat helyen szerepel, és mindegyiknek egyeznie kell: a SKILL.md `metadata.version` mezője, a `plugin.json`, a `.claude-plugin/marketplace.json` pluginbejegyzése, a `.codex-plugin/plugin.json`, a `CITATION.cff` és a README verziójelvénye. A CHANGELOG-ban is legyen bejegyzés hozzá. A `tests/test_plugin.py` és az `ellenorzes.py` jelzi, ha valamelyik elmaradt.
-6. A skill szövege és a dokumentáció magyar, közérthető. Új szöveget futtass át a skill `audit` parancsán.
+6. A skill szövege és a dokumentáció magyar, közérthető. Minden felhasználónak szóló szöveg (README, CHANGELOG, roadmap, kiadási jegyzet, a skill szövege) átmegy a skill `audit` vagy `atiras` parancsán, utána a humanizer-hu skillen. Ez kiadási feltétel: amíg nem ment át, nem kerül ki.
 7. Minden logikai lépés külön commit legyen, értelmes magyar üzenettel.
 
 ## Ellenőrzés commit előtt
